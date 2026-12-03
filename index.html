@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE: a friend on the couch telling you why tonight's game matters; plain, quick, a little wry.
+   IDEA: the stadium scoreboard plus a TV-guide listing: each game gets its own score.
+   PICTURE: the slate itself, each card led by a big scoreboard number and a ring meter.
+   COLOUR and TYPE: turf green field, chalk white, penalty-flag yellow for the number that matters; Barlow Condensed + Barlow.
+   LAYOUT: green header band, featured "up next" card, sortable list of cards, one column on phones, two above 900px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#f3f5f0,#07140d);--ink:light-dark(#10201a,#eef3ee);--mute:light-dark(#4d5e55,#a6b8ad);
+--card:light-dark(#ffffff,#0f2419);--line:light-dark(#dde4dc,#1f3a2b);--field:#0f3d25;--field2:#155232;
+--flag:#ffcc1a;--flagInk:#2a2000;--chip:light-dark(#eaf0e8,#163223);--good:light-dark(#0f6b3b,#5fd394)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.num{font-family:"Barlow Condensed",Barlow,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--flag);outline-offset:2px}
+.top{background:var(--field);color:#f4f8f2;padding:20px max(5vw,16px) 26px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.06) calc(10% - 2px) 10%)}
+.top .row{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand h1{margin:0;font-size:40px;line-height:1.02;letter-spacing:.2px}
+.brand h1 b{color:var(--flag)}
+.brand p{margin:2px 0 0;font-size:15px;color:#cfe0d4}
+.wk{font-size:14px;color:#cfe0d4;margin:10px auto 0;max-width:1100px}
+.pill{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:10px 16px;min-height:44px;color:#fff;font-weight:600}
+.you{max-width:1100px;margin:12px auto 0;font-size:15px;color:#e6efe8}
+main{max-width:1100px;margin:0 auto;padding:18px max(4vw,12px) 40px}
+.feat{margin:-6px 0 18px}
+.lbl{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 8px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 10px}
+.bar h2{margin:0;font-size:28px;line-height:1.05}
+.seg{display:flex;background:var(--chip);border-radius:999px;padding:3px}
+.seg button{border:0;background:none;border-radius:999px;padding:8px 14px;min-height:40px;font-weight:600;color:var(--mute)}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@media(min-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.card.mine{border-color:var(--flag);box-shadow:0 0 0 2px var(--flag) inset}
+.card.done{opacity:.55}
+.head{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;padding:14px 14px 10px;align-items:center}
+.ring{--p:50;width:78px;height:78px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--flag) calc(var(--p)*1%),var(--line) 0)}
+.ring>div{width:62px;height:62px;border-radius:50%;background:var(--field);color:#fff;display:grid;place-items:center}
+.ring .num{font-size:34px;font-weight:800;line-height:1}
+.big .ring{width:104px;height:104px}.big .ring>div{width:84px;height:84px}.big .ring .num{font-size:46px}
+.mu{font-family:"Barlow Condensed",Barlow,system-ui,sans-serif;font-size:26px;font-weight:700;line-height:1.05}
+.mu small{font-family:Barlow;font-size:14px;font-weight:500;color:var(--mute)}
+.meta{font-size:14px;color:var(--mute);white-space:normal}
+.verdict{display:inline-block;margin-top:4px;font-size:13px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--chip)}
+.verdict.hot{background:var(--flag);color:var(--flagInk)}
+.why{padding:0 14px 10px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0 14px 12px}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--chip);font-weight:500}
+.chip.me{background:var(--flag);color:var(--flagInk);font-weight:700}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;padding:12px 14px;min-height:44px;font-weight:600;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"\2212"}
+.body{padding:0 14px 16px}
+.body h3{font-size:18px;margin:10px 0 6px}
+.body ul{margin:0;padding-left:20px}.body li{margin:4px 0}
+.body li.hit{font-weight:600}
+.subs{display:grid;gap:7px;margin:4px 0 6px}
+.sub{display:grid;grid-template-columns:5.2em minmax(0,1fr) 2.2em;gap:8px;align-items:center;font-size:14px}
+.trk{height:9px;border-radius:9px;background:var(--line);overflow:hidden}.trk i{display:block;height:100%;background:var(--good);border-radius:9px}
+.sub b{text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--mute)}
+.foot{margin-top:28px;font-size:15px}
+.foot details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.foot code{font-size:14px}
+/* questionnaire */
+.sheet{position:fixed;inset:0;background:rgba(3,12,7,.6);display:none;align-items:flex-end;justify-content:center;z-index:9;padding:0}
+.sheet.on{display:flex}
+.panel{background:var(--card);color:var(--ink);width:100%;max-width:560px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:20px 18px 22px}
+@media(min-width:600px){.sheet{align-items:center}.panel{border-radius:20px}}
+.panel h2{margin:0 0 4px;font-size:30px;line-height:1.05}
+.panel>p{margin:0 0 14px;color:var(--mute)}
+.q{margin:0 0 16px}.q label,.q .ql{display:block;font-weight:600;margin-bottom:6px}
+select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px;min-height:46px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:9px 14px;min-height:44px;font-weight:500}
+.opt[aria-pressed=true]{background:var(--field);color:#fff;border-color:var(--field)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.go{flex:1;background:var(--flag);color:var(--flagInk);border:0;border-radius:12px;padding:13px 16px;min-height:48px;font-weight:700;font-size:17px}
+.skip{background:none;border:1px solid var(--line);border-radius:12px;padding:13px 16px;min-height:48px;font-weight:600}
+.empty{padding:30px 16px;text-align:center;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){.ring{transition:background .4s}.card{animation:up .35s ease both}@keyframes up{from{transform:translateY(6px);opacity:0}}}
+@media(max-width:600px){.brand h1{font-size:34px}.mu{font-size:23px}.bar h2{font-size:24px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="row">
+    <div class="brand"><h1>Why <b>Watch</b></h1><p>Why I need to watch this game</p></div>
+    <button class="pill" id="edit" type="button">Your picks</button>
+  </div>
+  <div class="wk" id="wk">Loading this week's games</div>
+  <div class="you" id="you"></div>
+</header>
+<main>
+  <section class="feat" id="feat" aria-label="Up next"></section>
+  <div class="bar">
+    <h2 id="listTitle">This week's slate</h2>
+    <div class="seg" role="group" aria-label="Sort games">
+      <button type="button" id="sScore" aria-pressed="true">By score</button>
+      <button type="button" id="sTime" aria-pressed="false">By kickoff</button>
+    </div>
+  </div>
+  <div class="grid" id="list"></div>
+  <section class="foot">
+    <details><summary>How the score works</summary><div class="body">
+      <p>Every game gets three sub-scores from 0 to 100, blended into one number:</p>
+      <ul>
+        <li><b>Stakes (40%)</b>: how much the result moves playoff seeding, division races or the draft order. This week these are hand estimates from the standings, not a computer simulation.</li>
+        <li><b>Quality (25%)</b>: how good both teams are (a bad team drags it down), how close the game is expected to be, and how many points are projected. Key injuries lower it.</li>
+        <li><b>Story (35%)</b>: the storylines a neutral fan would care about, like MVP races, rookies, coaches on the hot seat, rivalries and drama.</li>
+      </ul>
+      <p>Your answers change the math. Your team playing adds a lot. A division rival, a game that affects your team's playoff race, or your favorite player adds some. The things you said you like get extra weight in the story score.</p>
+      <p class="note">85 and up: must watch. 70 to 84: worth your night. 55 to 69: good background game. 40 to 54: check the score later. Under 40: skip it.</p>
+    </div></details>
+    <p class="note" id="upd"></p>
+    <p class="note">Built from public reporting: standings and odds from Bleacher Report, Sports Illustrated and NBC Sports; storylines from team sites and national outlets. Betting lines are used only to estimate how close a game should be.</p>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="qt">
+  <form class="panel" id="qform">
+    <h2 id="qt">Make it yours</h2>
+    <p>Four quick questions, all optional. Your answers change every game's score.</p>
+    <div class="q"><label for="qTeam">Favorite team</label><select id="qTeam"><option value="">No favorite, I'm neutral</option></select></div>
+    <div class="q"><label for="qPlayer">Favorite player</label><input type="text" id="qPlayer" list="plist" autocomplete="off" placeholder="Start typing a name"><datalist id="plist"></datalist></div>
+    <div class="q"><span class="ql">Positions you like to watch</span><div class="opts" id="qPos"></div></div>
+    <div class="q"><span class="ql">What makes a game fun for you?</span><div class="opts" id="qInt"></div></div>
+    <div class="acts"><button class="go" type="submit">Show my games</button><button class="skip" type="button" id="qSkip">Skip for now</button></div>
+  </form>
+</div>
+
+<script>
+{
+const POS=[["QB","Quarterbacks"],["RB","Running backs"],["WR","Receivers"],["TE","Tight ends"],["OL","O-line"],["Defense","Defense"],["Coach","Coaching"]];
+const INT=[["race","Playoff races"],["stars","MVP and star players"],["rookies","Rookies"],["drama","Coaching and locker-room drama"],["draft","Draft and tank watch"],["close","Close games"],["points","Shootouts"],["history","Rivalries and rematches"]];
+const KEY="whywatch.prefs.v1";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const clamp=(x,a=0,b=100)=>Math.max(a,Math.min(b,x));
+let D=null, sortBy="score", prefs=load();
+
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||null}catch(e){return null}}
+function save(p){try{localStorage.setItem(KEY,JSON.stringify(p))}catch(e){}}
+const blank=()=>({team:"",player:"",pos:[],int:[]});
+const P=()=>prefs||blank();
+
+const pct=t=>{const g=t.w+t.l+t.t;return g?(t.w+t.t/2)/g:0};
+const rec=t=>t.w+"-"+t.l+(t.t?"-"+t.t:"");
+
+function quality(g,I){
+  const a=pct(D.teams[g.away]),b=pct(D.teams[g.home]);
+  const hm=a+b?2*a*b/(a+b):0;
+  const str=clamp(hm/0.8*100), close=clamp(100-g.line*6.5), pts=clamp((g.total-37)/15*100);
+  let w=[.45,.4,.15];
+  if(I.includes("close"))w=[.3,.55,.15];
+  if(I.includes("points"))w=I.includes("close")?[.25,.45,.3]:[.3,.3,.4];
+  return {q:clamp(w[0]*str+w[1]*close+w[2]*pts-(g.qAdj||0)),close,str};
+}
+const lastName=n=>n.trim().toLowerCase().split(/\s+/).pop();
+function playerHit(players,name){
+  if(!name)return false;const n=name.trim().toLowerCase();if(n.length<3)return false;
+  return players.some(p=>{const q=p.toLowerCase();return q===n||q.includes(n)||lastName(q)===lastName(n)});
+}
+function score(g){
+  const p=P(),I=p.int,T=D.teams;
+  const Q=quality(g,I);
+  let S=Math.max(g.stakes,g.draft*(I.includes("draft")?1:.45));
+  if(I.includes("race"))S=clamp(S*1.15);
+  let raw=0;const hits=[];
+  g.stories.forEach((s,i)=>{
+    let m=1;
+    if(s.tags.some(t=>I.includes(t)))m*=1.5;
+    if(s.pos.some(x=>p.pos.includes(x)))m*=1.35;
+    const ph=playerHit(s.players,p.player);
+    if(ph)m*=1.6;
+    if(m>1)hits.push(i);
+    raw+=s.pts*m;
+  });
+  const St=clamp(raw*2);
+  let base=.4*S+.25*Q.q+.35*St,bonus=0;const why=[];
+  const f=p.team&&T[p.team];
+  if(f){
+    if(g.away===p.team||g.home===p.team){bonus+=25;why.push("Your team plays")}
+    else{
+      const ft=T[p.team],ga=T[g.away],gh=T[g.home];
+      if(ga.div===ft.div||gh.div===ft.div){bonus+=8;why.push("Division rival in action")}
+      const fp=pct(ft);
+      const near=x=>x.conf===ft.conf&&Math.abs(pct(x)-fp)<=.2;
+      if(fp>=.35&&(near(ga)||near(gh))){bonus+=5;why.push("Affects the "+ft.short+"' playoff race")}
+      if(fp<.3&&(pct(ga)<.3||pct(gh)<.3)){bonus+=5;why.push("Moves the "+ft.short+"' draft spot")}
+    }
+  }
+  const allPlayers=g.stories.flatMap(s=>s.players);
+  if(playerHit(allPlayers,p.player)){bonus+=10;const m=allPlayers.find(x=>playerHit([x],p.player));why.push(m+" is part of this one")}
+  const gen=[];
+  if(Q.close>=75)gen.push("Expected to be close");
+  if(g.line>=10)gen.push("Blowout risk");
+  if(g.total>=49)gen.push("Shootout potential");
+  if(g.total<=40)gen.push("Low scoring expected");
+  if(g.stakes>=65)gen.push("Big playoff stakes");
+  if(g.draft>=60)gen.push("Draft-order stakes");
+  return {n:Math.round(clamp(base+bonus,1,99)),S:Math.round(S),Q:Math.round(Q.q),St:Math.round(St),why,gen,hits};
+}
+const verdict=n=>n>=85?"Must watch":n>=70?"Worth your night":n>=55?"Good background game":n>=40?"Check the score later":"Skip it";
+const ko=g=>new Date(g.kickoff);
+const isDone=g=>Date.now()>ko(g).getTime()+4*3600e3;
+const fmtTime=g=>ko(g).toLocaleString([], {weekday:"short",hour:"numeric",minute:"2-digit"});
+const sameDay=(a,b)=>a.getFullYear()===b.getFullYear()&&a.getMonth()===b.getMonth()&&a.getDate()===b.getDate();
+
+function card(g,r,big){
+  const T=D.teams,a=T[g.away],h=T[g.home],p=P();
+  const mine=p.team&&(g.away===p.team||g.home===p.team);
+  const done=isDone(g);
+  const chips=r.why.map(w=>`<span class="chip me">${esc(w)}</span>`).join("")+r.gen.slice(0,3).map(w=>`<span class="chip">${esc(w)}</span>`).join("");
+  const favT=T[g.fav]?T[g.fav].short:g.fav;
+  const sub=(l,v)=>`<div class="sub"><span>${l}</span><span class="trk"><i style="width:${v}%"></i></span><b>${v}</b></div>`;
+  return `<article class="card${mine?" mine":""}${done?" done":""}${big?" big":""}">
+  <div class="head">
+    <div class="ring" style="--p:${r.n}" role="img" aria-label="Watch score ${r.n} out of 100"><div><span class="num">${r.n}</span></div></div>
+    <div>
+      <div class="mu">${esc(a.short)} <small>${esc(rec(a))}</small> at ${esc(h.short)} <small>${esc(rec(h))}</small></div>
+      <div class="meta">${done?"Final, check the score":esc(fmtTime(g))+" · "+esc(g.tv)}</div>
+      <span class="verdict${r.n>=70?" hot":""}">${verdict(r.n)}</span>
+    </div>
+  </div>
+  <p class="why">${esc(g.headline)}</p>
+  ${chips?`<div class="chips">${chips}</div>`:""}
+  <details${big?" open":""}><summary>Storylines and what to watch for</summary><div class="body">
+    <div class="subs">${sub("Stakes",r.S)}${sub("Quality",r.Q)}${sub("Story",r.St)}</div>
+    <h3>What to watch for</h3><ul>${g.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>
+    <h3>Storylines</h3><ul>${g.stories.map((s,i)=>`<li class="${r.hits.includes(i)?"hit":""}">${esc(s.t)}</li>`).join("")}</ul>
+    <h3>What's at stake</h3><p>${esc(g.stakesWhy)}</p>
+    <p class="note">Line: ${esc(favT)} by ${esc(g.line)} · Projected total ${esc(g.total)} points</p>
+  </div></details>
+</article>`;
+}
+
+function render(){
+  if(!D)return;
+  const p=P(),T=D.teams;
+  const rows=D.games.map(g=>({g,r:score(g)}));
+  const up=rows.filter(x=>!isDone(x.g)), past=rows.filter(x=>isDone(x.g));
+  const byScore=(x,y)=>y.r.n-x.r.n||ko(x.g)-ko(y.g), byTime=(x,y)=>ko(x.g)-ko(y.g);
+  up.sort(sortBy==="score"?byScore:byTime);past.sort(byTime);
+  // featured: the best-scoring game that kicks off today, otherwise the next game up
+  const now=new Date();
+  const today=up.filter(x=>sameDay(ko(x.g),now));
+  const f=today.length?today.slice().sort(byScore)[0]:up.slice().sort(byTime)[0];
+  document.getElementById("feat").innerHTML=f?`<p class="lbl">${today.length?"On today":"Up next"}</p>${card(f.g,f.r,true)}`:"";
+  const list=[...up.filter(x=>x!==f),...past];
+  document.getElementById("list").innerHTML=list.length?list.map(x=>card(x.g,x.r,false)).join(""):`<div class="empty">That's the whole week. New games load when next week's slate is posted.</div>`;
+  const bits=[];
+  if(p.team&&T[p.team]){bits.push("Rooting for the "+T[p.team].short);if(D.byes.includes(p.team))bits.push("they're on a bye, so games that affect them get a boost")}
+  if(p.player)bits.push("watching for "+p.player);
+  document.getElementById("you").textContent=bits.length?bits.join(" · "):"Neutral fan mode. Tap Your picks to personalize.";
+}
+
+function chips(el,list,sel){
+  el.innerHTML=list.map(([k,l])=>`<button type="button" class="opt" data-k="${k}" aria-pressed="${sel.includes(k)}">${esc(l)}</button>`).join("");
+}
+function openSheet(){
+  const p=P();
+  document.getElementById("qTeam").value=p.team;
+  document.getElementById("qPlayer").value=p.player;
+  chips(document.getElementById("qPos"),POS,p.pos);
+  chips(document.getElementById("qInt"),INT,p.int);
+  document.getElementById("sheet").classList.add("on");
+  document.getElementById("qTeam").focus();
+}
+function closeSheet(){document.getElementById("sheet").classList.remove("on");document.getElementById("edit").focus()}
+
+document.getElementById("qform").addEventListener("click",e=>{
+  const b=e.target.closest(".opt");if(!b)return;
+  b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");
+});
+document.getElementById("qform").addEventListener("submit",e=>{
+  e.preventDefault();
+  const pick=id=>[...document.querySelectorAll("#"+id+" .opt[aria-pressed=true]")].map(b=>b.dataset.k);
+  prefs={team:document.getElementById("qTeam").value,player:document.getElementById("qPlayer").value.trim(),pos:pick("qPos"),int:pick("qInt")};
+  save(prefs);closeSheet();render();
+});
+document.getElementById("qSkip").addEventListener("click",()=>{if(!prefs){prefs=blank();save(prefs)}closeSheet();render()});
+document.getElementById("edit").addEventListener("click",openSheet);
+document.getElementById("sheet").addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
+const setSort=s=>{sortBy=s;document.getElementById("sScore").setAttribute("aria-pressed",s==="score");document.getElementById("sTime").setAttribute("aria-pressed",s==="time");render()};
+document.getElementById("sScore").addEventListener("click",()=>setSort("score"));
+document.getElementById("sTime").addEventListener("click",()=>setSort("time"));
+setInterval(render,5*60e3);
+
+fetch("games.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;
+  document.getElementById("wk").textContent=d.week+" · "+d.dates+" · Byes: "+d.byes.map(k=>d.teams[k].short).join(", ");
+  document.getElementById("upd").textContent="Data last updated "+d.updated+". Injury news changes fast, so check status before kickoff.";
+  const sel=document.getElementById("qTeam");
+  Object.entries(d.teams).sort((a,b)=>a[1].name.localeCompare(b[1].name)).forEach(([k,t])=>{const o=document.createElement("option");o.value=k;o.textContent=t.name;sel.appendChild(o)});
+  const names=[...new Set(d.games.flatMap(g=>g.stories.flatMap(s=>s.players)))].sort();
+  const dl=document.getElementById("plist");names.forEach(n=>{const o=document.createElement("option");o.value=n;dl.appendChild(o)});
+  render();
+  if(!prefs)openSheet();
+}).catch(()=>{document.getElementById("list").innerHTML=`<div class="empty">This week's games didn't load. Try refreshing.</div>`;document.getElementById("wk").textContent="Couldn't load games"});
+}
+</script>
+</body>
+</html>
