@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Why Watch</title>
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180-v2.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -135,7 +135,7 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
       <li><a href="#" data-nav="home">This week's games <small id="mWeek"></small></a></li>
       <li><button type="button" data-nav="picks">Your picks <small id="mPicks">Personalize your scores</small></button></li>
       <li><a href="#how" data-nav="how">How the score works</a></li>
-      <li><a href="#about" data-nav="about">About this app</a></li>
+      <li><a href="#about" data-nav="about">About this app <small>Version 2</small></a></li>
     </ul>
   </nav>
 </header>
@@ -309,7 +309,7 @@ function how(){
 function about(){
   return page("About Why Watch",`
     <div class="panel"><p>Why Watch gives every NFL game a personal watch score, so a fan who isn't betting and isn't following every team still knows why tonight's game matters.</p>
-    <p class="note">${esc(D.week)} data last updated ${esc(D.updated)}. Injury news changes fast, so check status before kickoff.</p></div>
+    <p class="note">${esc(D.week)} data last updated ${esc(D.updated)}. App version 2 (home screen and menu). Injury news changes fast, so check status before kickoff.</p></div>
     <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds and storylines come from public reporting by outlets including Bleacher Report, Sports Illustrated, NBC Sports and team websites. Betting lines are used only to estimate how close a game should be.</p></div>`);
 }
 function route(){
