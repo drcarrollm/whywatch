@@ -44,6 +44,18 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .menu a,.menu button{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:52px;padding:0 12px;border:0;background:none;color:#fff;text-decoration:none;font-size:18px;font-weight:600;border-radius:10px;text-align:left}
 .menu a:hover,.menu button:hover,.menu [aria-current=page]{background:rgba(255,255,255,.1)}
 .menu small{font-weight:500;font-size:14px;color:#bcd2c3}
+.menu{max-height:calc(100vh - 70px);overflow:auto}
+.menu ul+ul{padding-top:0}
+.mhead{font-size:13px;font-weight:600;color:#bcd2c3;padding:8px 12px 2px}
+.wkrow{display:flex;align-items:center;gap:6px;margin:4px 0 2px}
+.wkrow .wkno{margin:0}
+.wkarrow{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;font-size:30px;line-height:1;flex:none}
+.wkarrow.off{opacity:.25}
+.badge{display:inline-block;background:var(--flag);color:var(--flagInk);font-weight:700;font-size:13px;padding:1px 8px;border-radius:999px;margin-right:4px}
+.prebox{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--flag);border-radius:12px;padding:12px 14px;margin:6px 0 4px;font-size:15px}
+.ring.pre{background:var(--line)}
+.ring.pre>div{background:var(--chip);color:var(--mute)}
+.band .ring.pre{background:rgba(255,255,255,.18)}
 .scrim{position:fixed;inset:0;z-index:4;display:none}
 .scrim.on{display:block}
 .band{background:var(--field);color:#f4f8f2;padding:6px max(5vw,16px) 22px;background-image:repeating-linear-gradient(90deg,transparent 0 calc(10% - 2px),rgba(255,255,255,.06) calc(10% - 2px) 10%)}
@@ -132,10 +144,14 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
   </div>
   <nav class="menu" id="menu" aria-label="Main menu">
     <ul>
-      <li><a href="#" data-nav="home">This week's games <small id="mWeek"></small></a></li>
+      <li class="mhead">Weeks</li>
+    </ul>
+    <ul id="mWeeks"></ul>
+    <ul>
+      <li class="mhead">More</li>
       <li><button type="button" data-nav="picks">Your picks <small id="mPicks">Personalize your scores</small></button></li>
       <li><a href="#how" data-nav="how">How the score works</a></li>
-      <li><a href="#about" data-nav="about">About this app <small>Version 2</small></a></li>
+      <li><a href="#about" data-nav="about">About this app <small>Version 3</small></a></li>
     </ul>
   </nav>
 </header>
@@ -164,15 +180,24 @@ const clamp=(x,a=0,b=100)=>Math.max(a,Math.min(b,x));
 const $=id=>document.getElementById(id);
 function load(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-let D=null,prefs=load(KEY),sortBy=load(SKEY)||"time";
+let IDX=null,TEAMS=null,CUR=null,D=null,prefs=load(KEY),sortBy=load(SKEY)||"time";
+const WK={};
 const blank=()=>({team:"",player:"",pos:[],int:[]});
 const P=()=>prefs||blank();
 const pct=t=>{const g=t.w+t.l+t.t;return g?(t.w+t.t/2)/g:0};
 const rec=t=>t.w+"-"+t.l+(t.t?"-"+t.t:"");
+const T=()=>(D&&D.teams)||TEAMS;
+const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const getJSON=f=>fetch(f,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f+" "+r.status);return r.json()});
+function weekData(n){
+  const w=IDX.weeks.find(x=>x.n===n);if(!w)return Promise.reject(new Error("no week"));
+  if(WK[n])return Promise.resolve(WK[n]);
+  return getJSON(w.file).then(d=>(WK[n]=d));
+}
 
 /* scoring */
 function quality(g,I){
-  const a=pct(D.teams[g.away]),b=pct(D.teams[g.home]);
+  const t=T(),a=pct(t[g.away]),b=pct(t[g.home]);
   const hm=a+b?2*a*b/(a+b):0;
   const str=clamp(hm/0.8*100),close=clamp(100-g.line*6.5),pts=clamp((g.total-37)/15*100);
   let w=[.45,.4,.15];
@@ -185,8 +210,23 @@ function playerHit(players,name){
   if(!name)return false;const n=name.trim().toLowerCase();if(n.length<3)return false;
   return players.some(p=>{const q=p.toLowerCase();return q===n||q.includes(n)||lastName(q)===lastName(n)});
 }
+function teamBonus(g){
+  const p=P(),t=T();let bonus=0;const why=[];
+  if(p.team&&t[p.team]){
+    if(g.away===p.team||g.home===p.team){bonus+=25;why.push("Your team plays")}
+    else{
+      const ft=t[p.team],ga=t[g.away],gh=t[g.home],fp=pct(ft);
+      if(ga.div===ft.div||gh.div===ft.div){bonus+=8;why.push("Division rival in action")}
+      const near=x=>x.conf===ft.conf&&Math.abs(pct(x)-fp)<=.2;
+      if(fp>=.35&&(near(ga)||near(gh))){bonus+=5;why.push("Affects the "+ft.short+"' playoff race")}
+      if(fp<.3&&(pct(ga)<.3||pct(gh)<.3)){bonus+=5;why.push("Moves the "+ft.short+"' draft spot")}
+    }
+  }
+  return {bonus,why};
+}
 function score(g){
-  const p=P(),I=p.int,T=D.teams,Q=quality(g,I);
+  if(!g.stories)return null;
+  const p=P(),I=p.int,Q=quality(g,I);
   let S=Math.max(g.stakes,g.draft*(I.includes("draft")?1:.45));
   if(I.includes("race"))S=clamp(S*1.15);
   let raw=0;const hits=[];
@@ -199,17 +239,7 @@ function score(g){
     raw+=s.pts*m;
   });
   const St=clamp(raw*2);
-  let bonus=0;const why=[];
-  if(p.team&&T[p.team]){
-    if(g.away===p.team||g.home===p.team){bonus+=25;why.push("Your team plays")}
-    else{
-      const ft=T[p.team],ga=T[g.away],gh=T[g.home],fp=pct(ft);
-      if(ga.div===ft.div||gh.div===ft.div){bonus+=8;why.push("Division rival in action")}
-      const near=x=>x.conf===ft.conf&&Math.abs(pct(x)-fp)<=.2;
-      if(fp>=.35&&(near(ga)||near(gh))){bonus+=5;why.push("Affects the "+ft.short+"' playoff race")}
-      if(fp<.3&&(pct(ga)<.3||pct(gh)<.3)){bonus+=5;why.push("Moves the "+ft.short+"' draft spot")}
-    }
-  }
+  let {bonus,why}=teamBonus(g);
   const all=g.stories.flatMap(s=>s.players);
   if(playerHit(all,p.player)){bonus+=10;why.push(all.find(x=>playerHit([x],p.player))+" is part of this one")}
   const gen=[];
@@ -221,29 +251,46 @@ function score(g){
   if(g.draft>=60)gen.push("Draft-order stakes");
   return {n:Math.round(clamp(.4*S+.25*Q.q+.35*St+bonus,1,99)),S:Math.round(S),Q:Math.round(Q.q),St:Math.round(St),why,gen,hits};
 }
+function previewChips(g){
+  const t=T(),a=t[g.away],h=t[g.home],out=teamBonus(g).why.map(w=>({w,me:1}));
+  if(a&&h){
+    if(a.div===h.div)out.push({w:"Division game"});
+    if(pct(a)>.5&&pct(h)>.5)out.push({w:"Both teams have winning records"});
+    if(pct(a)<.3&&pct(h)<.3)out.push({w:"Two struggling teams"});
+  }
+  return out;
+}
 const verdict=n=>n>=85?"Must watch":n>=70?"Worth your night":n>=55?"Good background game":n>=40?"Check the score later":"Skip it";
 const ko=g=>new Date(g.kickoff);
-const isDone=g=>Date.now()>ko(g).getTime()+4*3600e3;
+const isDone=g=>!!g.final||Date.now()>ko(g).getTime()+4*3600e3;
 const fmtTime=g=>ko(g).toLocaleString([],{weekday:"short",hour:"numeric",minute:"2-digit"});
 const fmtClock=g=>ko(g).toLocaleTimeString([],{hour:"numeric",minute:"2-digit"});
 const dayName=g=>ko(g).toLocaleDateString([],{weekday:"long",month:"short",day:"numeric"});
-const ring=n=>`<div class="ring" style="--p:${n}" role="img" aria-label="Watch score ${n} out of 100"><div><span class="num">${n}</span></div></div>`;
+const ring=n=>n==null?`<div class="ring pre" role="img" aria-label="Score not posted yet"><div><span class="num">&ndash;</span></div></div>`:`<div class="ring" style="--p:${n}" role="img" aria-label="Watch score ${n} out of 100"><div><span class="num">${n}</span></div></div>`;
 const mineG=g=>{const t=P().team;return t&&(g.away===t||g.home===t)};
+const tv=g=>g.tv||"TV to be announced";
+const metaLine=(g,short)=>g.final?"Final: "+g.final:isDone(g)?"Final, check the score":(short?fmtClock(g):fmtTime(g))+" · "+tv(g);
+const isPreview=()=>D.status==="preview";
 
 /* views */
+function weekNav(){
+  const i=IDX.weeks.findIndex(w=>w.n===D.n),pv=IDX.weeks[i-1],nx=IDX.weeks[i+1];
+  const b=(w,dir,lbl)=>w?`<a class="wkarrow" href="#week-${w.n}" aria-label="${lbl} ${esc(w.label)}">${dir}</a>`:`<span class="wkarrow off" aria-hidden="true">${dir}</span>`;
+  return `<div class="wkrow">${b(pv,"&lsaquo;","Go to")}<div class="wkno">Week <span>${esc(D.n)}</span></div>${b(nx,"&rsaquo;","Go to")}</div>`;
+}
 function home(){
-  const p=P(),T=D.teams;
+  const p=P(),t=T(),pre=isPreview();
   const rows=D.games.map(g=>({g,r:score(g)}));
-  const byScore=(x,y)=>y.r.n-x.r.n||ko(x.g)-ko(y.g),byTime=(x,y)=>ko(x.g)-ko(y.g);
-  const row=x=>{const g=x.g,a=T[g.away],h=T[g.home],done=isDone(g);
+  const byScore=(x,y)=>((y.r?y.r.n:0)-(x.r?x.r.n:0))||ko(x.g)-ko(y.g),byTime=(x,y)=>ko(x.g)-ko(y.g);
+  const row=x=>{const g=x.g,a=t[g.away],h=t[g.home],done=isDone(g);
+    const tag=x.r?`<span class="tag${x.r.n>=70?" hot":""}">${verdict(x.r.n)}</span>`:`<span class="tag">Score posts game week</span>`;
     return `<a class="row${mineG(g)?" mine":""}${done?" done":""}" href="#game-${esc(g.id)}">
-      ${ring(x.r.n)}
+      ${ring(x.r?x.r.n:null)}
       <div><div class="teams">${esc(a.short)} <small>${esc(rec(a))}</small><br>at ${esc(h.short)} <small>${esc(rec(h))}</small></div>
-      <div class="rmeta">${done?"Final, check the score":esc(sortBy==="time"?fmtClock(g):fmtTime(g))+" · "+esc(g.tv)}</div>
-      <span class="tag${x.r.n>=70?" hot":""}">${verdict(x.r.n)}</span></div>
+      <div class="rmeta">${esc(metaLine(g,sortBy==="time"))}</div>${tag}</div>
       <span class="chev" aria-hidden="true">&rsaquo;</span></a>`};
   let list="";
-  if(sortBy==="time"){
+  if(sortBy==="time"||pre){
     const groups=[];
     [...rows].sort(byTime).forEach(x=>{const d=dayName(x.g),last=groups[groups.length-1];if(last&&last.d===d)last.items.push(x);else groups.push({d,items:[x]})});
     list=groups.map(gr=>`<h2 class="day">${esc(gr.d)}</h2><div class="rows">${gr.items.map(row).join("")}</div>`).join("");
@@ -252,51 +299,62 @@ function home(){
     list=`<div class="rows" style="margin-top:12px">${up.map(row).join("")}</div>`+(past.length?`<h2 class="day">Already played</h2><div class="rows">${past.map(row).join("")}</div>`:"");
   }
   const bits=[];
-  if(p.team&&T[p.team]){bits.push("Rooting for the "+T[p.team].short);if(D.byes.includes(p.team))bits.push("they're on a bye this week")}
+  if(p.team&&t[p.team]){bits.push("Rooting for the "+t[p.team].short);if((D.byes||[]).includes(p.team))bits.push("they're on a bye this week")}
   if(p.player)bits.push("watching for "+p.player);
-  const num=(String(D.week).match(/\d+/)||[""])[0];
+  const byes=(D.byes||[]).length?" · Byes: "+D.byes.map(k=>t[k].short).join(", "):"";
+  const curN=currentWeek();
+  const badge=D.n===curN?"This week":D.n<curN?"Past week":"Coming up";
+  const preNote=pre?`<div class="prebox"><b>Preview.</b> These are the matchups and kickoff times. Watch scores, storylines and the records they're based on post the Wednesday before the games, once injuries and lines settle. Records shown are current.${D.note?" "+esc(D.note):""}</div>`:"";
   return `<section class="band"><div class="band-in">
-      <div class="wkno">Week <span>${esc(num)}</span></div>
-      <div class="wkmeta">${esc(D.dates)} · ${D.games.length} games · Byes: ${esc(D.byes.map(k=>T[k].short).join(", "))}</div>
+      ${weekNav()}
+      <div class="wkmeta"><span class="badge">${badge}</span> ${esc(D.dates)} · ${D.games.length} games${esc(byes)}</div>
       <div class="you">${esc(bits.length?bits.join(" · "):"Neutral fan mode. Tap the person icon to personalize.")}</div>
     </div></section>
     <main class="view">
-      <div class="ctrl"><p>Tap a game for storylines and what to watch for.</p>
+      ${preNote}
+      ${pre?"":`<div class="ctrl"><p>Tap a game for storylines and what to watch for.</p>
         <div class="seg" role="group" aria-label="Sort games">
           <button type="button" data-sort="time" aria-pressed="${sortBy==="time"}">By day</button>
           <button type="button" data-sort="score" aria-pressed="${sortBy==="score"}">By score</button>
-        </div></div>
+        </div></div>`}
       ${list||`<div class="empty">No games loaded.</div>`}
     </main>`;
 }
 function detail(id){
-  const T=D.teams,ordered=[...D.games].sort((a,b)=>ko(a)-ko(b));
+  const t=T(),ordered=[...D.games].sort((a,b)=>ko(a)-ko(b));
   const i=ordered.findIndex(g=>g.id===id);if(i<0)return null;
-  const g=ordered[i],r=score(g),a=T[g.away],h=T[g.home],done=isDone(g);
+  const g=ordered[i],r=score(g),a=t[g.away],h=t[g.home];
+  const prev=ordered[i-1],next=ordered[i+1];
+  const lnk=(x,lbl,cls)=>`<a class="${cls}" href="#game-${esc(x.id)}">${lbl}<b>${esc(t[x.away].short)} at ${esc(t[x.home].short)}</b></a>`;
+  const pager=`<div class="pager">${prev?lnk(prev,"Previous game","pv"):""}${next?lnk(next,"Next game","nx"):""}</div>`;
+  const head=`<section class="band"><div class="band-in">
+      <a class="back" href="#week-${D.n}">&lsaquo; Week ${esc(D.n)} games</a>
+      <div class="dhead">${ring(r?r.n:null)}<div>
+        <h1 class="dteams">${esc(a.short)} <small>${esc(rec(a))}</small><br>at ${esc(h.short)} <small>${esc(rec(h))}</small></h1>
+        <div class="wkmeta">${esc(metaLine(g,false))}</div>
+        ${r?`<span class="verdict${r.n>=70?" hot":""}">${verdict(r.n)}</span>`:`<span class="verdict">Score posts game week</span>`}
+      </div></div>
+    </div></section>`;
+  if(!r){
+    const ch=previewChips(g);
+    return head+`<main class="view">
+      ${ch.length?`<div class="chips" style="margin-top:16px">${ch.map(c=>`<span class="chip${c.me?" me":""}">${esc(c.w)}</span>`).join("")}</div>`:""}
+      <div class="panel" style="margin-top:16px"><h2>Coming up</h2><p>The watch score, storylines and what to watch for post the Wednesday before kickoff, once injuries and betting lines settle. Records shown are current and will change before then.</p>${D.note?`<p class="note">${esc(D.note)}</p>`:""}</div>
+      ${pager}</main>`;
+  }
   const sub=(l,v)=>`<div class="sub"><span>${l}</span><span class="trk"><i style="width:${v}%"></i></span><b>${v}</b></div>`;
   const chips=r.why.map(w=>`<span class="chip me">${esc(w)}</span>`).join("")+r.gen.map(w=>`<span class="chip">${esc(w)}</span>`).join("");
-  const prev=ordered[i-1],next=ordered[i+1];
-  const lnk=(x,lbl,cls)=>`<a class="${cls}" href="#game-${esc(x.id)}">${lbl}<b>${esc(T[x.away].short)} at ${esc(T[x.home].short)}</b></a>`;
-  return `<section class="band"><div class="band-in">
-      <a class="back" href="#" data-home>&lsaquo; All games</a>
-      <div class="dhead">${ring(r.n)}<div>
-        <h1 class="dteams">${esc(a.short)} <small>${esc(rec(a))}</small><br>at ${esc(h.short)} <small>${esc(rec(h))}</small></h1>
-        <div class="wkmeta">${done?"Final, check the score":esc(fmtTime(g))+" · "+esc(g.tv)}</div>
-        <span class="verdict${r.n>=70?" hot":""}">${verdict(r.n)}</span>
-      </div></div>
-    </div></section>
-    <main class="view">
+  return head+`<main class="view">
       <p class="lead">${esc(g.headline)}</p>
       ${chips?`<div class="chips">${chips}</div>`:""}
       <div class="panel"><h2>What to watch for</h2><ul>${g.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>
       <div class="panel"><h2>Storylines</h2><ul>${g.stories.map((s,k)=>`<li class="${r.hits.includes(k)?"hit":""}">${esc(s.t)}</li>`).join("")}</ul></div>
       <div class="panel"><h2>What's at stake</h2><p>${esc(g.stakesWhy)}</p></div>
       <div class="panel"><h2>Score breakdown</h2><div class="subs">${sub("Stakes",r.S)}${sub("Quality",r.Q)}${sub("Story",r.St)}</div>
-        <p class="note" style="margin-top:10px">Line: ${esc(T[g.fav]?T[g.fav].short:g.fav)} by ${esc(g.line)} · Projected total ${esc(g.total)} points</p></div>
-      <div class="pager">${prev?lnk(prev,"Previous game","pv"):""}${next?lnk(next,"Next game","nx"):""}</div>
-    </main>`;
+        <p class="note" style="margin-top:10px">Line: ${esc(t[g.fav]?t[g.fav].short:g.fav)} by ${esc(g.line)} · Projected total ${esc(g.total)} points</p></div>
+      ${pager}</main>`;
 }
-const page=(title,body)=>`<section class="band"><div class="band-in"><a class="back" href="#" data-home>&lsaquo; All games</a><h1 class="dteams">${title}</h1></div></section><main class="view">${body}</main>`;
+const page=(title,body)=>`<section class="band"><div class="band-in"><a class="back" href="#week-${currentWeek()}">&lsaquo; This week's games</a><h1 class="dteams">${title}</h1></div></section><main class="view">${body}</main>`;
 function how(){
   return page("How the score works",`
     <div class="panel"><p>Every game gets three sub-scores from 0 to 100, blended into one number:</p><ul>
@@ -304,27 +362,52 @@ function how(){
       <li><b>Quality (25%)</b>: how good both teams are (a bad team drags it down), how close the game is expected to be, and how many points are projected. Key injuries lower it.</li>
       <li><b>Story (35%)</b>: the storylines a neutral fan would care about, like MVP races, rookies, coaches on the hot seat, rivalries and drama.</li></ul></div>
     <div class="panel"><h2>How your answers change it</h2><p>Your team playing adds 25 points. A division rival playing adds 8, and a game that affects your team's playoff race or draft spot adds 5. Your favorite player being involved adds 10. The positions and kinds of games you said you like get extra weight in the story score.</p></div>
+    <div class="panel"><h2>When scores post</h2><p>Each week's scores and storylines post the Wednesday before the Thursday game. Future weeks show the matchups and kickoff times until then.</p></div>
     <div class="panel"><h2>What the numbers mean</h2><ul><li><b>85 and up:</b> must watch</li><li><b>70 to 84:</b> worth your night</li><li><b>55 to 69:</b> good background game</li><li><b>40 to 54:</b> check the score later</li><li><b>Under 40:</b> skip it</li></ul></div>`);
 }
 function about(){
+  const latest=IDX.weeks.filter(w=>w.status==="scored").slice(-1)[0];
   return page("About Why Watch",`
     <div class="panel"><p>Why Watch gives every NFL game a personal watch score, so a fan who isn't betting and isn't following every team still knows why tonight's game matters.</p>
-    <p class="note">${esc(D.week)} data last updated ${esc(D.updated)}. App version 2 (home screen and menu). Injury news changes fast, so check status before kickoff.</p></div>
-    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds and storylines come from public reporting by outlets including Bleacher Report, Sports Illustrated, NBC Sports and team websites. Betting lines are used only to estimate how close a game should be.</p></div>`);
+    <p class="note">Latest scored week: ${esc(latest?latest.label:"none")}. Injury news changes fast, so check status before kickoff. App version 3 (week menu).</p></div>
+    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds, schedules and storylines come from public reporting by outlets including ESPN, Sports Illustrated, NBC Sports, Bleacher Report, FOX Sports, Pro Football Reference and team websites. Betting lines are used only to estimate how close a game should be.</p></div>`);
 }
+function currentWeek(){
+  const td=todayStr();
+  const w=IDX.weeks.find(x=>td<=x.end);
+  return w?w.n:IDX.weeks[IDX.weeks.length-1].n;
+}
+function renderMenuWeeks(){
+  const cur=currentWeek();
+  $("mWeeks").innerHTML=IDX.weeks.map(w=>{
+    const tag=w.n===cur?"This week":w.status==="preview"?"Preview":w.n<cur?"Final":"";
+    return `<li><a href="#week-${w.n}" data-nav="week-${w.n}">${esc(w.label)} <small>${esc(w.dates)}${tag?" · "+tag:""}</small></a></li>`}).join("");
+}
+let seq=0;
 function route(){
   closeMenu();
-  if(!D)return;
-  const h=location.hash.slice(1);let html=null,cur="home";
-  if(h.startsWith("game-")){html=detail(h.slice(5));cur=""}
-  else if(h==="how"){html=how();cur="how"}
-  else if(h==="about"){html=about();cur="about"}
-  if(!html){html=home();cur="home"}
-  $("app").innerHTML=html;
-  document.querySelectorAll(".menu [data-nav]").forEach(el=>{if(el.dataset.nav===cur)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current")});
-  window.scrollTo(0,0);
+  if(!IDX)return;
+  const h=location.hash.slice(1);
+  let n=currentWeek(),view="home",arg=null;
+  let m;
+  if((m=h.match(/^week-(\d+)$/))){n=+m[1];}
+  else if((m=h.match(/^game-w(\d+)-/))){n=+m[1];view="game";arg=h.slice(5)}
+  else if(h==="how"||h==="about"){view=h}
+  if(!IDX.weeks.some(w=>w.n===n))n=currentWeek();
+  const my=++seq;
+  weekData(n).then(d=>{
+    if(my!==seq)return;
+    D=d;
+    let html=null,cur="week-"+n;
+    if(view==="game"){html=detail(arg);cur=""}
+    else if(view==="how"){html=how();cur="how"}
+    else if(view==="about"){html=about();cur="about"}
+    if(!html){html=home()}
+    $("app").innerHTML=html;
+    document.querySelectorAll(".menu [data-nav]").forEach(el=>{if(el.dataset.nav===cur)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current")});
+    window.scrollTo(0,0);
+  }).catch(()=>{$("app").innerHTML=`<div class="empty">That week didn't load. Try refreshing.</div>`});
 }
-function goHome(){if(location.hash)history.pushState("",document.title,location.pathname+location.search);route()}
 
 /* menu */
 function openMenu(){$("menu").classList.add("on");$("scrim").classList.add("on");$("menuBtn").setAttribute("aria-expanded","true");$("menuBtn").setAttribute("aria-label","Close menu")}
@@ -334,12 +417,11 @@ $("scrim").addEventListener("click",closeMenu);
 $("menu").addEventListener("click",e=>{
   const el=e.target.closest("[data-nav]");if(!el)return;
   if(el.dataset.nav==="picks"){closeMenu();openSheet()}
-  else if(el.dataset.nav==="home"){e.preventDefault();goHome()}
+  else if(el.getAttribute("href")===location.hash){e.preventDefault();route()}
 });
 $("picksBtn").addEventListener("click",openSheet);
 $("app").addEventListener("click",e=>{
-  const b=e.target.closest("[data-sort]");if(b){sortBy=b.dataset.sort;save(SKEY,sortBy);route();return}
-  if(e.target.closest("[data-home]")){e.preventDefault();goHome()}
+  const b=e.target.closest("[data-sort]");if(b){sortBy=b.dataset.sort;save(SKEY,sortBy);route()}
 });
 
 /* questionnaire */
@@ -350,7 +432,7 @@ function openSheet(){
   $("sheet").classList.add("on");$("qTeam").focus();
 }
 function closeSheet(){$("sheet").classList.remove("on");$("picksBtn").focus()}
-function picksLabel(){const p=P(),t=D&&p.team&&D.teams[p.team];$("mPicks").textContent=t?"Rooting for the "+t.short:"Personalize your scores"}
+function picksLabel(){const p=P(),t=TEAMS&&p.team&&TEAMS[p.team];$("mPicks").textContent=t?"Rooting for the "+t.short:"Personalize your scores"}
 $("qform").addEventListener("click",e=>{const b=e.target.closest(".opt");if(b)b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true")});
 $("qform").addEventListener("submit",e=>{
   e.preventDefault();
@@ -361,16 +443,20 @@ $("qform").addEventListener("submit",e=>{
 $("qSkip").addEventListener("click",()=>{if(!prefs){prefs=blank();save(KEY,prefs)}closeSheet();route()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeMenu();if($("sheet").classList.contains("on"))closeSheet()}});
 window.addEventListener("hashchange",route);
-window.addEventListener("popstate",route);
 setInterval(()=>{if(!location.hash)route()},5*60e3);
 
-fetch("games.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
-  D=d;
-  $("mWeek").textContent=d.week;
-  Object.entries(d.teams).sort((a,b)=>a[1].name.localeCompare(b[1].name)).forEach(([k,t])=>{const o=document.createElement("option");o.value=k;o.textContent=t.name;$("qTeam").appendChild(o)});
-  [...new Set(d.games.flatMap(g=>g.stories.flatMap(s=>s.players)))].sort().forEach(n=>{const o=document.createElement("option");o.value=n;$("plist").appendChild(o)});
-  picksLabel();route();
-  if(!prefs)openSheet();
+getJSON("data/weeks.json").then(idx=>{
+  IDX=idx;
+  const latest=idx.weeks.filter(w=>w.status==="scored").slice(-1)[0];
+  return weekData(latest.n).then(d=>{
+    TEAMS=d.teams;
+    idx.weeks.forEach(w=>{if(w.status==="preview")w.teamsFrom=latest.n});
+    renderMenuWeeks();
+    Object.entries(TEAMS).sort((a,b)=>a[1].name.localeCompare(b[1].name)).forEach(([k,t])=>{const o=document.createElement("option");o.value=k;o.textContent=t.name;$("qTeam").appendChild(o)});
+    [...new Set(d.games.flatMap(g=>(g.stories||[]).flatMap(s=>s.players)))].sort().forEach(n=>{const o=document.createElement("option");o.value=n;$("plist").appendChild(o)});
+    picksLabel();route();
+    if(!prefs)openSheet();
+  });
 }).catch(()=>{$("app").innerHTML=`<div class="empty">This week's games didn't load. Try refreshing.</div>`});
 }
 </script>

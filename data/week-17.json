@@ -1,0 +1,122 @@
+{
+ "week": "Week 17",
+ "n": 17,
+ "dates": "Dec 31, 2026 to Jan 4, 2027",
+ "status": "preview",
+ "note": "",
+ "byes": [],
+ "games": [
+  {
+   "id": "w17-bal-cin",
+   "away": "BAL",
+   "home": "CIN",
+   "kickoff": "2026-12-31T20:15:00-05:00",
+   "tv": "Prime Video"
+  },
+  {
+   "id": "w17-no-atl",
+   "away": "NO",
+   "home": "ATL",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-sea-car",
+   "away": "SEA",
+   "home": "CAR",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-ind-cle",
+   "away": "IND",
+   "home": "CLE",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-nyg-dal",
+   "away": "NYG",
+   "home": "DAL",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-was-jax",
+   "away": "WAS",
+   "home": "JAX",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-buf-mia",
+   "away": "BUF",
+   "home": "MIA",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-den-ne",
+   "away": "DEN",
+   "home": "NE",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-min-nyj",
+   "away": "MIN",
+   "home": "NYJ",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-pit-ten",
+   "away": "PIT",
+   "home": "TEN",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-kc-lac",
+   "away": "KC",
+   "home": "LAC",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-lar-tb",
+   "away": "LAR",
+   "home": "TB",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-lv-ari",
+   "away": "LV",
+   "home": "ARI",
+   "kickoff": "2027-01-03T16:05:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-det-chi",
+   "away": "DET",
+   "home": "CHI",
+   "kickoff": "2027-01-03T16:25:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w17-phi-sf",
+   "away": "PHI",
+   "home": "SF",
+   "kickoff": "2027-01-03T20:20:00-05:00",
+   "tv": "NBC / Peacock"
+  },
+  {
+   "id": "w17-hou-gb",
+   "away": "HOU",
+   "home": "GB",
+   "kickoff": "2027-01-04T20:15:00-05:00",
+   "tv": "ESPN"
+  }
+ ]
+}

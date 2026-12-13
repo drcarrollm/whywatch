@@ -1,0 +1,1056 @@
+{
+ "week": "Week 14",
+ "n": 14,
+ "dates": "Dec 10 to Dec 14, 2026",
+ "updated": "Saturday, Dec 12, 2026",
+ "byes": [
+  "DAL",
+  "ARI"
+ ],
+ "status": "scored",
+ "teams": {
+  "BUF": {
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 10,
+   "l": 2,
+   "t": 0
+  },
+  "NE": {
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 7,
+   "l": 6,
+   "t": 0
+  },
+  "NYJ": {
+   "name": "New York Jets",
+   "short": "Jets",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 4,
+   "l": 8,
+   "t": 0
+  },
+  "MIA": {
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 1,
+   "l": 11,
+   "t": 0
+  },
+  "CIN": {
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 8,
+   "l": 4,
+   "t": 0
+  },
+  "PIT": {
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 8,
+   "l": 4,
+   "t": 0
+  },
+  "CLE": {
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 7,
+   "l": 5,
+   "t": 0
+  },
+  "BAL": {
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 4,
+   "l": 8,
+   "t": 0
+  },
+  "JAX": {
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 8,
+   "l": 4,
+   "t": 0
+  },
+  "HOU": {
+   "name": "Houston Texans",
+   "short": "Texans",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 5,
+   "l": 7,
+   "t": 0
+  },
+  "IND": {
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 3,
+   "l": 9,
+   "t": 0
+  },
+  "TEN": {
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 2,
+   "l": 10,
+   "t": 0
+  },
+  "DEN": {
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 9,
+   "l": 3,
+   "t": 0
+  },
+  "KC": {
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 9,
+   "l": 3,
+   "t": 0
+  },
+  "LV": {
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 5,
+   "l": 7,
+   "t": 0
+  },
+  "LAC": {
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 1,
+   "l": 11,
+   "t": 0
+  },
+  "NYG": {
+   "name": "New York Giants",
+   "short": "Giants",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 7,
+   "l": 4,
+   "t": 1
+  },
+  "WAS": {
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 5,
+   "l": 7,
+   "t": 1
+  },
+  "DAL": {
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 5,
+   "l": 8,
+   "t": 0
+  },
+  "PHI": {
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 4,
+   "l": 8,
+   "t": 0
+  },
+  "CHI": {
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 10,
+   "l": 2,
+   "t": 0
+  },
+  "DET": {
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 9,
+   "l": 3,
+   "t": 0
+  },
+  "MIN": {
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 10,
+   "l": 3,
+   "t": 0
+  },
+  "GB": {
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 7,
+   "l": 5,
+   "t": 0
+  },
+  "CAR": {
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 6,
+   "l": 6,
+   "t": 0
+  },
+  "TB": {
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 4,
+   "l": 8,
+   "t": 0
+  },
+  "ATL": {
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 3,
+   "l": 9,
+   "t": 0
+  },
+  "NO": {
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 3,
+   "l": 9,
+   "t": 0
+  },
+  "SF": {
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 11,
+   "l": 1,
+   "t": 0
+  },
+  "LAR": {
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 7,
+   "l": 5,
+   "t": 0
+  },
+  "SEA": {
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 7,
+   "l": 5,
+   "t": 0
+  },
+  "ARI": {
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 4,
+   "l": 9,
+   "t": 0
+  }
+ },
+ "games": [
+  {
+   "id": "w14-min-ne",
+   "away": "MIN",
+   "home": "NE",
+   "kickoff": "2026-12-10T20:15:00-05:00",
+   "tv": "Prime Video",
+   "fav": "MIN",
+   "line": 5.5,
+   "total": 39.5,
+   "qAdj": 0,
+   "stakes": 62,
+   "draft": 0,
+   "stakesWhy": "Both teams held wild-card spots going in. The loss drops New England to 7-6 in a crowded AFC wild-card race.",
+   "headline": "Already played: Minnesota won a 10-9 rock fight in Foxborough.",
+   "stories": [
+    {
+     "t": "Backup QB Tommy DeVito was coming off a 26-24 upset of Buffalo in his first start for the injured Drake Maye.",
+     "pts": 12,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tommy DeVito",
+      "Drake Maye"
+     ]
+    },
+    {
+     "t": "Minnesota brought one of the league's best defenses into Foxborough.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Justin Jefferson"
+     ]
+    }
+   ],
+   "watch": [
+    "Final: Vikings 10, Patriots 9.",
+    "The Patriots are now 7-6 and need help in the AFC wild-card race."
+   ],
+   "final": "Vikings 10, Patriots 9"
+  },
+  {
+   "id": "w14-chi-mia",
+   "away": "CHI",
+   "home": "MIA",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "CHI",
+   "line": 17.5,
+   "total": 40.5,
+   "qAdj": 0,
+   "stakes": 45,
+   "draft": 70,
+   "stakesWhy": "The Bears (10-2) are chasing San Francisco (11-1) for the NFC's only bye. The Dolphins (1-11) are in the race for the No. 1 pick.",
+   "headline": "The biggest mismatch of the week. Chicago needs it to keep pace with the 49ers; Miami is playing for draft position.",
+   "stories": [
+    {
+     "t": "Chicago leads the league in takeaways and interceptions and is the surprise of the NFC.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Caleb Williams",
+      "Rome Odunze"
+     ]
+    },
+    {
+     "t": "At 1-11, Miami is in the race for the No. 1 pick.",
+     "pts": 8,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Whether Chicago treats it like a must-win. A sloppy game here could cost them the No. 1 seed.",
+    "The 17.5-point line is the biggest of the week. Expect a blowout.",
+    "49ers fans: you're rooting for Miami."
+   ]
+  },
+  {
+   "id": "w14-den-nyj",
+   "away": "DEN",
+   "home": "NYJ",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "DEN",
+   "line": 3.5,
+   "total": 42.5,
+   "qAdj": 0,
+   "stakes": 58,
+   "draft": 30,
+   "stakesWhy": "The Broncos (9-3) are tied with Kansas City for the AFC West lead and are No. 2 in the AFC. The Jets (4-8) are playing out the string.",
+   "headline": "Denver needs to keep pace with Kansas City in the AFC West, on the road against a team with nothing to lose.",
+   "stories": [
+    {
+     "t": "Denver and Kansas City are both 9-3. Every week from here is part of the division race.",
+     "pts": 10,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Denver has Buffalo coming on Christmas, so it can't afford to drop this one.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Denver's offense on the road in December weather.",
+    "Chiefs-Bengals is at the same time, so watch the AFC West scoreboard.",
+    "A Jets upset would scramble the AFC seeding."
+   ]
+  },
+  {
+   "id": "w14-atl-cle",
+   "away": "ATL",
+   "home": "CLE",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "CLE",
+   "line": 3.5,
+   "total": 36.5,
+   "qAdj": 0,
+   "stakes": 55,
+   "draft": 20,
+   "stakesWhy": "The Browns (7-5) are one game out of a wild-card spot and still alive in the AFC North. The Falcons (3-9) are nearly eliminated.",
+   "headline": "Shedeur Sanders' second start, after he was named AFC Offensive Player of the Week.",
+   "stories": [
+    {
+     "t": "Shedeur Sanders took over after Deshaun Watson's season-ending injury and beat Cincinnati 27-10, throwing for two touchdowns and running for 75 yards.",
+     "pts": 15,
+     "tags": [
+      "rookies",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Shedeur Sanders",
+      "Deshaun Watson"
+     ]
+    },
+    {
+     "t": "Cleveland is still in both the AFC North and wild-card races.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Is Sanders the real thing? A second strong game against a weak team would say yes.",
+    "The 36.5 projected total is the lowest of the week, so expect defense.",
+    "Patriots and Texans fans: Cleveland is right behind you in the wild-card race."
+   ]
+  },
+  {
+   "id": "w14-tb-bal",
+   "away": "TB",
+   "home": "BAL",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "BAL",
+   "line": 1.5,
+   "total": 43.5,
+   "qAdj": 0,
+   "stakes": 30,
+   "draft": 25,
+   "stakesWhy": "Tampa Bay (4-8) is two games behind Carolina in the NFC South with two games left against the Panthers. Baltimore (4-8) is out of the AFC race.",
+   "headline": "Two 4-8 teams, but Tampa Bay is still alive in a weak division.",
+   "stories": [
+    {
+     "t": "The Bucs snapped a three-game losing streak by beating the Chargers 20-12.",
+     "pts": 5,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Baker Mayfield",
+      "Bucky Irving"
+     ]
+    },
+    {
+     "t": "Tampa Bay still plays Carolina twice. Win out and the NFC South is in play.",
+     "pts": 7,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Mayfield's turnovers. Tampa Bay can't afford another loss.",
+    "A coin-flip game between two teams that expected more.",
+    "Panthers fans: you want Baltimore."
+   ]
+  },
+  {
+   "id": "w14-ind-phi",
+   "away": "IND",
+   "home": "PHI",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "PHI",
+   "line": 3.5,
+   "total": 42.5,
+   "qAdj": 0,
+   "stakes": 8,
+   "draft": 40,
+   "stakesWhy": "Both teams are out of the race. The Colts (3-9) and Eagles (4-8) are playing for draft position.",
+   "headline": "Two disappointing seasons, though the Eagles' last two games have been wild shootouts.",
+   "stories": [
+    {
+     "t": "The Eagles' last two games have turned into shootouts, whatever the records say.",
+     "pts": 6,
+     "tags": [
+      "points"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Both teams came into the year expecting the playoffs and are now in the top-10 draft mix.",
+     "pts": 5,
+     "tags": [
+      "draft",
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Only if you want points without stakes.",
+    "Draft order: the loser moves up.",
+    "Coaching jobs: watch for signs either team has stopped playing."
+   ]
+  },
+  {
+   "id": "w14-ten-det",
+   "away": "TEN",
+   "home": "DET",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "DET",
+   "line": 10.5,
+   "total": 53.5,
+   "qAdj": 0,
+   "stakes": 55,
+   "draft": 50,
+   "stakesWhy": "The Lions (9-3) are in a three-way NFC North race with Chicago and Minnesota. The Titans (2-10) are in the race for the No. 1 pick.",
+   "headline": "The highest projected scoring game of the week, plus the Titans' rookie duo that just beat Washington.",
+   "stories": [
+    {
+     "t": "Cam Ward and Carnell Tate had their best game yet in a 27-20 win over Washington. Tate is in the Offensive Rookie of the Year race.",
+     "pts": 12,
+     "tags": [
+      "rookies"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Cam Ward",
+      "Carnell Tate"
+     ]
+    },
+    {
+     "t": "Detroit must keep winning in a division where Chicago is 10-2 and Minnesota is 10-3.",
+     "pts": 9,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Jahmyr Gibbs",
+      "Jared Goff"
+     ]
+    },
+    {
+     "t": "The 53.5 projected total is the highest of the week.",
+     "pts": 6,
+     "tags": [
+      "points"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Gibbs against a bad defense. Big numbers help his MVP case.",
+    "Tate's targets in the Rookie of the Year race.",
+    "Points. This is built to be a shootout."
+   ]
+  },
+  {
+   "id": "w14-no-car",
+   "away": "NO",
+   "home": "CAR",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "CAR",
+   "line": 6.5,
+   "total": 45.5,
+   "qAdj": 0,
+   "stakes": 55,
+   "draft": 25,
+   "stakesWhy": "The Panthers (6-6) lead the NFC South by two games over Tampa Bay. The Saints (3-9) are playing out the string.",
+   "headline": "Carolina needs to hold its two-game lead in the NFC South, with two games against Tampa Bay still to come.",
+   "stories": [
+    {
+     "t": "Carolina is the only team in its division at .500 or better.",
+     "pts": 7,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Kellen Moore is on the hot seat in New Orleans.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kellen Moore"
+     ]
+    }
+   ],
+   "watch": [
+    "Whether Carolina takes care of business at home.",
+    "Moore's Saints playing to save his job.",
+    "Bucs fans: you want New Orleans."
+   ]
+  },
+  {
+   "id": "w14-hou-was",
+   "away": "HOU",
+   "home": "WAS",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "HOU",
+   "line": 3.5,
+   "total": 44.5,
+   "qAdj": 0,
+   "stakes": 30,
+   "draft": 20,
+   "stakesWhy": "The Texans (5-7) are two games out of the last AFC wild card. The Commanders (5-7-1) are nearly out of the NFC race.",
+   "headline": "Two teams hanging on by a thread, and Washington's QB is banged up.",
+   "stories": [
+    {
+     "t": "Jayden Daniels hurt his ankle in the loss to Tennessee.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jayden Daniels"
+     ]
+    },
+    {
+     "t": "Houston lost a walk-off game in Pittsburgh last week and is running out of time.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "C.J. Stroud",
+      "Nico Collins"
+     ]
+    }
+   ],
+   "watch": [
+    "Who starts at QB for Washington.",
+    "Stroud needs a big December to save Houston's season.",
+    "The loser is close to finished."
+   ]
+  },
+  {
+   "id": "w14-kc-cin",
+   "away": "KC",
+   "home": "CIN",
+   "kickoff": "2026-12-13T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "KC",
+   "line": 1.5,
+   "total": 47.5,
+   "qAdj": 0,
+   "stakes": 78,
+   "draft": 0,
+   "stakesWhy": "The Chiefs (9-3) are tied for the AFC West lead and chasing Buffalo for the No. 1 seed. The Bengals (8-4) are tied with Pittsburgh for the AFC North lead. The winner may hold a playoff tiebreaker.",
+   "headline": "Mahomes vs. Burrow with AFC seeding on the line. Could be an AFC Championship preview.",
+   "stories": [
+    {
+     "t": "Joe Burrow may still be the MVP favorite, with 30 touchdowns and 7 interceptions, even after the loss to Cleveland.",
+     "pts": 14,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Joe Burrow",
+      "Ja'Marr Chase"
+     ]
+    },
+    {
+     "t": "Patrick Mahomes and the league's fourth-ranked defense are chasing Denver in the division and Buffalo for the top seed.",
+     "pts": 12,
+     "tags": [
+      "stars",
+      "race"
+     ],
+     "pos": [
+      "QB",
+      "Defense"
+     ],
+     "players": [
+      "Patrick Mahomes"
+     ]
+    },
+    {
+     "t": "This result could decide a tiebreaker in January.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Burrow against a top-five defense. This is an MVP-defining game.",
+    "Cincinnati bouncing back after losing to Cleveland.",
+    "The line is 1.5 points. Expect it to come down to the last possession."
+   ]
+  },
+  {
+   "id": "w14-lac-lv",
+   "away": "LAC",
+   "home": "LV",
+   "kickoff": "2026-12-13T16:05:00-05:00",
+   "tv": "CBS",
+   "fav": "LV",
+   "line": 3.5,
+   "total": 43.5,
+   "qAdj": 0,
+   "stakes": 15,
+   "draft": 75,
+   "stakesWhy": "Both teams are out of the race. The Chargers (1-11) are in the race for the No. 1 pick; the Raiders are 5-7.",
+   "headline": "Rookie QB Fernando Mendoza against Jim Harbaugh's 1-11 Chargers.",
+   "stories": [
+    {
+     "t": "Raiders rookie QB Fernando Mendoza is one of the two leading Offensive Rookie of the Year candidates.",
+     "pts": 12,
+     "tags": [
+      "rookies"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Fernando Mendoza"
+     ]
+    },
+    {
+     "t": "Jim Harbaugh's Chargers are 1-11, and a loss keeps them near the top of the draft.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "draft"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Jim Harbaugh"
+     ]
+    }
+   ],
+   "watch": [
+    "Mendoza's development. This is a Rookie of the Year audition.",
+    "Harbaugh's sideline. Is the team still playing for him?",
+    "Draft math: every Chargers loss matters."
+   ]
+  },
+  {
+   "id": "w14-nyg-sea",
+   "away": "NYG",
+   "home": "SEA",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "tv": "FOX",
+   "fav": "SEA",
+   "line": 7,
+   "total": 41.5,
+   "qAdj": 0,
+   "stakes": 68,
+   "draft": 0,
+   "stakesWhy": "The Giants (7-4-1) lead the NFC East by two games. The Seahawks (7-5) are tied with Green Bay and the Rams for the last NFC wild card.",
+   "headline": "The defending champions need a win, and the Giants are without their starting QB.",
+   "stories": [
+    {
+     "t": "The Giants lost starting QB Jaxson Dart to injury.",
+     "pts": 10,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jaxson Dart"
+     ]
+    },
+    {
+     "t": "Seattle, the reigning Super Bowl champion, is in a three-way tie for the last wild-card spot.",
+     "pts": 10,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Sam Darnold",
+      "Jaxon Smith-Njigba"
+     ]
+    },
+    {
+     "t": "Sam Darnold has been dealing with health and performance issues.",
+     "pts": 5,
+     "tags": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Sam Darnold"
+     ]
+    }
+   ],
+   "watch": [
+    "Who plays QB for the Giants, and can they hang around?",
+    "Seattle's run game after 36 points against Dallas.",
+    "Rams and Packers fans: this result moves your wild-card math."
+   ]
+  },
+  {
+   "id": "w14-lar-sf",
+   "away": "LAR",
+   "home": "SF",
+   "kickoff": "2026-12-13T16:25:00-05:00",
+   "tv": "FOX",
+   "fav": "SF",
+   "line": 3.5,
+   "total": 46.5,
+   "qAdj": 0,
+   "stakes": 82,
+   "draft": 0,
+   "stakesWhy": "The 49ers (11-1) can clinch the NFC West with a win. The Rams (7-5) are tied for the last wild card and need this badly.",
+   "headline": "The game of the week: San Francisco can clinch the division, and the Rams' season is on the line.",
+   "stories": [
+    {
+     "t": "Brock Purdy returned from his ankle injury and threw four touchdowns against the Giants.",
+     "pts": 12,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Brock Purdy"
+     ]
+    },
+    {
+     "t": "A Rams loss leaves them a game out of the playoffs with four weeks left.",
+     "pts": 12,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Matthew Stafford"
+     ]
+    },
+    {
+     "t": "NFC West rivalry. San Francisco beat the Rams in Week 1 in Melbourne, Australia.",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Three 49ers offensive players are listed as questionable.",
+     "pts": 4,
+     "tags": [],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Purdy's ankle. Is he moving like himself?",
+    "Stafford without his top receivers in a must-win game.",
+    "The 49ers clinch the division with a win."
+   ]
+  },
+  {
+   "id": "w14-buf-gb",
+   "away": "BUF",
+   "home": "GB",
+   "kickoff": "2026-12-13T20:20:00-05:00",
+   "tv": "NBC / Peacock",
+   "fav": "BUF",
+   "line": 2.5,
+   "total": 49.5,
+   "qAdj": 0,
+   "stakes": 72,
+   "draft": 0,
+   "stakesWhy": "The Bills (10-2) hold the AFC's No. 1 seed. The Packers (7-5) hold the NFC's last wild-card spot in a three-way tie.",
+   "headline": "The AFC's top seed at Lambeau in December, at the start of Buffalo's toughest stretch.",
+   "stories": [
+    {
+     "t": "Buffalo's next three are at Green Bay, Chicago, then at Denver on Christmas. The No. 1 seed gets decided here.",
+     "pts": 12,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Josh Allen",
+      "James Cook"
+     ]
+    },
+    {
+     "t": "The Bills are coming off a stunning loss to backup QB Tommy DeVito and the Patriots.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Green Bay ranks 8th in turnover differential; Buffalo ranks 23rd.",
+     "pts": 6,
+     "tags": [],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Jordan Love"
+     ]
+    }
+   ],
+   "watch": [
+    "Josh Allen's turnovers. They've been Buffalo's problem.",
+    "Lambeau in December. Weather can flip this one.",
+    "Packers fans: this is a must-win to stay in the wild-card spot."
+   ]
+  },
+  {
+   "id": "w14-pit-jax",
+   "away": "PIT",
+   "home": "JAX",
+   "kickoff": "2026-12-14T20:15:00-05:00",
+   "tv": "ESPN",
+   "fav": "JAX",
+   "line": 6.5,
+   "total": 41.5,
+   "qAdj": 0,
+   "stakes": 72,
+   "draft": 0,
+   "stakesWhy": "Both teams are 8-4 and lead their divisions. A Jaguars win moves them toward clinching the AFC South; a Steelers win keeps Pittsburgh ahead of Cincinnati.",
+   "headline": "Two division leaders on Monday night, and Pittsburgh's quarterback situation is still a story.",
+   "stories": [
+    {
+     "t": "Mason Rudolph has won two straight starts since Aaron Rodgers left, including a walk-off win over Houston.",
+     "pts": 12,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Mason Rudolph",
+      "Aaron Rodgers",
+      "Mike McCarthy"
+     ]
+    },
+    {
+     "t": "Jacksonville has lost two of its last three after Trevor Lawrence's rough game in Chicago.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Trevor Lawrence"
+     ]
+    },
+    {
+     "t": "Jacksonville is 4-0 against the spread at home.",
+     "pts": 4,
+     "tags": [],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Lawrence's bounce-back after a rough outing.",
+    "Rudolph on the road against a good team. Is this sustainable?",
+    "Bengals fans: a Steelers loss helps you in the AFC North."
+   ]
+  }
+ ]
+}

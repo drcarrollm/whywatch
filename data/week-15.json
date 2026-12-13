@@ -1,0 +1,122 @@
+{
+ "week": "Week 15",
+ "n": 15,
+ "dates": "Dec 17 to Dec 21, 2026",
+ "status": "preview",
+ "note": "",
+ "byes": [],
+ "games": [
+  {
+   "id": "w15-sf-lac",
+   "away": "SF",
+   "home": "LAC",
+   "kickoff": "2026-12-17T20:15:00-05:00",
+   "tv": "Prime Video"
+  },
+  {
+   "id": "w15-sea-phi",
+   "away": "SEA",
+   "home": "PHI",
+   "kickoff": "2026-12-19T17:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-chi-buf",
+   "away": "CHI",
+   "home": "BUF",
+   "kickoff": "2026-12-19T20:20:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-cin-car",
+   "away": "CIN",
+   "home": "CAR",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-mia-gb",
+   "away": "MIA",
+   "home": "GB",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-jax-hou",
+   "away": "JAX",
+   "home": "HOU",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-cle-nyg",
+   "away": "CLE",
+   "home": "NYG",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-ind-ten",
+   "away": "IND",
+   "home": "TEN",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-bal-pit",
+   "away": "BAL",
+   "home": "PIT",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-no-tb",
+   "away": "NO",
+   "home": "TB",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-atl-was",
+   "away": "ATL",
+   "home": "WAS",
+   "kickoff": "2026-12-20T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-nyj-ari",
+   "away": "NYJ",
+   "home": "ARI",
+   "kickoff": "2026-12-20T16:05:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-den-lv",
+   "away": "DEN",
+   "home": "LV",
+   "kickoff": "2026-12-20T16:25:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-dal-lar",
+   "away": "DAL",
+   "home": "LAR",
+   "kickoff": "2026-12-20T16:25:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w15-det-min",
+   "away": "DET",
+   "home": "MIN",
+   "kickoff": "2026-12-20T20:20:00-05:00",
+   "tv": "NBC / Peacock"
+  },
+  {
+   "id": "w15-ne-kc",
+   "away": "NE",
+   "home": "KC",
+   "kickoff": "2026-12-21T20:15:00-05:00",
+   "tv": "ESPN"
+  }
+ ]
+}

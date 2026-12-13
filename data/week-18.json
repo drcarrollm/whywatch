@@ -1,0 +1,122 @@
+{
+ "week": "Week 18",
+ "n": 18,
+ "dates": "Jan 9 to Jan 10, 2027",
+ "status": "preview",
+ "note": "The league sets Week 18 days and times after Week 17, so every game is listed for Sunday until then.",
+ "byes": [],
+ "games": [
+  {
+   "id": "w18-nyj-buf",
+   "away": "NYJ",
+   "home": "BUF",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-atl-car",
+   "away": "ATL",
+   "home": "CAR",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-cle-cin",
+   "away": "CLE",
+   "home": "CIN",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-jax-ind",
+   "away": "JAX",
+   "home": "IND",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-sf-ari",
+   "away": "SF",
+   "home": "ARI",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-lac-den",
+   "away": "LAC",
+   "home": "DEN",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-det-gb",
+   "away": "DET",
+   "home": "GB",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-ten-hou",
+   "away": "TEN",
+   "home": "HOU",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-lv-kc",
+   "away": "LV",
+   "home": "KC",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-chi-min",
+   "away": "CHI",
+   "home": "MIN",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-tb-no",
+   "away": "TB",
+   "home": "NO",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-mia-ne",
+   "away": "MIA",
+   "home": "NE",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-phi-nyg",
+   "away": "PHI",
+   "home": "NYG",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-sea-lar",
+   "away": "SEA",
+   "home": "LAR",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-pit-bal",
+   "away": "PIT",
+   "home": "BAL",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w18-dal-was",
+   "away": "DAL",
+   "home": "WAS",
+   "kickoff": "2027-01-10T13:00:00-05:00",
+   "tv": ""
+  }
+ ]
+}

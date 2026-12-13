@@ -1,0 +1,122 @@
+{
+ "week": "Week 16",
+ "n": 16,
+ "dates": "Dec 24 to Dec 28, 2026",
+ "status": "preview",
+ "note": "Three games on Christmas Day.",
+ "byes": [],
+ "games": [
+  {
+   "id": "w16-hou-phi",
+   "away": "HOU",
+   "home": "PHI",
+   "kickoff": "2026-12-24T20:15:00-05:00",
+   "tv": "Prime Video"
+  },
+  {
+   "id": "w16-gb-chi",
+   "away": "GB",
+   "home": "CHI",
+   "kickoff": "2026-12-25T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-buf-den",
+   "away": "BUF",
+   "home": "DEN",
+   "kickoff": "2026-12-25T16:30:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-lar-sea",
+   "away": "LAR",
+   "home": "SEA",
+   "kickoff": "2026-12-25T20:15:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-tb-atl",
+   "away": "TB",
+   "home": "ATL",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-cin-ind",
+   "away": "CIN",
+   "home": "IND",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-lac-mia",
+   "away": "LAC",
+   "home": "MIA",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-was-min",
+   "away": "WAS",
+   "home": "MIN",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-ari-no",
+   "away": "ARI",
+   "home": "NO",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-ne-nyj",
+   "away": "NE",
+   "home": "NYJ",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-car-pit",
+   "away": "CAR",
+   "home": "PIT",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-cle-bal",
+   "away": "CLE",
+   "home": "BAL",
+   "kickoff": "2026-12-27T13:00:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-ten-lv",
+   "away": "TEN",
+   "home": "LV",
+   "kickoff": "2026-12-27T16:05:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-sf-kc",
+   "away": "SF",
+   "home": "KC",
+   "kickoff": "2026-12-27T16:25:00-05:00",
+   "tv": ""
+  },
+  {
+   "id": "w16-jax-dal",
+   "away": "JAX",
+   "home": "DAL",
+   "kickoff": "2026-12-27T20:20:00-05:00",
+   "tv": "NBC / Peacock"
+  },
+  {
+   "id": "w16-nyg-det",
+   "away": "NYG",
+   "home": "DET",
+   "kickoff": "2026-12-28T20:15:00-05:00",
+   "tv": "ESPN"
+  }
+ ]
+}
