@@ -1,0 +1,747 @@
+{
+ "sport": "cfb",
+ "week": "Playoff first round",
+ "n": 2,
+ "dates": "Dec 18 to 24",
+ "updated": "Saturday, Dec 12, 2026",
+ "status": "scored",
+ "asof": "Saturday, Dec 12, 2026",
+ "byes": [],
+ "games": [
+  {
+   "id": "c2-bocaratonb",
+   "away": "UCONN",
+   "home": "FLORIDAATL",
+   "kickoff": "2026-12-18T11:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Boca Raton Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Boca Raton Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "FLORIDAATL",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-gasparilla",
+   "away": "CINCINNATI",
+   "home": "ALABAMA",
+   "kickoff": "2026-12-18T14:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Gasparilla Bowl",
+   "neutral": true,
+   "stakes": 22,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Alabama was one of the last two teams left out of the playoff.",
+     "pts": 10,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "No. 13 Alabama closes its season.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Alabama, one of the last teams left out of the playoff, settles for the Gasparilla Bowl.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 3.5,
+   "fav": "ALABAMA",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-iu-byu",
+   "away": "IU",
+   "home": "BYU",
+   "kickoff": "2026-12-18T20:00:00-05:00",
+   "tv": "ABC/ESPN",
+   "site": "LaVell Edwards Stadium, Provo, Utah",
+   "title": "CFP First Round",
+   "neutral": false,
+   "stakes": 86,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Defending national champion Indiana starts its title defense on the road.",
+     "pts": 12,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [],
+     "players": [
+      "Josh Hoover",
+      "Curt Cignetti"
+     ]
+    },
+    {
+     "t": "Indiana coach Curt Cignetti called the seeding 'corrupted and rigged' after the Big Ten champs were sent to Provo.",
+     "pts": 10,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Curt Cignetti"
+     ]
+    },
+    {
+     "t": "BYU has won 14 straight night games at home.",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Close to a coin flip: Indiana is about a 1.5-point favorite.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "The defending champion plays a road playoff game it thinks it shouldn't have to, at night in Provo.",
+   "stakesWhy": "Win or go home. The winner plays No. 1 Georgia in the Peach Bowl quarterfinal on New Year's Day.",
+   "watch": [
+    "Indiana QB Josh Hoover against a BYU crowd that has turned night games into a fortress.",
+    "Indiana playing angry after the seeding fight.",
+    "A close game: the line is under two points."
+   ],
+   "qAdj": 0,
+   "line": 1.5,
+   "fav": "IU",
+   "total": 42.5
+  },
+  {
+   "id": "c2-iowa-tenn",
+   "away": "IOWA",
+   "home": "TENN",
+   "kickoff": "2026-12-19T12:00:00-05:00",
+   "tv": "ABC/ESPN",
+   "site": "Neyland Stadium, Knoxville, Tenn.",
+   "title": "CFP First Round",
+   "neutral": false,
+   "stakes": 86,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Two elite defenses. Tennessee leads the country with 51 sacks, a program record.",
+     "pts": 10,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Xavier Gilliam",
+      "Arion Carter",
+      "TJ Metcalf"
+     ]
+    },
+    {
+     "t": "The projected total of about 37 points is the lowest of the playoff, so every score matters.",
+     "pts": 6,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Big Ten vs. SEC in front of 100,000 at Neyland.",
+     "pts": 6,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": [
+      "DeSean Bishop"
+     ]
+    }
+   ],
+   "headline": "A defensive slugfest at Neyland: Tennessee's record-setting pass rush against Iowa's stingy defense.",
+   "stakesWhy": "Win or go home. The winner plays No. 3 Notre Dame in the Cotton Bowl quarterfinal on New Year's Day.",
+   "watch": [
+    "Tennessee's pass rush against Iowa's offensive line.",
+    "Field position and turnovers. One mistake could decide it.",
+    "Neyland Stadium in a home playoff game."
+   ],
+   "qAdj": 0,
+   "line": 3.5,
+   "fav": "TENN",
+   "total": 36.5
+  },
+  {
+   "id": "c2-bsu-tex",
+   "away": "BSU",
+   "home": "TEX",
+   "kickoff": "2026-12-19T15:30:00-05:00",
+   "tv": "TNT/TBS/truTV",
+   "site": "Darrell K Royal Stadium, Austin, Texas",
+   "title": "CFP First Round",
+   "neutral": false,
+   "stakes": 80,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Texas is about a 21-point favorite, the biggest first-round line in the 12-team playoff era.",
+     "pts": 6,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Arch Manning leads Texas after a loss in the SEC title game.",
+     "pts": 10,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Arch Manning"
+     ]
+    },
+    {
+     "t": "Boise State brings a 1,500-yard rusher, Dylan Riley, and the underdog tradition of a program that has pulled big upsets before.",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Dylan Riley"
+     ]
+    }
+   ],
+   "headline": "Arch Manning and Texas are heavy favorites, but Boise State has made a habit of ruining big programs' plans.",
+   "stakesWhy": "Win or go home. The winner plays No. 4 Wake Forest in the Rose Bowl quarterfinal on New Year's Day.",
+   "watch": [
+    "Whether Boise State can run the ball and keep it close into the second half.",
+    "Manning's decision-making after the SEC title loss.",
+    "Upset watch: the 12 seed has the longest odds of any team in the field."
+   ],
+   "qAdj": 0,
+   "line": 21,
+   "fav": "TEX",
+   "total": 50.5
+  },
+  {
+   "id": "c2-ttu-mia",
+   "away": "TTU",
+   "home": "MIA",
+   "kickoff": "2026-12-19T19:30:00-05:00",
+   "tv": "TNT/TBS/truTV",
+   "site": "Hard Rock Stadium, Miami Gardens, Fla.",
+   "title": "CFP First Round",
+   "neutral": false,
+   "stakes": 88,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Miami QB Darian Mensah is a Heisman finalist.",
+     "pts": 12,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Darian Mensah"
+     ]
+    },
+    {
+     "t": "Texas Tech QB Tommy Castellanos faces Miami for the third time, each time with a different school.",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tommy Castellanos"
+     ]
+    },
+    {
+     "t": "Miami lost the ACC title game to Wake Forest 34-31 and gets a chance to bounce back at home.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "A Heisman finalist at quarterback, a revenge-tour QB on the other side, and prime time in Miami.",
+   "stakesWhy": "Win or go home. The winner plays No. 2 Utah in the Fiesta Bowl quarterfinal on Dec. 30.",
+   "watch": [
+    "Mensah's big-play passing.",
+    "Castellanos in his third shot at Miami.",
+    "Miami's response to losing the ACC title game."
+   ],
+   "qAdj": 0,
+   "line": 6.5,
+   "fav": "MIA"
+  },
+  {
+   "id": "c2-myrtlebeac",
+   "away": "APPALACHIA",
+   "home": "MIDDLETENN",
+   "kickoff": "2026-12-21T11:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Myrtle Beach Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Myrtle Beach Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "MIDDLETENN",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-famousidah",
+   "away": "WESTERNMIC",
+   "home": "TEXASSTATE",
+   "kickoff": "2026-12-21T14:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Famous Idaho Potato Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Famous Idaho Potato Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "TEXASSTATE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-puertorico",
+   "away": "DELAWARE",
+   "home": "MIAMIOHIO",
+   "kickoff": "2026-12-22T13:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Puerto Rico Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "The first Puerto Rico Bowl.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "The first Puerto Rico Bowl.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "MIAMIOHIO",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-curebowl",
+   "away": "TOLEDO",
+   "home": "GEORGIASOU",
+   "kickoff": "2026-12-22T17:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Cure Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Cure Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "GEORGIASOU",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-independen",
+   "away": "ARIZONASTA",
+   "home": "WASHINGTON",
+   "kickoff": "2026-12-22T20:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Independence Bowl",
+   "neutral": true,
+   "stakes": 22,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "No. 22 Washington closes its season.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "No. 22 Washington closes its season.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 2.5,
+   "fav": "WASHINGTON",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-neworleans",
+   "away": "LOUISIANA",
+   "home": "JACKSONVIL",
+   "kickoff": "2026-12-23T14:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "New Orleans Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "New Orleans Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "JACKSONVIL",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-armedforce",
+   "away": "UTSA",
+   "home": "AIRFORCE",
+   "kickoff": "2026-12-23T17:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Armed Forces Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Armed Forces Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "AIRFORCE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-poinsettia",
+   "away": "STANFORD",
+   "home": "OREGONSTAT",
+   "kickoff": "2026-12-23T19:30:00-05:00",
+   "tv": "The CW",
+   "site": "",
+   "title": "Poinsettia Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Poinsettia Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "OREGONSTAT",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-friscobowl",
+   "away": "LIBERTY",
+   "home": "NEWMEXICO",
+   "kickoff": "2026-12-23T21:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Frisco Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Frisco Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "NEWMEXICO",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-newmexicob",
+   "away": "WYOMING",
+   "home": "TULANE",
+   "kickoff": "2026-12-24T14:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "New Mexico Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "New Mexico Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "TULANE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c2-hawaiibowl",
+   "away": "SANDIEGOST",
+   "home": "UNLV",
+   "kickoff": "2026-12-24T19:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Hawai'i Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Hawai'i Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "UNLV",
+   "total": 50,
+   "lineEst": true
+  }
+ ]
+}

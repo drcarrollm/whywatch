@@ -1,0 +1,380 @@
+{
+ "sport": "cfb",
+ "week": "Holiday bowls",
+ "n": 3,
+ "dates": "Dec 26 to 29",
+ "updated": "Saturday, Dec 12, 2026",
+ "status": "projected",
+ "asof": "Saturday, Dec 12, 2026",
+ "byes": [],
+ "games": [
+  {
+   "id": "c3-pinstripeb",
+   "away": "VIRGINIA",
+   "home": "NORTHWESTE",
+   "kickoff": "2026-12-26T12:00:00-05:00",
+   "tv": "ABC",
+   "site": "",
+   "title": "Pinstripe Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Pinstripe Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "NORTHWESTE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-fenwaybowl",
+   "away": "JAMESMADIS",
+   "home": "PITT",
+   "kickoff": "2026-12-26T14:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Fenway Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Fenway Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "PITT",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-dukesmayob",
+   "away": "ILLINOIS",
+   "home": "NORTHCAROL",
+   "kickoff": "2026-12-26T15:30:00-05:00",
+   "tv": "ABC",
+   "site": "",
+   "title": "Duke's Mayo Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Duke's Mayo Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "NORTHCAROL",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-68ventures",
+   "away": "MARSHALL",
+   "home": "CENTRALMIC",
+   "kickoff": "2026-12-26T17:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "68 Ventures Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "68 Ventures Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "CENTRALMIC",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-cactusbowl",
+   "away": "MINNESOTA",
+   "home": "UCF",
+   "kickoff": "2026-12-26T19:30:00-05:00",
+   "tv": "ABC",
+   "site": "",
+   "title": "Cactus Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Cactus Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "UCF",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-militarybo",
+   "away": "ARMY",
+   "home": "VIRGINIATE",
+   "kickoff": "2026-12-28T14:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Military Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Military Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "VIRGINIATE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-holidaybow",
+   "away": "DUKE",
+   "home": "ARIZONA",
+   "kickoff": "2026-12-28T17:00:00-05:00",
+   "tv": "The CW",
+   "site": "",
+   "title": "Holiday Bowl",
+   "neutral": true,
+   "stakes": 22,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "No. 16 Arizona closes its season.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "No. 16 Arizona closes its season.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 3.5,
+   "fav": "ARIZONA",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-birmingham",
+   "away": "EASTCAROLI",
+   "home": "SOUTHCAROL",
+   "kickoff": "2026-12-29T14:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Birmingham Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Birmingham Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "SOUTHCAROL",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-poptartsbo",
+   "away": "OKLAHOMAST",
+   "home": "CLEMSON",
+   "kickoff": "2026-12-29T17:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Pop-Tarts Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Pop-Tarts Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "CLEMSON",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c3-alamobowl",
+   "away": "HOUSTON",
+   "home": "OREGON",
+   "kickoff": "2026-12-29T21:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Alamo Bowl",
+   "neutral": true,
+   "stakes": 40,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Two ranked teams: No. 18 Houston and No. 17 Oregon.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Two ranked teams: No. 18 Houston and No. 17 Oregon.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "OREGON",
+   "total": 50,
+   "lineEst": true
+  }
+ ]
+}

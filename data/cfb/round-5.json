@@ -1,0 +1,62 @@
+{
+ "sport": "cfb",
+ "week": "Semifinals",
+ "n": 5,
+ "dates": "Jan 14 to 15",
+ "updated": "Saturday, Dec 12, 2026",
+ "status": "projected",
+ "asof": "Saturday, Dec 12, 2026",
+ "byes": [],
+ "games": [
+  {
+   "id": "c5-orange",
+   "away": "W-SF1",
+   "home": "W-SF1B",
+   "kickoff": "2027-01-14T19:30:00-05:00",
+   "tv": "TNT/truTV",
+   "site": "Hard Rock Stadium, Miami Gardens, Fla.",
+   "title": "CFP Semifinal: Orange Bowl",
+   "neutral": true,
+   "stakes": 96,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Matchup: the Rose Bowl winner against the Peach Bowl winner.",
+     "pts": 4,
+     "tags": [],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "A spot in the national championship game.",
+   "stakesWhy": "Win and play for the national title in Las Vegas.",
+   "watch": [],
+   "qAdj": 0
+  },
+  {
+   "id": "c5-sugar",
+   "away": "W-SF2",
+   "home": "W-SF2B",
+   "kickoff": "2027-01-15T19:30:00-05:00",
+   "tv": "ABC/ESPN",
+   "site": "Caesars Superdome, New Orleans",
+   "title": "CFP Semifinal: Sugar Bowl",
+   "neutral": true,
+   "stakes": 96,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Matchup: the Cotton Bowl winner against the Fiesta Bowl winner.",
+     "pts": 4,
+     "tags": [],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "A spot in the national championship game.",
+   "stakesWhy": "Win and play for the national title in Las Vegas.",
+   "watch": [],
+   "qAdj": 0
+  }
+ ]
+}

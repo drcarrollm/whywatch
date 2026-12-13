@@ -1,0 +1,162 @@
+{
+ "sport": "cfb",
+ "week": "Early bowls",
+ "n": 1,
+ "dates": "Dec 12 to 16",
+ "updated": "Saturday, Dec 12, 2026",
+ "status": "scored",
+ "asof": "Saturday, Dec 12, 2026",
+ "byes": [],
+ "games": [
+  {
+   "id": "c1-celebratio",
+   "away": "PRAIRIEVIE",
+   "home": "SCSTATE",
+   "kickoff": "2026-12-12T12:00:00-05:00",
+   "tv": "ABC",
+   "site": "",
+   "title": "Celebration Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "The HBCU national championship game between the SWAC and MEAC champions.",
+     "pts": 10,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "The HBCU national championship game between the SWAC and MEAC champions.",
+   "stakesWhy": "The HBCU national championship. For these two programs this is the biggest game of the year.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "SCSTATE",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c1-salutetove",
+   "away": "KENNESAWST",
+   "home": "TULSA",
+   "kickoff": "2026-12-15T17:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Salute to Veterans Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Salute to Veterans Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "TULSA",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c1-friscofoot",
+   "away": "BUFFALO",
+   "home": "NORTHTEXAS",
+   "kickoff": "2026-12-15T21:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Frisco Football Classic",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Frisco Football Classic: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "NORTHTEXAS",
+   "total": 50,
+   "lineEst": true
+  },
+  {
+   "id": "c1-sanjuanbow",
+   "away": "SOUTHALABA",
+   "home": "FRESNOSTAT",
+   "kickoff": "2026-12-16T19:30:00-05:00",
+   "tv": "CBSSN",
+   "site": "",
+   "title": "San Juan Bowl",
+   "neutral": true,
+   "stakes": 12,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "San Juan Bowl: a bowl game to have on in the background.",
+   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Young players getting a head start on next season.",
+    "Coaches using the extra practices to try new things."
+   ],
+   "qAdj": 0,
+   "line": 0.5,
+   "fav": "FRESNOSTAT",
+   "total": 50,
+   "lineEst": true
+  }
+ ],
+ "note": "The Celebration Bowl was played Saturday, Dec. 12."
+}

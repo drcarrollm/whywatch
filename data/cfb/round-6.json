@@ -1,0 +1,39 @@
+{
+ "sport": "cfb",
+ "week": "National championship",
+ "n": 6,
+ "dates": "Jan 25",
+ "updated": "Saturday, Dec 12, 2026",
+ "status": "projected",
+ "asof": "Saturday, Dec 12, 2026",
+ "byes": [],
+ "games": [
+  {
+   "id": "c6-title",
+   "away": "W-ORANGE",
+   "home": "W-SUGAR",
+   "kickoff": "2027-01-25T19:30:00-05:00",
+   "tv": "ABC/ESPN",
+   "site": "Allegiant Stadium, Las Vegas",
+   "title": "CFP National Championship",
+   "neutral": true,
+   "stakes": 100,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "The last 12-team playoff: the field expands to 24 teams next season.",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "The national championship.",
+   "stakesWhy": "Winner takes the national title.",
+   "watch": [],
+   "qAdj": 0
+  }
+ ]
+}

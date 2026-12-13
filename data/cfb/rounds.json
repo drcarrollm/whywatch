@@ -1,0 +1,58 @@
+{
+ "weeks": [
+  {
+   "n": 1,
+   "label": "Early bowls",
+   "dates": "Dec 12 to 16",
+   "file": "data/cfb/round-1.json",
+   "start": "2026-12-12",
+   "end": "2026-12-17",
+   "status": "scored"
+  },
+  {
+   "n": 2,
+   "label": "Playoff first round",
+   "dates": "Dec 18 to 24",
+   "file": "data/cfb/round-2.json",
+   "start": "2026-12-18",
+   "end": "2026-12-25",
+   "status": "scored"
+  },
+  {
+   "n": 3,
+   "label": "Holiday bowls",
+   "dates": "Dec 26 to 29",
+   "file": "data/cfb/round-3.json",
+   "start": "2026-12-26",
+   "end": "2026-12-29",
+   "status": "projected"
+  },
+  {
+   "n": 4,
+   "label": "Quarterfinals and New Year's",
+   "dates": "Dec 30 to Jan 2",
+   "file": "data/cfb/round-4.json",
+   "start": "2026-12-30",
+   "end": "2027-01-03",
+   "status": "projected"
+  },
+  {
+   "n": 5,
+   "label": "Semifinals",
+   "dates": "Jan 14 to 15",
+   "file": "data/cfb/round-5.json",
+   "start": "2027-01-04",
+   "end": "2027-01-16",
+   "status": "projected"
+  },
+  {
+   "n": 6,
+   "label": "National championship",
+   "dates": "Jan 25",
+   "file": "data/cfb/round-6.json",
+   "start": "2027-01-17",
+   "end": "2027-01-26",
+   "status": "projected"
+  }
+ ]
+}
