@@ -26,7 +26,12 @@ Set in "Your picks" and saved as `level` in the `whywatch.prefs.v1` preferences:
 - `three`: three short sentences, the Weekend Warrior summary.
 - `players`: `[{name, team, pos, note}]`. `injuries`: `[{name, team, status, note}]`. `coaches`: `[{name, team, note}]`.
 - `matchups`, `fantasy`: lists of sentences.
-- `reading`: `[{title, source, url}]`. Only use URLs that came from real search results or that you fetched. Aim for ESPN, Bleacher Report, The Ringer, SI, CBS, NFL.com, team sites, local papers and fan blogs. No sports-reference sites.
+- `reading`: `[{title, source, url}]`. Only use URLs that came from real search results or that you fetched. Find them with web searches, game by game. Core sources, every week:
+  - Fan blogs (a consistent source): the SB Nation blog for each team (list in `BLOG` in index.html), plus other well-known team blogs.
+  - National outlets: ESPN, Sports Illustrated, Bleacher Report, The Ringer, FOX Sports.
+  - National newspapers: The New York Times (and The Athletic), The Washington Post, USA Today, The Wall Street Journal, the Los Angeles Times.
+  - Also: NFL.com, CBS Sports, team sites and local papers in each team's city.
+  Aim for a mix on each Film Room game: at least one fan blog, one national outlet and one newspaper where real ones exist. No sports-reference sites.
 - `film`: true for full Film Room games.
 - `tv`: networks separated by `/` (CBS, FOX, NBC, ABC, ESPN, Prime Video, NFL Network, Peacock, TNT, TBS, truTV, CBSSN, The CW, Netflix). The app turns these into streaming and free antenna options.
 - College only: `venue: {name, city, roof, lat, lon}`. NFL venues come from `data/stadiums.json` by home team. `roof` is `open`, `dome`, `covered` or `retractable`; open-air games get a live kickoff forecast from Open-Meteo within 14 days.
