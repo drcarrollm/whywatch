@@ -434,9 +434,10 @@ function teamLinks(g){
     <li><a href="https://www.${BLOG[k]}" target="_blank" rel="noopener"><b>Fan blog</b><span>${esc(BLOG[k])} (SB Nation)</span></a></li></ul></li>`}).join("");
   return `<div class="panel"><h2>Depth charts and team pages</h2><ul style="list-style:none;padding:0">${out}</ul></div>`;
 }
+const PAY=/nytimes\.com|theathletic\.com|washingtonpost\.com|wsj\.com|latimes\.com|bostonglobe\.com/;
 function readPanel(g,max){
   const r=(g.reading||[]).slice(0,max);if(!r.length)return "";
-  return `<div class="panel"><h2>Read more</h2><ul class="reads">${r.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b><span>${esc(x.source)}</span></a></li>`).join("")}</ul></div>`;
+  return `<div class="panel"><h2>Read more</h2><ul class="reads">${r.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b><span>${esc(x.source)}${PAY.test(x.url)?" · subscription":""}</span></a></li>`).join("")}</ul></div>`;
 }
 const threeOf=g=>(g.three&&g.three.length?g.three:(g.watch&&g.watch.length?g.watch:g.stories.map(s=>s.t))).slice(0,3);
 function peoplePanel(g,full){
