@@ -2,7 +2,7 @@
  "week": "Week 14",
  "n": 14,
  "dates": "Dec 10 to Dec 14, 2026",
- "updated": "Saturday, Dec 12, 2026",
+ "updated": "Tuesday, Dec 15, 2026, 5:10 PM",
  "byes": [
   "DAL",
   "ARI"
@@ -392,7 +392,7 @@
     "The 17.5-point line is the biggest of the week. Expect a blowout.",
     "49ers fans: you're rooting for Miami."
    ],
-   "final": "Bears won"
+   "final": "Bears 29, Dolphins 23"
   },
   {
    "id": "w14-den-nyj",
@@ -433,7 +433,7 @@
     "Chiefs-Bengals is at the same time, so watch the AFC West scoreboard.",
     "A Jets upset would scramble the AFC seeding."
    ],
-   "final": "Broncos won"
+   "final": "Broncos 24, Jets 22"
   },
   {
    "id": "w14-atl-cle",
@@ -480,7 +480,7 @@
     "The 36.5 projected total is the lowest of the week, so expect defense.",
     "Patriots and Texans fans: Cleveland is right behind you in the wild-card race."
    ],
-   "final": "Browns won"
+   "final": "Browns 27, Falcons 13"
   },
   {
    "id": "w14-tb-bal",
@@ -524,7 +524,7 @@
     "A coin-flip game between two teams that expected more.",
     "Panthers fans: you want Baltimore."
    ],
-   "final": "Buccaneers won"
+   "final": "Buccaneers 33, Ravens 32"
   },
   {
    "id": "w14-ind-phi",
@@ -566,7 +566,7 @@
     "Draft order: the loser moves up.",
     "Coaching jobs: watch for signs either team has stopped playing."
    ],
-   "final": "Colts won"
+   "final": "Colts 27, Eagles 0"
   },
   {
    "id": "w14-ten-det",
@@ -625,7 +625,7 @@
     "Tate's targets in the Rookie of the Year race.",
     "Points. This is built to be a shootout."
    ],
-   "final": "Lions won"
+   "final": "Lions 31, Titans 24"
   },
   {
    "id": "w14-no-car",
@@ -670,7 +670,7 @@
     "Moore's Saints playing to save his job.",
     "Bucs fans: you want New Orleans."
    ],
-   "final": "Panthers won"
+   "final": "Panthers 52, Saints 35"
   },
   {
    "id": "w14-hou-was",
@@ -718,7 +718,7 @@
     "Stroud needs a big December to save Houston's season.",
     "The loser is close to finished."
    ],
-   "final": "Commanders won"
+   "final": "Commanders 22, Texans 19 (OT)"
   },
   {
    "id": "w14-kc-cin",
@@ -829,7 +829,7 @@
     "Harbaugh's sideline. Is the team still playing for him?",
     "Draft math: every Chargers loss matters."
    ],
-   "final": "Chargers won"
+   "final": "Chargers 41, Raiders 18"
   },
   {
    "id": "w14-nyg-sea",
@@ -888,7 +888,7 @@
     "Seattle's run game after 36 points against Dallas.",
     "Rams and Packers fans: this result moves your wild-card math."
    ],
-   "final": "Seahawks won"
+   "final": "Seahawks 38, Giants 10"
   },
   {
    "id": "w14-lar-sf",
@@ -951,7 +951,7 @@
     "Stafford without his top receivers in a must-win game.",
     "The 49ers clinch the division with a win."
    ],
-   "final": "49ers won"
+   "final": "49ers 27, Rams 12"
   },
   {
    "id": "w14-buf-gb",
@@ -1006,7 +1006,7 @@
     "Lambeau in December. Weather can flip this one.",
     "Packers fans: this is a must-win to stay in the wild-card spot."
    ],
-   "final": "Bills won"
+   "final": "Bills 40, Packers 37"
   },
   {
    "id": "w14-pit-jax",

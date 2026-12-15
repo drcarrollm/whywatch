@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Saturday, Dec 12, 2026",
+ "updated": "Tuesday, Dec 15, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -41,7 +41,8 @@
    "line": 0.5,
    "fav": "FLORIDAATL",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-gasparilla",
@@ -94,7 +95,8 @@
    "line": 3.5,
    "fav": "ALABAMA",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-iu-byu",
@@ -183,7 +185,7 @@
    "watch": [
     "Indiana QB Josh Hoover against a BYU crowd that has turned night games into a fortress.",
     "Indiana playing angry after the seeding fight.",
-    "A close game: the line is under two points."
+    "A close game: BYU is expected to win by only about 2."
    ],
    "qAdj": 0,
    "line": 2,
@@ -226,6 +228,24 @@
      "team": "BYU",
      "pos": "QB",
      "note": "2,631 yards, 17 TD, 8 INT"
+    },
+    {
+     "name": "Tobi Osunsanmi",
+     "team": "IU",
+     "pos": "DE",
+     "note": "10 sacks"
+    },
+    {
+     "name": "Legend Glasker",
+     "team": "BYU",
+     "pos": "WR",
+     "note": "Freshman; 161 yards and 2 TDs vs. Cincinnati"
+    },
+    {
+     "name": "LJ Martin",
+     "team": "BYU",
+     "pos": "RB",
+     "note": "655 rushing yards; has been banged up"
     }
    ],
    "coaches": [
@@ -246,9 +266,19 @@
    ],
    "reading": [
     {
-     "title": "Indiana vs. BYU prediction, odds and key players",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/betting/indiana-vs-byu-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
+     "title": "Indiana's Curt Cignetti moves past committee complaints, focuses on BYU",
+     "source": "Salt Lake Tribune",
+     "url": "https://www.sltrib.com/sports/byu-cougars/2026/12/08/indianas-curt-cignetti-moves-past/"
+    },
+    {
+     "title": "BYU Cougars may have a new normal related to the CFP",
+     "source": "Deseret News",
+     "url": "https://deseret.com/sports/2026/12/10/byu-cougars-may-have-new-normal-related-to-cfp"
+    },
+    {
+     "title": "Indiana's Cignetti focused on BYU one day after complaints about playing in Provo",
+     "source": "KUTV",
+     "url": "https://kutv.com/sports/byu/indianas-cignetti-focused-on-byu-one-day-after-complaints-about-playing-in-provo"
     },
     {
      "title": "Indiana's repeat hopes rest on Josh Hoover's right arm",
@@ -264,11 +294,6 @@
      "title": "BYU players embracing the playoff spotlight",
      "source": "FOX 13 Salt Lake City",
      "url": "https://fox13now.com/sports/byu-cougars/byu-players-embracing-playoff-spotlight-expect-a-bunch-of-haymakers"
-    },
-    {
-     "title": "Indiana vs. BYU picks and early odds",
-     "source": "Covers",
-     "url": "https://www.covers.com/ncaaf/indiana-vs-byu-prediction-picks-odds-early-leans-cfp-first-round-2026"
     },
     {
      "title": "CFP first-round preview: Indiana at BYU",
@@ -321,6 +346,19 @@
      "players": [
       "DeSean Bishop"
      ]
+    },
+    {
+     "t": "Kirk Ferentz, 71 and in his 28th season, finally reaches the playoff. Iowa has won five straight, outscoring opponents 147-41.",
+     "pts": 7,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kirk Ferentz"
+     ]
     }
    ],
    "headline": "A defensive slugfest at Neyland: Tennessee's record-setting pass rush against Iowa's stingy defense.",
@@ -365,6 +403,36 @@
      "team": "IOWA",
      "pos": "DB",
      "note": ""
+    },
+    {
+     "name": "Hank Brown",
+     "team": "IOWA",
+     "pos": "QB",
+     "note": "1,815 yards, 11 TD, 4 INT"
+    },
+    {
+     "name": "Cam Buffington",
+     "team": "IOWA",
+     "pos": "LB",
+     "note": "109 tackles for the nation's top scoring defense"
+    },
+    {
+     "name": "George MacIntyre",
+     "team": "TENN",
+     "pos": "QB",
+     "note": "Tennessee ranks near the bottom of FBS in passing"
+    },
+    {
+     "name": "DeSean Bishop",
+     "team": "TENN",
+     "pos": "RB",
+     "note": "1,215 yards, 13 TD; status unclear"
+    },
+    {
+     "name": "Dejuan Lane",
+     "team": "TENN",
+     "pos": "DB",
+     "note": "5 interceptions"
     }
    ],
    "coaches": [
@@ -385,9 +453,38 @@
    ],
    "reading": [
     {
-     "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
-     "source": "Heisman Trust",
-     "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+     "title": "Kirk Ferentz's improbable CFP breakthrough comes at 71, in his 28th year at Iowa",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/kirk-ferentzs-improbable-cfp-breakthrough-comes-at-age-71-and-in-his-28th-year-at-iowa,748094"
+    },
+    {
+     "title": "Vols, Hawkeyes experienced mirror regular seasons heading into CFP showdown",
+     "source": "Chattanooga Times Free Press",
+     "url": "https://www.timesfreepress.com/news/2026/dec/07/vols-hawkeyes-experienced-mirror-regular-seasons-heading-into-cfp-showdown/"
+    },
+    {
+     "title": "Hawkeye history: does the past between Iowa and Tennessee matter?",
+     "source": "Sports Illustrated (Hawkeyes On SI)",
+     "url": "https://www.si.com/college/iowa/football/iowa-football-tennessee-cfp-history"
+    },
+    {
+     "title": "Tennessee's running back depth proving to be an asset",
+     "source": "NewsChannel 9 (Chattanooga)",
+     "url": "https://newschannel9.com/sports/sports-headlines/tennessees-running-back-depth-proving-to-be-an-asset"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "DeSean Bishop",
+     "team": "TENN",
+     "status": "Unclear",
+     "note": "Reports conflict on whether he's healthy"
+    },
+    {
+     "name": "Kamari Moulton",
+     "team": "IOWA",
+     "status": "Out for season",
+     "note": "Running back"
     }
    ]
   },
@@ -442,7 +539,7 @@
    "watch": [
     "Whether Boise State can run the ball and keep it close into the second half.",
     "Manning's decision-making after the SEC title loss.",
-    "Upset watch: the 12 seed has the longest odds of any team in the field."
+    "Upset watch: the 12 seed is the biggest underdog in the field."
    ],
    "qAdj": 0,
    "line": 21,
@@ -457,7 +554,7 @@
    },
    "film": true,
    "three": [
-    "Texas is favored by about 21, the biggest first-round gap of the 12-team era.",
+    "Texas is expected to win by about 21, the biggest first-round gap of the 12-team era.",
     "Arch Manning is the name to know.",
     "Boise State's Dylan Riley ran for 1,500 yards. If he gets going, it gets interesting."
    ],
@@ -473,6 +570,30 @@
      "team": "BSU",
      "pos": "RB",
      "note": "1,500-yard rusher"
+    },
+    {
+     "name": "Colin Simmons",
+     "team": "TEX",
+     "pos": "EDGE",
+     "note": "10.5 sacks"
+    },
+    {
+     "name": "Ryan Wingo",
+     "team": "TEX",
+     "pos": "WR",
+     "note": "Top receiver"
+    },
+    {
+     "name": "Maddux Madsen",
+     "team": "BSU",
+     "pos": "QB",
+     "note": "2,847 yards, 21 TD, 5 INT"
+    },
+    {
+     "name": "Rasean Jones",
+     "team": "BSU",
+     "pos": "WR",
+     "note": "1,150 receiving yards"
     }
    ],
    "coaches": [
@@ -487,9 +608,38 @@
    ],
    "reading": [
     {
-     "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
-     "source": "Heisman Trust",
-     "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+     "title": "Arch Manning injury update after Texas QB uses sling ahead of CFP game",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25543189-arch-manning-injury-update-after-texas-qb-uses-sling-photo-ahead-cfp-game-vs-boise-state"
+    },
+    {
+     "title": "Boise State needs to close the gap to Texas. Could special teams be the answer?",
+     "source": "East Idaho News",
+     "url": "https://www.eastidahonews.com/2026/12/boise-state-needs-to-close-the-gap-to-texas-could-special-teams-be-the-answer/"
+    },
+    {
+     "title": "UT to open playoff in Austin",
+     "source": "Axios Austin",
+     "url": "https://www.axios.com/local/austin/2026/12/07/texas-college-football-playoff-boise-state"
+    },
+    {
+     "title": "Boise State vs. Texas: Broncos relish chance to face 'one of the best'",
+     "source": "East Idaho News",
+     "url": "https://www.eastidahonews.com/2026/12/boise-state-vs-texas-broncos-relish-chance-to-face-one-of-the-best-in-playoffs/"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Arch Manning",
+     "team": "TEX",
+     "status": "Expected to play",
+     "note": "Minor clavicle issue; wore a sling as a precaution"
+    },
+    {
+     "name": "Hollywood Smothers",
+     "team": "TEX",
+     "status": "Out for season",
+     "note": "Running back"
     }
    ]
   },
@@ -565,6 +715,16 @@
      "players": [
       "Malachi Toney"
      ]
+    },
+    {
+     "t": "Both lost their conference title games by a field goal or less: Miami 34-31 to Wake Forest, Texas Tech 34-33 to Utah. Miami lost last season's national title game to Indiana.",
+     "pts": 6,
+     "tags": [
+      "history",
+      "drama"
+     ],
+     "pos": [],
+     "players": []
     }
    ],
    "headline": "A Heisman finalist at quarterback, a revenge-tour QB on the other side, and prime time in Miami.",
@@ -588,7 +748,7 @@
    "three": [
     "Miami's Darian Mensah led the nation in passing and finished fourth in the Heisman voting.",
     "Texas Tech has averaged 40 points a game since Tommy Castellanos took over at QB.",
-    "Miami is favored by about 7. The winner plays unbeaten Utah."
+    "Miami is expected to win by about 7. The winner plays unbeaten Utah."
    ],
    "players": [
     {
@@ -620,6 +780,24 @@
      "team": "TTU",
      "pos": "LB",
      "note": ""
+    },
+    {
+     "name": "Mark Fletcher",
+     "team": "MIA",
+     "pos": "RB",
+     "note": "15 rushing TDs"
+    },
+    {
+     "name": "J'Koby Williams",
+     "team": "TTU",
+     "pos": "RB",
+     "note": "1,243 rushing yards"
+    },
+    {
+     "name": "AJ Holmes Jr.",
+     "team": "TTU",
+     "pos": "DL",
+     "note": "12 sacks"
     }
    ],
    "coaches": [
@@ -640,9 +818,14 @@
    ],
    "reading": [
     {
-     "title": "Texas Tech vs. Miami prediction, odds and key players",
-     "source": "Sports Illustrated",
-     "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
+     "title": "No. 6 Miami and No. 9 Texas Tech meet in CFP first round",
+     "source": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/6-miami-fl-9-texas-tech-meet-college-138723020"
+    },
+    {
+     "title": "Red Raiders get 'karma' in championship loss, No. 10 seed in playoffs",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/texas-tech/football/red-raiders-get-a-taste-of-karma-in-championship-loss"
     },
     {
      "title": "Darian Mensah makes Miami the offense no CFP team wants to face",
@@ -653,16 +836,6 @@
      "title": "Texas Tech's secondary could be the key to a deep run",
      "source": "FanSided",
      "url": "https://fansided.com/college-football/texas-tech-s-secondary-could-be-the-key-to-a-deep-cfp-run"
-    },
-    {
-     "title": "Texas Tech vs. Miami picks and early odds",
-     "source": "Covers",
-     "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-early-leans-cfp-first-round-2026"
-    },
-    {
-     "title": "Texas Tech vs. Miami opening odds and early prediction",
-     "source": "Sports Betting Dime",
-     "url": "https://www.sportsbettingdime.com/news/college-football/texas-tech-vs-miami-opening-odds-cfp-spread-early-prediction/"
     },
     {
      "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
@@ -704,7 +877,8 @@
    "line": 0.5,
    "fav": "MIDDLETENN",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-famousidah",
@@ -739,7 +913,8 @@
    "line": 0.5,
    "fav": "TEXASSTATE",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-puertorico",
@@ -783,7 +958,8 @@
    "line": 0.5,
    "fav": "MIAMIOHIO",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-curebowl",
@@ -818,7 +994,8 @@
    "line": 0.5,
    "fav": "GEORGIASOU",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-independen",
@@ -862,7 +1039,19 @@
    "line": 2.5,
    "fav": "WASHINGTON",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": [
+    {
+     "title": "Independence Bowl tracking to feature QB matchup of Jake Fette vs. Demond Williams",
+     "source": "Arizona Sports",
+     "url": "https://arizonasports.com/ncaa/arizona-state/asu-football/independence-bowl-jake-fette-demond-williams-washington"
+    },
+    {
+     "title": "UW to face former Pac-12 rival Arizona State in the Independence Bowl",
+     "source": "FOX 13 Seattle",
+     "url": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl"
+    }
+   ]
   },
   {
    "id": "c2-neworleans",
@@ -897,7 +1086,8 @@
    "line": 0.5,
    "fav": "JACKSONVIL",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-armedforce",
@@ -932,7 +1122,8 @@
    "line": 0.5,
    "fav": "AIRFORCE",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-poinsettia",
@@ -967,7 +1158,8 @@
    "line": 0.5,
    "fav": "OREGONSTAT",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-friscobowl",
@@ -1002,7 +1194,8 @@
    "line": 0.5,
    "fav": "NEWMEXICO",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-newmexicob",
@@ -1037,7 +1230,8 @@
    "line": 0.5,
    "fav": "TULANE",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c2-hawaiibowl",
@@ -1072,7 +1266,8 @@
    "line": 0.5,
    "fav": "UNLV",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   }
  ]
 }

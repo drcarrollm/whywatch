@@ -3,7 +3,7 @@
  "week": "Early bowls",
  "n": 1,
  "dates": "Dec 12 to 16",
- "updated": "Saturday, Dec 12, 2026",
+ "updated": "Tuesday, Dec 15, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -50,7 +50,9 @@
    "line": 0.5,
    "fav": "SCSTATE",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": [],
+   "final": "Prairie View A&M 51, South Carolina State 34"
   },
   {
    "id": "c1-salutetove",
@@ -85,7 +87,8 @@
    "line": 0.5,
    "fav": "TULSA",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c1-friscofoot",
@@ -120,7 +123,8 @@
    "line": 0.5,
    "fav": "NORTHTEXAS",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": []
   },
   {
    "id": "c1-sanjuanbow",
@@ -134,6 +138,16 @@
    "stakes": 12,
    "draft": 0,
    "stories": [
+    {
+     "t": "The first San Juan Bowl, in Puerto Rico. Fresno State got its invitation about two hours after it was first left out.",
+     "pts": 6,
+     "tags": [
+      "history",
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -155,7 +169,19 @@
    "line": 0.5,
    "fav": "FRESNOSTAT",
    "total": 50,
-   "lineEst": true
+   "lineEst": true,
+   "reading": [
+    {
+     "title": "South Alabama to face Fresno State in San Juan Bowl",
+     "source": "FOX10 News (Mobile)",
+     "url": "https://www.fox10tv.com/2026/12/07/south-alabama-face-fresno-state-san-juan-bowl/"
+    },
+    {
+     "title": "Bowl drama: how Fresno State suddenly received a bowl invitation",
+     "source": "GV Wire (Fresno)",
+     "url": "https://gvwire.com/2026/12/06/bowl-drama-how-fresno-state-suddenly-received-a-bowl-invitation/"
+    }
+   ]
   }
  ],
  "note": "The Celebration Bowl was played Saturday, Dec. 12."
