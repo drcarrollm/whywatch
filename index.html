@@ -138,6 +138,29 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
 .go{flex:1;background:var(--flag);color:var(--flagInk);border:0;border-radius:12px;padding:13px 16px;min-height:48px;font-weight:700;font-size:17px}
 .skip{background:none;border:1px solid var(--line);border-radius:12px;padding:13px 16px;min-height:48px;font-weight:600}
 .empty{padding:30px 16px;text-align:center;color:var(--mute)}
+.lvls{display:grid;gap:8px}
+.lv{display:block;width:100%;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:12px;padding:10px 14px;min-height:56px}
+.lv b{display:block;font-size:17px}.lv span{font-size:14px;color:var(--mute)}
+.lv[aria-pressed=true]{background:var(--field);color:#fff;border-color:var(--field)}.lv[aria-pressed=true] span{color:#d7e6dc}
+.hero{display:block;background:var(--card);border:2px solid var(--flag);border-radius:18px;padding:14px 16px;margin:10px 0 12px;text-decoration:none}
+.hero .hk{font-size:13px;font-weight:700;color:var(--good);text-transform:uppercase;letter-spacing:.6px}
+.hero .ht{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin:6px 0 8px}
+.hero .ring{--s:72px}
+.hero ol{margin:6px 0 0;padding-left:22px}.hero li{margin:4px 0}
+.hero.backup{border-width:1px;border-color:var(--line)}
+.lvlnote{font-size:14px;color:var(--mute);margin:4px 0 0}
+.linkbtn{border:0;background:none;padding:0;color:var(--good);font-weight:700;text-decoration:underline;min-height:0}
+.reads{list-style:none;padding:0!important;margin:0}
+.reads li{margin:0!important;border-top:1px solid var(--line)}.reads li:first-child{border-top:0}
+.reads a{display:block;padding:9px 0;text-decoration:none;min-height:44px}
+.reads a b{display:block;font-weight:600}.reads a span{font-size:13px;color:var(--mute)}
+.kv{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:4px 10px;font-size:15px}
+.kv dt{color:var(--mute);font-weight:600}.kv dd{margin:0}
+.wx{font-size:15px}.wx.alert{font-weight:600}
+.ppl{display:grid;gap:6px}.ppl div{font-size:15px}.ppl small{color:var(--mute)}
+.inj{border-left:4px solid #c0392b;padding-left:10px}
+.margin{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:24px;font-weight:700;line-height:1.15;margin:0 0 4px}
+.soonbig{font-size:60px;line-height:1;margin:6px 0}
 @media(prefers-reduced-motion:no-preference){.menu.on{animation:drop .18s ease both}@keyframes drop{from{transform:translateY(-8px);opacity:0}}.view{animation:up .25s ease both}@keyframes up{from{transform:translateY(6px);opacity:0}}}
 </style>
 </head>
@@ -161,10 +184,17 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
     </ul>
     <ul id="mWeeks"></ul>
     <ul>
-      <li class="mhead">More</li>
+      <li class="mhead">More sports</li>
+      <li><a href="#soon-nba" data-nav="soon-nba">NBA <small>Coming soon</small></a></li>
+      <li><a href="#soon-cbb" data-nav="soon-cbb">College basketball <small>Coming soon</small></a></li>
+      <li><a href="#soon-nhl" data-nav="soon-nhl">NHL <small>Coming soon</small></a></li>
+      <li><a href="#soon-mlb" data-nav="soon-mlb">MLB <small>Coming soon</small></a></li>
+    </ul>
+    <ul>
+      <li class="mhead">You</li>
       <li><button type="button" data-nav="picks">Your picks <small id="mPicks">Personalize your scores</small></button></li>
       <li><a href="#how" data-nav="how">How the score works</a></li>
-      <li><a href="#about" data-nav="about">About this app <small>Version 4</small></a></li>
+      <li><a href="#about" data-nav="about">About this app <small>Version 5</small></a></li>
     </ul>
   </nav>
 </header>
@@ -174,7 +204,8 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
 <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="qt">
   <form class="form" id="qform">
     <h2 id="qt">Make it yours</h2>
-    <p>Four quick questions, all optional. Your answers change every game's score. Your team is saved separately for the NFL and college.</p>
+    <p>A few quick questions, all optional. Your answers change every game's score and how much detail you see. Your team is saved separately for the NFL and college.</p>
+    <div class="q"><span class="ql">How much do you want?</span><div class="lvls" id="qLvl"></div></div>
     <div class="q"><label for="qTeam" id="qTeamLbl">Favorite team</label><select id="qTeam"><option value="">No favorite, I'm neutral</option></select></div>
     <div class="q"><label for="qPlayer">Favorite player</label><input type="text" id="qPlayer" list="plist" autocomplete="off" placeholder="Start typing a name"><datalist id="plist"></datalist></div>
     <div class="q"><span class="ql">Positions you like to watch</span><div class="opts" id="qPos"></div></div>
@@ -195,8 +226,11 @@ const $=id=>document.getElementById(id);
 function load(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 let SPORT=load(SPKEY)==="cfb"?"cfb":"nfl",D=null,prefs=load(KEY),sortBy=load(SKEY)||"time";
-const ST={nfl:{IDX:null,WK:{},TEAMS:null},cfb:{IDX:null,WK:{},TEAMS:null}};
-const blank=()=>({team:"",cfbTeam:"",player:"",pos:[],int:[]});
+const ST={nfl:{IDX:null,WK:{},TEAMS:null},cfb:{IDX:null,WK:{},TEAMS:null}};let STAD={};
+const blank=()=>({team:"",cfbTeam:"",player:"",pos:[],int:[],level:"reg"});
+const LV=[["ww","Weekend Warrior","One game worth your time, the three things to know, and how to watch it"],["reg","Sunday Regular","Every game with key players, injuries, expected margins and a few good reads"],["film","Film Room","Everything: matchups, coaches, depth charts, fantasy notes and lots of reading"]];
+const lvl=()=>P().level||"reg";
+const lvName=()=>(LV.find(x=>x[0]===lvl())||LV[1])[1];
 const P=()=>Object.assign(blank(),prefs||{});
 const favTeam=()=>SPORT==="cfb"?P().cfbTeam:P().team;
 const pct=t=>{if(!t)return .5;if(t.w==null)return t.str||.6;const g=t.w+t.l+t.t;return g?(t.w+t.t/2)/g:0};
@@ -206,7 +240,8 @@ const todayStr=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMo
 const getJSON=f=>fetch(f,{cache:"no-cache"}).then(r=>{if(!r.ok)throw new Error(f+" "+r.status);return r.json()});
 function boot(sp){
   const s=ST[sp];if(s.IDX)return Promise.resolve(s);
-  return getJSON(CFG[sp].index).then(idx=>{
+  const pre=sp==="nfl"&&!Object.keys(STAD).length?getJSON("data/stadiums.json").then(x=>{STAD=x}).catch(()=>{}):Promise.resolve();
+  return pre.then(()=>getJSON(CFG[sp].index)).then(idx=>{
     s.IDX=idx;
     if(CFG[sp].teams)return getJSON(CFG[sp].teams).then(t=>{s.TEAMS=t.teams;return s});
     const sc=idx.weeks.filter(w=>w.status==="scored").slice(-1)[0];
@@ -308,6 +343,112 @@ function currentWeek(sp){
   return w?w.n:idx.weeks[idx.weeks.length-1].n;
 }
 
+
+/* where, when, how to watch */
+const venue=g=>g.venue||(SPORT==="nfl"&&!g.neutral?STAD[g.home]:null);
+const placeTxt=g=>{const v=venue(g);return v?v.name+", "+v.city:(g.site||"")};
+const NET=[
+ [/^CBS$/,"CBS","Paramount+ (Premium plan for live local CBS)",1],
+ [/^FOX$/,"FOX","Fox One",1],
+ [/^NBC$/,"NBC","Peacock",1],
+ [/^Peacock$/,"Peacock","Peacock",0],
+ [/^ABC$/,"ABC","the ESPN streaming service",1],
+ [/^ESPN$/,"ESPN","the ESPN streaming service, or the ESPN app with a cable or live-TV login",0],
+ [/^Prime/,"Prime Video","Prime Video (included with Amazon Prime)",0],
+ [/^NFL Network$/,"NFL Network","NFL+ Premium",0],
+ [/^(TNT|TBS|truTV)$/,"TNT Sports","HBO Max",0],
+ [/^CBSSN$/,"CBS Sports Network","live-TV services that carry CBS Sports Network",0],
+ [/^The CW$/,"The CW","the free CW app",1],
+ [/^Netflix$/,"Netflix","Netflix",0]];
+function howWatch(g){
+  const nets=(g.tv||"").split("/").map(x=>x.trim()).filter(Boolean),seen=new Set(),tv=[],str=[];let air=[];
+  nets.forEach(n=>{const m=NET.find(x=>x[0].test(n));if(!m){tv.push(n);return}
+    if(!seen.has(m[1])){seen.add(m[1]);tv.push(m[1]);str.push(m[2]);if(m[3])air.push(m[1])}});
+  const k=ko(g),et=new Date(k.toLocaleString("en-US",{timeZone:"America/New_York"}));
+  const sunAft=SPORT==="nfl"&&et.getDay()===0&&et.getHours()<19&&air.some(a=>a==="CBS"||a==="FOX");
+  const free=[];
+  if(air.length)free.push("Free with a TV antenna on your local "+air.join(" or ")+" station"+(sunAft?", if your area gets this game":""));
+  if(seen.has("Prime Video"))free.push("Free over the air on local TV in the two teams' home markets");
+  if(seen.has("TNT Sports"))free.push("No free option. TNT, TBS and truTV need cable, a live-TV service or HBO Max");
+  if(sunAft)free.push("Not on in your area? NFL Sunday Ticket on YouTube carries out-of-market Sunday afternoon games");
+  if(SPORT==="nfl"&&!sunAft)free.push("NFL+ streams live local and prime-time games on phones and tablets");
+  return {tv:tv.join(", ")||"TV to be announced",str:str.length?str.join("; "):"",live:"Live-TV services such as YouTube TV, Hulu + Live TV and Fubo carry most of these channels",free};
+}
+function watchPanel(g,full){
+  const h=howWatch(g),pl=placeTxt(g);
+  return `<div class="panel"><h2>How to watch</h2><dl class="kv">
+    <dt>When</dt><dd>${esc(fmtTime(g))}</dd>
+    ${pl?`<dt>Where</dt><dd>${esc(pl)}</dd>`:""}
+    <dt>On TV</dt><dd>${esc(h.tv)}</dd>
+    ${h.str?`<dt>Streaming</dt><dd>${esc(h.str)}</dd>`:""}
+    ${h.free.length?`<dt>Free</dt><dd>${h.free.map(esc).join(". ")}.</dd>`:""}
+    ${full?`<dt>Live TV</dt><dd>${esc(h.live)}.</dd>`:""}
+    <dt>Weather</dt><dd class="wx" data-wx="${esc(g.id)}">${esc(wxStatic(g))}</dd>
+  </dl></div>`;
+}
+/* weather */
+const WXC={};
+function wxStatic(g){
+  const v=venue(g);if(!v)return "Not available for this site.";
+  if(v.roof==="dome")return "Indoors. Weather won't matter.";
+  if(v.roof==="covered")return "Covered stadium. Weather won't matter.";
+  if(isDone(g))return "Game is over.";
+  const days=(ko(g)-Date.now())/864e5;if(days>14)return "Forecast posts within two weeks of kickoff.";
+  return "Checking the forecast...";
+}
+const WCODE=c=>c===0?"clear":c<=2?"partly cloudy":c===3?"cloudy":c<=48?"fog":c<=57?"drizzle":c<=67?"rain":c<=77?"snow":c<=82?"rain showers":c<=86?"snow showers":"thunderstorms";
+function wxFill(){
+  const el=document.querySelector("[data-wx]");if(!el||!D)return;
+  const g=D.games.find(x=>x.id===el.dataset.wx),v=g&&venue(g);
+  if(!v||v.roof==="dome"||v.roof==="covered"||isDone(g)||(ko(g)-Date.now())/864e5>14)return;
+  const iso=ko(g).toISOString(),day=iso.slice(0,10),hr=iso.slice(0,13)+":00";
+  const url=`https://api.open-meteo.com/v1/forecast?latitude=${v.lat}&longitude=${v.lon}&hourly=temperature_2m,precipitation_probability,wind_speed_10m,weather_code&temperature_unit=fahrenheit&wind_speed_unit=mph&timezone=GMT&start_date=${day}&end_date=${day}`;
+  (WXC[url]||(WXC[url]=fetch(url).then(r=>r.json()))).then(j=>{
+    const i=j.hourly.time.indexOf(hr);if(i<0)throw 0;
+    const t=Math.round(j.hourly.temperature_2m[i]),p=j.hourly.precipitation_probability[i],w=Math.round(j.hourly.wind_speed_10m[i]),c=WCODE(j.hourly.weather_code[i]);
+    const big=t<=32||w>=15||p>=50;
+    const roof=v.roof==="retractable"?" Retractable roof, so it may be closed.":"";
+    const live=document.querySelector(`[data-wx="${CSS.escape(g.id)}"]`);if(!live)return;
+    live.textContent=`Kickoff forecast: ${t}°F, ${c}, wind ${w} mph, ${p}% chance of rain or snow.${big&&!roof?" Weather could be part of the story.":""}${roof}`;
+    if(big&&!roof)live.classList.add("alert");
+  }).catch(()=>{const live=document.querySelector("[data-wx]");if(live)live.textContent="Forecast unavailable right now."});
+}
+/* expected margin, no betting talk */
+function marginTxt(g){
+  if(g.line==null)return "";
+  const t=T(),f=t[g.fav]?t[g.fav].short:g.fav,n=Math.round(g.line);
+  const pre=g.lineEst?"Early estimate: ":"";
+  if(n<=1)return pre+"Basically a coin flip.";
+  return pre+`${f} expected to win by about ${n}${n>=10?". Could get out of hand.":"."}`;
+}
+const totalTxt=g=>g.total==null||g.lineEst?"":`Expect about ${Math.round(g.total)} total points${g.total>=49?", a high-scoring game":g.total<=40?", a low-scoring game":""}.`;
+/* reading and team links */
+const NFLWEB={ARI:"azcardinals.com",ATL:"atlantafalcons.com",BAL:"baltimoreravens.com",BUF:"buffalobills.com",CAR:"panthers.com",CHI:"chicagobears.com",CIN:"bengals.com",CLE:"clevelandbrowns.com",DAL:"dallascowboys.com",DEN:"denverbroncos.com",DET:"detroitlions.com",GB:"packers.com",HOU:"houstontexans.com",IND:"colts.com",JAX:"jaguars.com",KC:"chiefs.com",LV:"raiders.com",LAC:"chargers.com",LAR:"therams.com",MIA:"miamidolphins.com",MIN:"vikings.com",NE:"patriots.com",NO:"neworleanssaints.com",NYG:"giants.com",NYJ:"newyorkjets.com",PHI:"philadelphiaeagles.com",PIT:"steelers.com",SF:"49ers.com",SEA:"seahawks.com",TB:"buccaneers.com",TEN:"tennesseetitans.com",WAS:"commanders.com"};
+const BLOG={ARI:"revengeofthebirds.com",ATL:"thefalcoholic.com",BAL:"baltimorebeatdown.com",BUF:"buffalorumblings.com",CAR:"catscratchreader.com",CHI:"windycitygridiron.com",CIN:"cincyjungle.com",CLE:"dawgsbynature.com",DAL:"bloggingtheboys.com",DEN:"milehighreport.com",DET:"prideofdetroit.com",GB:"acmepackingcompany.com",HOU:"battleredblog.com",IND:"stampedeblue.com",JAX:"bigcatcountry.com",KC:"arrowheadpride.com",LV:"silverandblackpride.com",LAC:"boltsfromtheblue.com",LAR:"turfshowtimes.com",MIA:"thephinsider.com",MIN:"dailynorseman.com",NE:"patspulpit.com",NO:"canalstreetchronicles.com",NYG:"bigblueview.com",NYJ:"ganggreennation.com",PHI:"bleedinggreennation.com",PIT:"behindthesteelcurtain.com",SF:"ninersnation.com",SEA:"fieldgulls.com",TB:"bucsnation.com",TEN:"musiccitymiracles.com",WAS:"hogshaven.com"};
+function teamLinks(g){
+  if(SPORT!=="nfl")return "";
+  const t=T(),out=[g.away,g.home].map(k=>{const lk=k.toLowerCase();return `<li><b>${esc(t[k].name)}</b><ul class="reads">
+    <li><a href="https://www.espn.com/nfl/team/depth/_/name/${lk}" target="_blank" rel="noopener"><b>Depth chart</b><span>ESPN</span></a></li>
+    <li><a href="https://www.espn.com/nfl/team/_/name/${lk}" target="_blank" rel="noopener"><b>Team news, stats and schedule</b><span>ESPN</span></a></li>
+    <li><a href="https://www.${NFLWEB[k]}" target="_blank" rel="noopener"><b>Official team site</b><span>${esc(NFLWEB[k])}</span></a></li>
+    <li><a href="https://www.${BLOG[k]}" target="_blank" rel="noopener"><b>Fan blog</b><span>${esc(BLOG[k])} (SB Nation)</span></a></li></ul></li>`}).join("");
+  return `<div class="panel"><h2>Depth charts and team pages</h2><ul style="list-style:none;padding:0">${out}</ul></div>`;
+}
+function readPanel(g,max){
+  const r=(g.reading||[]).slice(0,max);if(!r.length)return "";
+  return `<div class="panel"><h2>Read more</h2><ul class="reads">${r.map(x=>`<li><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b><span>${esc(x.source)}</span></a></li>`).join("")}</ul></div>`;
+}
+const threeOf=g=>(g.three&&g.three.length?g.three:(g.watch&&g.watch.length?g.watch:g.stories.map(s=>s.t))).slice(0,3);
+function peoplePanel(g,full){
+  const t=T(),pl=(g.players||[]).slice(0,full?99:4),inj=g.injuries||[];
+  let h="";
+  if(pl.length)h+=`<div class="panel"><h2>Key players</h2><div class="ppl">${pl.map(p=>`<div><b>${esc(p.name)}</b> <small>${esc((t[p.team]?t[p.team].short:p.team)+", "+p.pos)}</small>${p.note?`<br><small>${esc(p.note)}</small>`:""}</div>`).join("")}</div></div>`;
+  if(inj.length)h+=`<div class="panel"><h2>Injuries</h2><div class="ppl">${inj.map(p=>`<div class="inj"><b>${esc(p.name)}</b> <small>${esc(t[p.team]?t[p.team].short:p.team)}</small><br>${esc(p.status)}${full&&p.note?`<br><small>${esc(p.note)}</small>`:""}</div>`).join("")}</div><p class="note" style="margin-top:8px">Injury news changes fast. Check before kickoff.</p></div>`;
+  return h;
+}
+function listPanel(title,arr){return arr&&arr.length?`<div class="panel"><h2>${title}</h2><ul>${arr.map(x=>`<li>${esc(typeof x==="string"?x:x.name+" ("+(T()[x.team]?T()[x.team].short:x.team)+"): "+x.note)}</li>`).join("")}</ul></div>`:""}
+const moreBtn=txt=>`<p class="lvlnote">${txt} <button type="button" class="linkbtn" data-open-picks>Change your level</button></p>`;
+
 /* views */
 function weekNav(){
   const ws=IDX().weeks,i=ws.findIndex(w=>w.n===D.n),pv=ws[i-1],nx=ws[i+1];
@@ -346,13 +487,22 @@ function home(){
   if(pre)box=`<div class="prebox"><b>Preview.</b> Matchups and kickoff times only. Scores post closer to the games.${D.note?" "+esc(D.note):""}</div>`;
   else if(st==="projected")box=`<div class="prebox"><b>Early look.</b> These scores use the standings as of ${esc(D.asof||"")}${SPORT==="cfb"?" and the bracket as it stands":""}. They update every Tuesday, and full storylines post the week of the games. Betting lines here are estimates until real ones are posted.${D.note?" "+esc(D.note):""}</div>`;
   else if(D.note)box=`<div class="prebox">${esc(D.note)}</div>`;
+  let hero="";
+  if(lvl()==="ww"&&!pre){
+    const up=rows.filter(x=>x.r&&!isDone(x.g)).sort(byScore);
+    const card=(x,lbl,cls)=>{const a=t[x.g.away],h=t[x.g.home],hw=howWatch(x.g);return `<a class="hero${cls}" href="#game-${esc(x.g.id)}"><div class="hk">${lbl}</div>
+      <div class="ht">${ring(x.r.n)}<div><div class="teams">${esc(a.short)} ${conn(x.g)} ${esc(h.short)}</div><div class="rmeta">${esc(fmtTime(x.g)+" · "+hw.tv)}</div></div></div>
+      ${cls?`<div class="rmeta">${esc(x.g.headline)}</div>`:`<div>${esc(x.g.headline)}</div><ol>${threeOf(x.g).map(s=>`<li>${esc(s)}</li>`).join("")}</ol>`}</a>`};
+    if(up[0])hero=card(up[0],(st==="projected"?"Early look: ":"")+"Your game this week","")+(up[1]?card(up[1],"Backup pick"," backup"):"")+`<h2 class="day">Everything else</h2>`;
+  }
   return `<section class="band"><div class="band-in">
       ${weekNav()}
       <div class="wkmeta"><span class="badge">${badge}</span> ${esc(D.dates)} · ${D.games.length} games${esc(byes)}</div>
-      <div class="you">${esc(bits.length?bits.join(" · "):"Neutral fan mode. Tap the person icon to personalize.")}</div>
+      <div class="you">${esc(lvName())} · ${esc(bits.length?bits.join(" · "):"Neutral fan mode. Tap the person icon to personalize.")}</div>
     </div></section>
     <main class="view">
       ${box}
+      ${hero}
       ${pre?"":`<div class="ctrl"><p>Tap a game for storylines and what to watch for.</p>
         <div class="seg" role="group" aria-label="Sort games">
           <button type="button" data-sort="time" aria-pressed="${sortBy==="time"}">By day</button>
@@ -374,7 +524,7 @@ function detail(id){
       ${g.title?`<div class="dtitle">${esc(g.title)}</div>`:""}
       <div class="dhead">${ring(r?r.n:null)}<div>
         <h1 class="dteams">${esc(a.short)} <small>${esc(rec(a))}</small><br>${conn(g)} ${esc(h.short)} <small>${esc(rec(h))}</small></h1>
-        <div class="wkmeta">${esc(metaLine(g,false))}${g.site?" · "+esc(g.site):""}</div>
+        <div class="wkmeta">${esc(metaLine(g,false))}${placeTxt(g)?" · "+esc(placeTxt(g)):""}</div>
         ${r?`<span class="verdict${r.n>=70?" hot":""}">${verdict(r.n)}${st==="projected"?" · early look":""}</span>`:`<span class="verdict">Score posts game week</span>`}
       </div></div>
     </div></section>`;
@@ -382,22 +532,36 @@ function detail(id){
     const ch=previewChips(g);
     return head+`<main class="view">
       ${ch.length?`<div class="chips" style="margin-top:16px">${ch.map(c=>`<span class="chip${c.me?" me":""}">${esc(c.w)}</span>`).join("")}</div>`:""}
-      <div class="panel" style="margin-top:16px"><h2>Coming up</h2><p>The watch score and storylines post closer to kickoff.</p>${D.note?`<p class="note">${esc(D.note)}</p>`:""}</div>${pager}</main>`;
+      <div class="panel" style="margin-top:16px"><h2>Coming up</h2><p>The watch score and storylines post closer to kickoff.</p>${D.note?`<p class="note">${esc(D.note)}</p>`:""}</div>${watchPanel(g,false)}${pager}</main>`;
   }
   const sub=(l,v)=>`<div class="sub"><span>${l}</span><span class="trk"><i style="width:${v}%"></i></span><b>${v}</b></div>`;
   const chips=r.why.map(w=>`<span class="chip me">${esc(w)}</span>`).join("")+r.gen.map(w=>`<span class="chip">${esc(w)}</span>`).join("");
+  const L=lvl(),early=st==="projected"?`<div class="prebox"><b>Early look</b> based on the standings as of ${esc(D.asof||"")}. This score will move as results come in.</div>`:"";
+  const three=`<div class="panel"><h2>Three things to know</h2><ol style="margin:0;padding-left:22px">${threeOf(g).map(x=>`<li>${esc(x)}</li>`).join("")}</ol></div>`;
+  if(L==="ww")return head+`<main class="view">${early}
+      <p class="lead">${esc(g.headline)}</p>${chips?`<div class="chips">${r.why.map(w=>`<span class="chip me">${esc(w)}</span>`).join("")}</div>`:""}
+      ${three}${watchPanel(g,false)}
+      ${moreBtn("Want storylines, key players and the expected margin?")}
+      ${pager}</main>`;
+  const film=L==="film",full=film&&g.film;
   const watch=g.watch&&g.watch.length?`<ul>${g.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul>`:`<p>Posts the week of the game, once injuries and lines are known.</p>`;
-  const lineTxt=g.line==null?"Line not posted yet":(g.lineEst?"Estimated line: ":"Line: ")+(t[g.fav]?t[g.fav].short:g.fav)+" by "+g.line;
-  const totTxt=g.total==null||g.lineEst?"":" · Projected total "+g.total+" points";
-  return head+`<main class="view">
-      ${st==="projected"?`<div class="prebox"><b>Early look</b> based on the standings as of ${esc(D.asof||"")}. This score will move as results come in.</div>`:""}
+  const mg=marginTxt(g),tt=totalTxt(g);
+  return head+`<main class="view">${early}
       <p class="lead">${esc(g.headline)}</p>
       ${chips?`<div class="chips">${chips}</div>`:""}
+      ${mg||tt?`<div class="panel"><h2>How it should go</h2>${mg?`<p class="margin">${esc(mg)}</p>`:""}${tt?`<p>${esc(tt)}</p>`:""}</div>`:""}
       <div class="panel"><h2>What to watch for</h2>${watch}</div>
       <div class="panel"><h2>Storylines</h2><ul>${g.stories.map((s,k)=>`<li class="${r.hits.includes(k)?"hit":""}">${esc(s.t)}</li>`).join("")}</ul></div>
       <div class="panel"><h2>What's at stake</h2><p>${esc(g.stakesWhy)}</p></div>
-      <div class="panel"><h2>Score breakdown</h2><div class="subs">${sub("Stakes",r.S)}${sub("Quality",r.Q)}${sub("Story",r.St)}</div>
-        <p class="note" style="margin-top:10px">${esc(lineTxt+totTxt)}</p></div>
+      ${peoplePanel(g,film)}
+      ${film?listPanel("Coaches and tendencies",g.coaches)+listPanel("Matchups that decide it",g.matchups):""}
+      ${listPanel("Fantasy notes",g.fantasy)}
+      ${watchPanel(g,film)}
+      ${readPanel(g,film?99:3)}
+      ${film?teamLinks(g):""}
+      ${film&&!g.film&&st!=="projected"?`<p class="lvlnote">The full Film Room breakdown is posted for the week's top games and every playoff game.</p>`:""}
+      <div class="panel"><h2>Score breakdown</h2><div class="subs">${sub("Stakes",r.S)}${sub("Quality",r.Q)}${sub("Story",r.St)}</div></div>
+      ${L==="reg"?moreBtn("Want coaches, matchups, depth charts and more reading?"):""}
       ${pager}</main>`;
 }
 const page=(title,body)=>`<section class="band"><div class="band-in"><a class="back" href="${routeFor(currentWeek())}">&lsaquo; Back to games</a><h1 class="dteams">${title}</h1></div></section><main class="view">${body}</main>`;
@@ -407,16 +571,19 @@ function how(){
       <li><b>Stakes (40%)</b>: how much the result moves playoff seeding, division races, the draft order, or in college, who survives the playoff.</li>
       <li><b>Quality (25%)</b>: how good both teams are, how close the game is expected to be, and how many points are projected. Key injuries lower it.</li>
       <li><b>Story (35%)</b>: the storylines a neutral fan would care about, like MVP and Heisman races, rookies, coaches on the hot seat, rivalries and drama.</li></ul></div>
-    <div class="panel"><h2>Early looks</h2><p>Future weeks are scored from the standings as they are today, with estimated lines. They're refreshed every Tuesday after Monday night's game, so they shift as teams win and lose. Game-week scores add real betting lines, injuries and full storylines.</p></div>
+    <div class="panel"><h2>Three levels</h2><ul><li><b>Weekend Warrior:</b> one game worth your time each week, a backup, the three things to know, and how to watch.</li><li><b>Sunday Regular:</b> every game with storylines, key players, injuries, how close it should be, and a few good reads.</li><li><b>Film Room:</b> everything, plus coaches, the matchups that decide it, depth charts, team pages, fan blogs and every article we found. The full breakdown posts for the week's top games and every playoff game.</li></ul><p class="note">Change your level any time with the person icon.</p></div>
+    <div class="panel"><h2>Early looks</h2><p>Future weeks are scored from the standings as they are today, with estimated lines. They're refreshed every Tuesday after Monday night's game, so they shift as teams win and lose. Game-week scores add real point spreads, injuries and full storylines. The app turns the spread into plain English, like \"expected to win by about 3,\" and never shows betting odds.</p></div>
     <div class="panel"><h2>How your answers change it</h2><p>Your team playing adds 25 points. In the NFL, a division rival playing adds 8, and a game that affects your team's playoff race or draft spot adds 5. In college, a game from your team's conference adds 5. Your favorite player being involved adds 10. The positions and kinds of games you said you like get extra weight in the story score.</p></div>
     <div class="panel"><h2>What the numbers mean</h2><ul><li><b>85 and up:</b> must watch</li><li><b>70 to 84:</b> worth your night</li><li><b>55 to 69:</b> good background game</li><li><b>40 to 54:</b> check the score later</li><li><b>Under 40:</b> skip it</li></ul></div>`);
 }
 function about(){
   return page("About Why Watch",`
     <div class="panel"><p>Why Watch gives every NFL game, and every college playoff and bowl game, a personal watch score, so a fan who isn't betting and isn't following every team still knows why a game matters.</p>
-    <p class="note">Injury news changes fast, so check status before kickoff. App version 4 (college football and early looks).</p></div>
-    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds, schedules and storylines come from public reporting by outlets including ESPN, NCAA.com, Sports Illustrated, NBC Sports, Bleacher Report, FOX Sports, FBSchedules, Pro Football Reference and team websites. Betting lines are used only to estimate how close a game should be.</p></div>`);
+    <p class="note">Injury news changes fast, so check status before kickoff. App version 5 (viewer levels, where to watch, live weather, reading lists).</p></div>
+    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds, schedules and storylines come from public reporting by outlets including ESPN, NCAA.com, Sports Illustrated, NBC Sports, Bleacher Report, FOX Sports, FBSchedules, Pro Football Reference and team websites. Point spreads are used only to say how close a game should be. Live weather comes from Open-Meteo.</p></div>`);
 }
+const SOON={nba:["NBA","Every NBA game with a watch score, built around playoff races, stars and rivalries."],cbb:["College basketball","Conference races, the bubble, and March Madness, game by game."],nhl:["NHL","Every NHL game scored, with the playoff race and the stars to watch."],mlb:["MLB","Pennant races, pitching matchups and the games that matter in September."]};
+function soon(k){const x=SOON[k];if(!x)return null;return page(esc(x[0]),`<div class="panel"><p class="soonbig num">Coming soon</p><p>${esc(x[1])}</p><p class="note">For now, Why Watch covers the NFL and college football.</p></div>`)}
 function renderMenu(){
   const cur=currentWeek();
   $("mSportLbl").textContent=CFG[SPORT].long;
@@ -437,6 +604,7 @@ function route(){
   else if((m=h.match(/^game-w(\d+)-/))){sp="nfl";n=+m[1];view="game";arg=h.slice(5)}
   else if((m=h.match(/^game-c(\d+)-/))){sp="cfb";n=+m[1];view="game";arg=h.slice(5)}
   else if(h==="how"||h==="about")view=h;
+  else if((m=h.match(/^soon-(\w+)$/))){view="soon";arg=m[1]}
   else if(h==="nfl"||h==="cfb")sp=h;
   const my=++seq;
   boot(sp).then(()=>{
@@ -451,11 +619,13 @@ function route(){
       if(view==="game"){html=detail(arg);cur=""}
       else if(view==="how"){html=how();cur="how"}
       else if(view==="about"){html=about();cur="about"}
+      else if(view==="soon"){html=soon(arg);cur="soon-"+arg}
       if(!html)html=home();
       $("app").innerHTML=html;
       renderMenu();
       document.querySelectorAll(".menu [data-nav]").forEach(el=>{if(el.dataset.nav===cur)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current")});
       window.scrollTo(0,0);
+      wxFill();
     });
   }).catch(()=>{$("app").innerHTML=`<div class="empty">Games didn't load. Try refreshing.</div>`});
 }
@@ -474,7 +644,7 @@ $("menu").addEventListener("click",e=>{
 });
 $("sportTag").addEventListener("click",()=>switchSport(SPORT==="cfb"?"nfl":"cfb"));
 $("picksBtn").addEventListener("click",openSheet);
-$("app").addEventListener("click",e=>{const b=e.target.closest("[data-sort]");if(b){sortBy=b.dataset.sort;save(SKEY,sortBy);route()}});
+$("app").addEventListener("click",e=>{if(e.target.closest("[data-open-picks]")){openSheet();return}const b=e.target.closest("[data-sort]");if(b){sortBy=b.dataset.sort;save(SKEY,sortBy);route()}});
 
 /* questionnaire */
 const chipsHtml=(list,sel)=>list.map(([k,l])=>`<button type="button" class="opt" data-k="${k}" aria-pressed="${sel.includes(k)}">${esc(l)}</button>`).join("");
@@ -490,15 +660,16 @@ function fillTeams(){
 function openSheet(){
   fillTeams();
   const p=P();$("qTeam").value=favTeam()||"";$("qPlayer").value=p.player;
+  $("qLvl").innerHTML=LV.map(([k,n,d])=>`<button type="button" class="lv" data-lv="${k}" aria-pressed="${(p.level||"reg")===k}"><b>${esc(n)}</b><span>${esc(d)}</span></button>`).join("");
   $("qPos").innerHTML=chipsHtml(POS,p.pos);$("qInt").innerHTML=chipsHtml(INT,p.int);
-  $("sheet").classList.add("on");$("qTeam").focus();
+  $("sheet").classList.add("on");$("qLvl").querySelector("[aria-pressed=true]").focus();
 }
 function closeSheet(){$("sheet").classList.remove("on");$("picksBtn").focus()}
-$("qform").addEventListener("click",e=>{const b=e.target.closest(".opt");if(b)b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true")});
+$("qform").addEventListener("click",e=>{const l=e.target.closest(".lv");if(l){document.querySelectorAll("#qLvl .lv").forEach(x=>x.setAttribute("aria-pressed",x===l));return}const b=e.target.closest(".opt");if(b)b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true")});
 $("qform").addEventListener("submit",e=>{
   e.preventDefault();
   const pick=id=>[...document.querySelectorAll("#"+id+" .opt[aria-pressed=true]")].map(b=>b.dataset.k);
-  const p=P();p[SPORT==="cfb"?"cfbTeam":"team"]=$("qTeam").value;p.player=$("qPlayer").value.trim();p.pos=pick("qPos");p.int=pick("qInt");
+  const p=P();p[SPORT==="cfb"?"cfbTeam":"team"]=$("qTeam").value;p.player=$("qPlayer").value.trim();p.pos=pick("qPos");p.int=pick("qInt");const lv=document.querySelector("#qLvl .lv[aria-pressed=true]");p.level=lv?lv.dataset.lv:"reg";
   prefs=p;save(KEY,prefs);closeSheet();route();
 });
 $("qSkip").addEventListener("click",()=>{if(!prefs){prefs=blank();save(KEY,prefs)}closeSheet();route()});

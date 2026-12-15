@@ -31,7 +31,15 @@
    "headline": "A spot in the national championship game.",
    "stakesWhy": "Win and play for the national title in Las Vegas.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "Hard Rock Stadium",
+    "city": "Miami Gardens, Fla.",
+    "roof": "open",
+    "lat": 25.958,
+    "lon": -80.2389
+   },
+   "film": true
   },
   {
    "id": "c5-sugar",
@@ -56,7 +64,15 @@
    "headline": "A spot in the national championship game.",
    "stakesWhy": "Win and play for the national title in Las Vegas.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "Caesars Superdome",
+    "city": "New Orleans",
+    "roof": "dome",
+    "lat": 29.9511,
+    "lon": -90.0812
+   },
+   "film": true
   }
  ]
 }

@@ -101,7 +101,7 @@
    "away": "IU",
    "home": "BYU",
    "kickoff": "2026-12-18T20:00:00-05:00",
-   "tv": "ABC/ESPN",
+   "tv": "ESPN",
    "site": "LaVell Edwards Stadium, Provo, Utah",
    "title": "CFP First Round",
    "neutral": false,
@@ -144,13 +144,38 @@
      "players": []
     },
     {
-     "t": "Close to a coin flip: Indiana is about a 1.5-point favorite.",
+     "t": "Close to a coin flip: BYU is now about a 2-point favorite after Indiana opened as the favorite.",
      "pts": 6,
      "tags": [
       "race"
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Josh Hoover has battled injury and shared snaps with Grant Wilson, and hasn't topped 10 completions in a game since mid-October.",
+     "pts": 9,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Josh Hoover",
+      "Grant Wilson"
+     ]
+    },
+    {
+     "t": "BYU's Bear Bachmeier has more turnover-worthy plays (18) than touchdown passes (17) this season.",
+     "pts": 7,
+     "tags": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Bear Bachmeier"
+     ]
     }
    ],
    "headline": "The defending champion plays a road playoff game it thinks it shouldn't have to, at night in Provo.",
@@ -161,9 +186,96 @@
     "A close game: the line is under two points."
    ],
    "qAdj": 0,
-   "line": 1.5,
-   "fav": "IU",
-   "total": 42.5
+   "line": 2,
+   "fav": "BYU",
+   "total": 42.5,
+   "venue": {
+    "name": "LaVell Edwards Stadium",
+    "city": "Provo, Utah",
+    "roof": "open",
+    "lat": 40.2576,
+    "lon": -111.6545
+   },
+   "film": true,
+   "three": [
+    "Defending national champion Indiana opens on the road, at night, in Provo.",
+    "BYU is now a slight favorite, by about 2, after Indiana opened as the favorite.",
+    "Both quarterbacks have been shaky, so turnovers may decide it."
+   ],
+   "players": [
+    {
+     "name": "Josh Hoover",
+     "team": "IU",
+     "pos": "QB",
+     "note": "2,380 yards, 25 TD, 2 INT"
+    },
+    {
+     "name": "Charlie Becker",
+     "team": "IU",
+     "pos": "WR",
+     "note": "1,293 yards, 14 TD"
+    },
+    {
+     "name": "Lee Beebe",
+     "team": "IU",
+     "pos": "RB",
+     "note": "1,012 rushing yards"
+    },
+    {
+     "name": "Bear Bachmeier",
+     "team": "BYU",
+     "pos": "QB",
+     "note": "2,631 yards, 17 TD, 8 INT"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Curt Cignetti",
+     "team": "IU",
+     "note": "Chasing back-to-back titles; called the seeding 'corrupted and rigged.'"
+    },
+    {
+     "name": "Kalani Sitake",
+     "team": "BYU",
+     "note": "Hosting a home playoff game at LaVell Edwards Stadium."
+    }
+   ],
+   "matchups": [
+    "Indiana's red-zone defense (10th nationally) vs. a BYU offense that ranks 76th in red-zone scoring.",
+    "BYU's run game (about 175 yards a game) vs. Indiana's front."
+   ],
+   "reading": [
+    {
+     "title": "Indiana vs. BYU prediction, odds and key players",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/betting/indiana-vs-byu-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
+    },
+    {
+     "title": "Indiana's repeat hopes rest on Josh Hoover's right arm",
+     "source": "FanSided",
+     "url": "https://fansided.com/college-football/indiana-s-hopes-of-a-repeat-national-title-rest-on-the-right-arm-of-josh-hoover"
+    },
+    {
+     "title": "BYU players on facing Indiana in the CFP",
+     "source": "Deseret News",
+     "url": "https://deseret.com/sports/2026/12/08/byu-cougars-players-indiana-cfp-playoffs-football-college-hoosiers-cignetti/"
+    },
+    {
+     "title": "BYU players embracing the playoff spotlight",
+     "source": "FOX 13 Salt Lake City",
+     "url": "https://fox13now.com/sports/byu-cougars/byu-players-embracing-playoff-spotlight-expect-a-bunch-of-haymakers"
+    },
+    {
+     "title": "Indiana vs. BYU picks and early odds",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/indiana-vs-byu-prediction-picks-odds-early-leans-cfp-first-round-2026"
+    },
+    {
+     "title": "CFP first-round preview: Indiana at BYU",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/"
+    }
+   ]
   },
   {
    "id": "c2-iowa-tenn",
@@ -221,7 +333,63 @@
    "qAdj": 0,
    "line": 3.5,
    "fav": "TENN",
-   "total": 36.5
+   "total": 36.5,
+   "venue": {
+    "name": "Neyland Stadium",
+    "city": "Knoxville, Tenn.",
+    "roof": "open",
+    "lat": 35.955,
+    "lon": -83.925
+   },
+   "film": true,
+   "three": [
+    "Two of the best defenses in the country. Points will be hard to come by.",
+    "Tennessee has a program-record 51 sacks.",
+    "Lowest projected score of the playoff, about 37 points."
+   ],
+   "players": [
+    {
+     "name": "Xavier Gilliam",
+     "team": "TENN",
+     "pos": "DL",
+     "note": ""
+    },
+    {
+     "name": "Arion Carter",
+     "team": "TENN",
+     "pos": "LB",
+     "note": ""
+    },
+    {
+     "name": "TJ Metcalf",
+     "team": "IOWA",
+     "pos": "DB",
+     "note": ""
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kirk Ferentz",
+     "team": "IOWA",
+     "note": "Known for field-position football: punt, defend, avoid turnovers."
+    },
+    {
+     "name": "Josh Heupel",
+     "team": "TENN",
+     "note": "Up-tempo offense coach whose team is winning with defense this year."
+    }
+   ],
+   "matchups": [
+    "Tennessee's pass rush (51 sacks) vs. Iowa's offensive line.",
+    "Iowa's special teams and field position vs. Tennessee's tempo."
+   ],
+   "reading": [
+    {
+     "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
+     "source": "Heisman Trust",
+     "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+    }
+   ]
   },
   {
    "id": "c2-bsu-tex",
@@ -279,7 +447,51 @@
    "qAdj": 0,
    "line": 21,
    "fav": "TEX",
-   "total": 50.5
+   "total": 50.5,
+   "venue": {
+    "name": "Darrell K Royal Stadium",
+    "city": "Austin, Texas",
+    "roof": "open",
+    "lat": 30.2837,
+    "lon": -97.7325
+   },
+   "film": true,
+   "three": [
+    "Texas is favored by about 21, the biggest first-round gap of the 12-team era.",
+    "Arch Manning is the name to know.",
+    "Boise State's Dylan Riley ran for 1,500 yards. If he gets going, it gets interesting."
+   ],
+   "players": [
+    {
+     "name": "Arch Manning",
+     "team": "TEX",
+     "pos": "QB",
+     "note": ""
+    },
+    {
+     "name": "Dylan Riley",
+     "team": "BSU",
+     "pos": "RB",
+     "note": "1,500-yard rusher"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Steve Sarkisian",
+     "team": "TEX",
+     "note": "Coming off a loss in the SEC title game."
+    }
+   ],
+   "matchups": [
+    "Boise State's run game vs. Texas's defensive front: the Broncos need long drives to keep it close."
+   ],
+   "reading": [
+    {
+     "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
+     "source": "Heisman Trust",
+     "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+    }
+   ]
   },
   {
    "id": "c2-ttu-mia",
@@ -294,7 +506,7 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Miami QB Darian Mensah is a Heisman finalist.",
+     "t": "Miami QB Darian Mensah finished fourth in the Heisman voting after leading the nation with 3,970 passing yards and 36 TDs.",
      "pts": 12,
      "tags": [
       "stars"
@@ -327,6 +539,32 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Since Tommy Castellanos became the starter, Texas Tech is averaging 40 points a game, and it nearly beat Utah in a 34-33 Big 12 title game.",
+     "pts": 9,
+     "tags": [
+      "points"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tommy Castellanos"
+     ]
+    },
+    {
+     "t": "Miami star receiver Malachi Toney is back from an ankle injury.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Malachi Toney"
+     ]
     }
    ],
    "headline": "A Heisman finalist at quarterback, a revenge-tour QB on the other side, and prime time in Miami.",
@@ -337,8 +575,101 @@
     "Miami's response to losing the ACC title game."
    ],
    "qAdj": 0,
-   "line": 6.5,
-   "fav": "MIA"
+   "line": 7,
+   "fav": "MIA",
+   "venue": {
+    "name": "Hard Rock Stadium",
+    "city": "Miami Gardens, Fla.",
+    "roof": "open",
+    "lat": 25.958,
+    "lon": -80.2389
+   },
+   "film": true,
+   "three": [
+    "Miami's Darian Mensah led the nation in passing and finished fourth in the Heisman voting.",
+    "Texas Tech has averaged 40 points a game since Tommy Castellanos took over at QB.",
+    "Miami is favored by about 7. The winner plays unbeaten Utah."
+   ],
+   "players": [
+    {
+     "name": "Darian Mensah",
+     "team": "MIA",
+     "pos": "QB",
+     "note": "3,970 yards, 36 TD; ACC player of the year"
+    },
+    {
+     "name": "Malachi Toney",
+     "team": "MIA",
+     "pos": "WR",
+     "note": "1,179 receiving yards; back from an ankle injury"
+    },
+    {
+     "name": "Tommy Castellanos",
+     "team": "TTU",
+     "pos": "QB",
+     "note": "19 total TDs in six starts"
+    },
+    {
+     "name": "Austin Romaine",
+     "team": "TTU",
+     "pos": "LB",
+     "note": ""
+    },
+    {
+     "name": "John Curry",
+     "team": "TTU",
+     "pos": "LB",
+     "note": ""
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mario Cristobal",
+     "team": "MIA",
+     "note": "Lost last year's title game; has 'unfinished business' in the playoff."
+    },
+    {
+     "name": "Joey McGuire",
+     "team": "TTU",
+     "note": "Seeking Texas Tech's first CFP win."
+    }
+   ],
+   "matchups": [
+    "Mensah and Toney vs. a Texas Tech secondary whose linebackers have seven interceptions and four pick-sixes.",
+    "Castellanos's running vs. a Miami defense that has to stay disciplined."
+   ],
+   "reading": [
+    {
+     "title": "Texas Tech vs. Miami prediction, odds and key players",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
+    },
+    {
+     "title": "Darian Mensah makes Miami the offense no CFP team wants to face",
+     "source": "FanSided",
+     "url": "https://fansided.com/college-football/darian-mensah-makes-miami-the-one-offense-no-cfp-team-wants-to-face"
+    },
+    {
+     "title": "Texas Tech's secondary could be the key to a deep run",
+     "source": "FanSided",
+     "url": "https://fansided.com/college-football/texas-tech-s-secondary-could-be-the-key-to-a-deep-cfp-run"
+    },
+    {
+     "title": "Texas Tech vs. Miami picks and early odds",
+     "source": "Covers",
+     "url": "https://www.covers.com/ncaaf/texas-tech-vs-miami-prediction-picks-odds-early-leans-cfp-first-round-2026"
+    },
+    {
+     "title": "Texas Tech vs. Miami opening odds and early prediction",
+     "source": "Sports Betting Dime",
+     "url": "https://www.sportsbettingdime.com/news/college-football/texas-tech-vs-miami-opening-odds-cfp-spread-early-prediction/"
+    },
+    {
+     "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
+     "source": "Heisman Trust",
+     "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+    }
+   ]
   },
   {
    "id": "c2-myrtlebeac",

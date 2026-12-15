@@ -1,6 +1,6 @@
 # Why Watch
 
-Why I need to watch this game. A phone-first web app that gives every NFL game a personal 0-100 "watch score" with storylines and things to look for.
+Why I need to watch this game. A phone-first web app that gives every NFL game and college postseason game a personal 0-100 "watch score" with storylines and things to look for.
 
 Live at https://drcarrollm.github.io/whywatch/
 
@@ -16,15 +16,34 @@ Live at https://drcarrollm.github.io/whywatch/
 - `data/cfb/teams.json`: every postseason team (record if known, ranking, conference, seed).
 - `tools/build_cfb.py`: the script that first generated these files.
 
+## Viewer levels (version 5)
+Set in "Your picks" and saved as `level` in the `whywatch.prefs.v1` preferences: `ww` Weekend Warrior, `reg` Sunday Regular (default), `film` Film Room.
+- Weekend Warrior: home screen leads with "Your game this week" (top watch score among unplayed games) plus a backup pick. Game pages show the headline, `three`, and How to watch only.
+- Sunday Regular: adds the expected margin ("Bills expected to win by about 3", built from `line` and `fav`, never betting odds), total points, storylines, stakes, up to 4 `players`, `injuries`, `fantasy`, the first 3 `reading` links, score breakdown.
+- Film Room: everything, plus `coaches`, `matchups`, all `reading` links, and ESPN depth chart, ESPN team page, official site and SB Nation fan blog for both NFL teams. Mark the week's top 5 to 7 games and every playoff game `film: true`; those get the full write-up.
+
+## Game fields added in version 5 (scored weeks)
+- `three`: three short sentences, the Weekend Warrior summary.
+- `players`: `[{name, team, pos, note}]`. `injuries`: `[{name, team, status, note}]`. `coaches`: `[{name, team, note}]`.
+- `matchups`, `fantasy`: lists of sentences.
+- `reading`: `[{title, source, url}]`. Only use URLs that came from real search results or that you fetched. Aim for ESPN, Bleacher Report, The Ringer, SI, CBS, NFL.com, team sites, local papers and fan blogs. No sports-reference sites.
+- `film`: true for full Film Room games.
+- `tv`: networks separated by `/` (CBS, FOX, NBC, ABC, ESPN, Prime Video, NFL Network, Peacock, TNT, TBS, truTV, CBSSN, The CW, Netflix). The app turns these into streaming and free antenna options.
+- College only: `venue: {name, city, roof, lat, lon}`. NFL venues come from `data/stadiums.json` by home team. `roof` is `open`, `dome`, `covered` or `retractable`; open-air games get a live kickoff forecast from Open-Meteo within 14 days.
+
+## Generators
+- `tools/build_week15.py`: example of writing a full scored week with every level field. Copy it for the next week.
+- `tools/project_nfl.py`: early-look weeks. `tools/build_cfb.py` then `tools/enrich_cfb.py`: college rounds (run in that order).
+
 ## Status values
 - `scored`: game-week data with real lines, injuries and full storylines.
 - `projected`: an early look built from current standings with estimated lines (`lineEst: true`). For the NFL, regenerate with `python3 tools/project_nfl.py` after updating the latest scored week.
 - `preview`: matchups and times only.
 
 ## Weekly update (every Tuesday)
-1. NFL: add `final` scores to the week just played, write the coming week as a fully `scored` file (same shape as `data/week-14.json`), set its status in `data/weeks.json`, copy it to `games.json`, then run `python3 tools/project_nfl.py` to refresh every later week from the new records.
+1. NFL: add `final` scores to the week just played, write the coming week as a fully `scored` file with all version 5 fields (same shape as `data/week-15.json`; copy `tools/build_week15.py`), set its status in `data/weeks.json`, copy it to `games.json`, then run `python3 tools/project_nfl.py` to refresh every later week from the new records.
 2. College: add finals, swap decided `W-` placeholders for real teams, update records, and upgrade the next round to `scored` with real lines and storylines.
-3. Raise the version number next to "About this app" in `index.html`, commit and push.
+3. Check every reading link is real. Then raise the version number next to "About this app" in `index.html`, commit and push.
 
 ## Score
 Stakes 40% + Quality 25% + Story 35%, then personal bonuses (your team, division or conference, playoff-race impact, favorite player).

@@ -109,7 +109,7 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Utah is the last unbeaten team in the country, led by Heisman finalist Devon Dampier.",
+     "t": "Utah is the last unbeaten team in the country, led by Devon Dampier, the Heisman runner-up.",
      "pts": 14,
      "tags": [
       "stars"
@@ -132,7 +132,15 @@
    "headline": "Unbeaten Utah and Heisman finalist Devon Dampier enter the playoff.",
    "stakesWhy": "Win and you're in the semifinals. Utah is 13-0.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "State Farm Stadium",
+    "city": "Glendale, Ariz.",
+    "roof": "retractable",
+    "lat": 33.5276,
+    "lon": -112.2626
+   },
+   "film": true
   },
   {
    "id": "c4-reliaquest",
@@ -333,7 +341,15 @@
    "headline": "Notre Dame opens its playoff run against a defense-first team from the Iowa-Tennessee game.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "AT&T Stadium",
+    "city": "Arlington, Texas",
+    "roof": "retractable",
+    "lat": 32.7473,
+    "lon": -97.0945
+   },
+   "film": true
   },
   {
    "id": "c4-peach",
@@ -373,7 +389,15 @@
    "headline": "The No. 1 seed in its own backyard, possibly against the defending national champion.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "Mercedes-Benz Stadium",
+    "city": "Atlanta",
+    "roof": "retractable",
+    "lat": 33.7554,
+    "lon": -84.4008
+   },
+   "film": true
   },
   {
    "id": "c4-rose",
@@ -400,7 +424,7 @@
      ]
     },
     {
-     "t": "Wake QB Gio Lopez is the school's first Heisman finalist.",
+     "t": "Wake QB Gio Lopez finished third in the Heisman voting, the school's first finalist.",
      "pts": 10,
      "tags": [
       "stars"
@@ -416,7 +440,15 @@
    "headline": "The Cinderella story of the season, Wake Forest, in the Rose Bowl.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "Rose Bowl",
+    "city": "Pasadena, Calif.",
+    "roof": "open",
+    "lat": 34.1613,
+    "lon": -118.1676
+   },
+   "film": true
   },
   {
    "id": "c4-citrusbowl",

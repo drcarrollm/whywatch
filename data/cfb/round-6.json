@@ -33,7 +33,15 @@
    "headline": "The national championship.",
    "stakesWhy": "Winner takes the national title.",
    "watch": [],
-   "qAdj": 0
+   "qAdj": 0,
+   "venue": {
+    "name": "Allegiant Stadium",
+    "city": "Las Vegas",
+    "roof": "dome",
+    "lat": 36.0909,
+    "lon": -115.1833
+   },
+   "film": true
   }
  ]
 }

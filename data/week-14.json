@@ -391,7 +391,8 @@
     "Whether Chicago treats it like a must-win. A sloppy game here could cost them the No. 1 seed.",
     "The 17.5-point line is the biggest of the week. Expect a blowout.",
     "49ers fans: you're rooting for Miami."
-   ]
+   ],
+   "final": "Bears won"
   },
   {
    "id": "w14-den-nyj",
@@ -431,7 +432,8 @@
     "Denver's offense on the road in December weather.",
     "Chiefs-Bengals is at the same time, so watch the AFC West scoreboard.",
     "A Jets upset would scramble the AFC seeding."
-   ]
+   ],
+   "final": "Broncos won"
   },
   {
    "id": "w14-atl-cle",
@@ -477,7 +479,8 @@
     "Is Sanders the real thing? A second strong game against a weak team would say yes.",
     "The 36.5 projected total is the lowest of the week, so expect defense.",
     "Patriots and Texans fans: Cleveland is right behind you in the wild-card race."
-   ]
+   ],
+   "final": "Browns won"
   },
   {
    "id": "w14-tb-bal",
@@ -520,7 +523,8 @@
     "Mayfield's turnovers. Tampa Bay can't afford another loss.",
     "A coin-flip game between two teams that expected more.",
     "Panthers fans: you want Baltimore."
-   ]
+   ],
+   "final": "Buccaneers won"
   },
   {
    "id": "w14-ind-phi",
@@ -561,7 +565,8 @@
     "Only if you want points without stakes.",
     "Draft order: the loser moves up.",
     "Coaching jobs: watch for signs either team has stopped playing."
-   ]
+   ],
+   "final": "Colts won"
   },
   {
    "id": "w14-ten-det",
@@ -619,7 +624,8 @@
     "Gibbs against a bad defense. Big numbers help his MVP case.",
     "Tate's targets in the Rookie of the Year race.",
     "Points. This is built to be a shootout."
-   ]
+   ],
+   "final": "Lions won"
   },
   {
    "id": "w14-no-car",
@@ -663,7 +669,8 @@
     "Whether Carolina takes care of business at home.",
     "Moore's Saints playing to save his job.",
     "Bucs fans: you want New Orleans."
-   ]
+   ],
+   "final": "Panthers won"
   },
   {
    "id": "w14-hou-was",
@@ -710,7 +717,8 @@
     "Who starts at QB for Washington.",
     "Stroud needs a big December to save Houston's season.",
     "The loser is close to finished."
-   ]
+   ],
+   "final": "Commanders won"
   },
   {
    "id": "w14-kc-cin",
@@ -770,7 +778,8 @@
     "Burrow against a top-five defense. This is an MVP-defining game.",
     "Cincinnati bouncing back after losing to Cleveland.",
     "The line is 1.5 points. Expect it to come down to the last possession."
-   ]
+   ],
+   "final": "Bengals 30, Chiefs 20"
   },
   {
    "id": "w14-lac-lv",
@@ -819,7 +828,8 @@
     "Mendoza's development. This is a Rookie of the Year audition.",
     "Harbaugh's sideline. Is the team still playing for him?",
     "Draft math: every Chargers loss matters."
-   ]
+   ],
+   "final": "Chargers won"
   },
   {
    "id": "w14-nyg-sea",
@@ -877,7 +887,8 @@
     "Who plays QB for the Giants, and can they hang around?",
     "Seattle's run game after 36 points against Dallas.",
     "Rams and Packers fans: this result moves your wild-card math."
-   ]
+   ],
+   "final": "Seahawks won"
   },
   {
    "id": "w14-lar-sf",
@@ -939,7 +950,8 @@
     "Purdy's ankle. Is he moving like himself?",
     "Stafford without his top receivers in a must-win game.",
     "The 49ers clinch the division with a win."
-   ]
+   ],
+   "final": "49ers won"
   },
   {
    "id": "w14-buf-gb",
@@ -993,7 +1005,8 @@
     "Josh Allen's turnovers. They've been Buffalo's problem.",
     "Lambeau in December. Weather can flip this one.",
     "Packers fans: this is a must-win to stay in the wild-card spot."
-   ]
+   ],
+   "final": "Bills won"
   },
   {
    "id": "w14-pit-jax",
@@ -1050,7 +1063,8 @@
     "Lawrence's bounce-back after a rough outing.",
     "Rudolph on the road against a good team. Is this sustainable?",
     "Bengals fans: a Steelers loss helps you in the AFC North."
-   ]
+   ],
+   "final": "Jaguars 27, Steelers 9"
   }
  ]
 }
