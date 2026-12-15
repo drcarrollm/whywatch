@@ -40,6 +40,9 @@ Set in "Your picks" and saved as `level` in the `whywatch.prefs.v1` preferences:
 - `projected`: an early look built from current standings with estimated lines (`lineEst: true`). For the NFL, regenerate with `python3 tools/project_nfl.py` after updating the latest scored week.
 - `preview`: matchups and times only.
 
+## Daily update (5:10 PM ET)
+A scheduled task runs every day. Tuesday is the full weekly build below. Other days are a news refresh of the current week: finals, injuries, starting QBs, line moves, new storylines and new reading links, plus the `updated` field (for example "Wednesday, Dec 16, 2026, 5:10 PM"), which the app shows under the week dates. The version number only goes up on Tuesdays.
+
 ## Weekly update (every Tuesday)
 1. NFL: add `final` scores to the week just played, write the coming week as a fully `scored` file with all version 5 fields (same shape as `data/week-15.json`; copy `tools/build_week15.py`), set its status in `data/weeks.json`, copy it to `games.json`, then run `python3 tools/project_nfl.py` to refresh every later week from the new records.
 2. College: add finals, swap decided `W-` placeholders for real teams, update records, and upgrade the next round to `scored` with real lines and storylines.

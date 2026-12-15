@@ -498,6 +498,7 @@ function home(){
   return `<section class="band"><div class="band-in">
       ${weekNav()}
       <div class="wkmeta"><span class="badge">${badge}</span> ${esc(D.dates)} · ${D.games.length} games${esc(byes)}</div>
+      ${D.updated&&D.status==="scored"?`<div class="wkmeta">Updated ${esc(D.updated)}</div>`:""}
       <div class="you">${esc(lvName())} · ${esc(bits.length?bits.join(" · "):"Neutral fan mode. Tap the person icon to personalize.")}</div>
     </div></section>
     <main class="view">
