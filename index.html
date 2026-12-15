@@ -160,6 +160,18 @@ select,input[type=text]{width:100%;font:inherit;font-size:16px;padding:11px 12px
 .ppl{display:grid;gap:6px}.ppl div{font-size:15px}.ppl small{color:var(--mute)}
 .inj{border-left:4px solid #c0392b;padding-left:10px}
 .margin{font-family:"Barlow Condensed",Barlow,sans-serif;font-size:24px;font-weight:700;line-height:1.15;margin:0 0 4px}
+.pstat{font-size:14px;margin-top:2px;font-variant-numeric:tabular-nums}
+.lead5{font-size:13px;color:var(--mute)}
+.stbl{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.stbl th,.stbl td{padding:7px 4px;border-top:1px solid var(--line);text-align:right;vertical-align:top}
+.stbl th:first-child,.stbl td:first-child{text-align:left;font-weight:600}
+.stbl thead th{border-top:0;font-family:"Barlow Condensed",Barlow,sans-serif;font-size:17px}
+.stbl td small{display:block;color:var(--mute);font-size:12px}
+.stbl td.best{color:var(--good);font-weight:700}
+.pfull{overflow-x:auto;margin-top:4px}
+.pfull table{border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pfull th,.pfull td{padding:3px 6px;text-align:right;border-top:1px solid var(--line)}
+.pfull th:first-child,.pfull td:first-child{text-align:left}
 .soonbig{font-size:60px;line-height:1;margin:6px 0}
 @media(prefers-reduced-motion:no-preference){.menu.on{animation:drop .18s ease both}@keyframes drop{from{transform:translateY(-8px);opacity:0}}.view{animation:up .25s ease both}@keyframes up{from{transform:translateY(6px);opacity:0}}}
 </style>
@@ -443,12 +455,77 @@ const threeOf=g=>(g.three&&g.three.length?g.three:(g.watch&&g.watch.length?g.wat
 function peoplePanel(g,full){
   const t=T(),pl=(g.players||[]).slice(0,full?99:4),inj=g.injuries||[];
   let h="";
-  if(pl.length)h+=`<div class="panel"><h2>Key players</h2><div class="ppl">${pl.map(p=>`<div><b>${esc(p.name)}</b> <small>${esc((t[p.team]?t[p.team].short:p.team)+", "+p.pos)}</small>${p.note?`<br><small>${esc(p.note)}</small>`:""}</div>`).join("")}</div></div>`;
+  if(pl.length)h+=`<div class="panel"><h2>Key players</h2><div class="ppl">${pl.map(p=>`<div><b>${esc(p.name)}</b> <small>${esc((t[p.team]?t[p.team].short:p.team)+", "+p.pos)}</small>${p.note?`<br><small>${esc(p.note)}</small>`:""}${SPORT==="nfl"?`<div class="pstat" data-pl="${esc(p.name+"|"+p.team)}"></div>`:""}</div>`).join("")}</div></div>`;
   if(inj.length)h+=`<div class="panel"><h2>Injuries</h2><div class="ppl">${inj.map(p=>`<div class="inj"><b>${esc(p.name)}</b> <small>${esc(t[p.team]?t[p.team].short:p.team)}</small><br>${esc(p.status)}${full&&p.note?`<br><small>${esc(p.note)}</small>`:""}</div>`).join("")}</div><p class="note" style="margin-top:8px">Injury news changes fast. Check before kickoff.</p></div>`;
   return h;
 }
 function listPanel(title,arr){return arr&&arr.length?`<div class="panel"><h2>${title}</h2><ul>${arr.map(x=>`<li>${esc(typeof x==="string"?x:x.name+" ("+(T()[x.team]?T()[x.team].short:x.team)+"): "+x.note)}</li>`).join("")}</ul></div>`:""}
 const moreBtn=txt=>`<p class="lvlnote">${txt} <button type="button" class="linkbtn" data-open-picks>Change your level</button></p>`;
+
+
+/* live stats from ESPN's public feed (NFL) */
+const ESPN="https://site.api.espn.com/apis/site/v2/sports/football/nfl/",ESPNW="https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/",SEASON=2026;
+const eab=k=>({WAS:"WSH"})[k]||k;
+const JC={};const jget=u=>JC[u]||(JC[u]=fetch(u).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).catch(e=>{delete JC[u];throw e}));
+const norm=n=>String(n).toLowerCase().replace(/\b(jr|sr|ii|iii|iv)\b\.?/g,"").replace(/[^a-z ]/g,"").replace(/\s+/g," ").trim();
+const ordn=n=>{const v=n%100;return n+(v>10&&v<14?"th":({1:"st",2:"nd",3:"rd"})[n%10]||"th")};
+function espnComp(g){
+  return jget(ESPN+"scoreboard?seasontype=2&week="+D.n).then(sb=>{
+    const e=(sb.events||[]).find(e=>{const c=e.competitions[0].competitors,h=c.find(x=>x.homeAway==="home"),a=c.find(x=>x.homeAway==="away");return h&&a&&h.team.abbreviation===eab(g.home)&&a.team.abbreviation===eab(g.away)});
+    if(!e)throw new Error("no game");const c=e.competitions[0].competitors;
+    return {away:c.find(x=>x.homeAway==="away"),home:c.find(x=>x.homeAway==="home")};
+  });
+}
+const roster=id=>jget(ESPN+"teams/"+id+"/roster").then(r=>(r.athletes||[]).flatMap(x=>x.items||[]));
+const pstats=id=>jget(ESPNW+id+"/overview").then(o=>o.statistics);
+const PREF=["CMP","ATT","YDS","TD","INT","RTG","CAR","AVG","REC","TOT","SACK","FF","PD"];
+function statLine(st,full){
+  if(!st||!st.splits)return "";
+  const reg=st.splits.find(x=>x.displayName==="Regular Season");if(!reg)return "";
+  let i=0;const cats=st.categories.map(c=>{const r={name:c.displayName,labels:st.labels.slice(i,i+c.count),idx:[...Array(c.count).keys()].map(k=>k+i)};i+=c.count;return r});
+  if(!full){const c=cats[0];const pick=c.idx.filter(k=>PREF.includes(st.labels[k])).slice(0,6);return (pick.length?pick:c.idx.slice(0,5)).map(k=>reg.stats[k]+" "+st.labels[k]).join(" · ")}
+  const l5=st.splits.find(x=>x.displayName==="Last 5 Games");
+  return cats.map(c=>`<div class="pfull"><table><tr><th>${esc(c.name)}</th>${c.labels.map(l=>`<th>${esc(l)}</th>`).join("")}</tr>
+    <tr><td>Season</td>${c.idx.map(k=>`<td>${esc(reg.stats[k])}</td>`).join("")}</tr>
+    ${l5?`<tr><td>Last 5</td>${c.idx.map(k=>`<td>${esc(l5.stats[k])}</td>`).join("")}</tr>`:""}</table></div>`).join("");
+}
+const TROWS=[["Points per game","scoring","totalPointsPerGame"],["Points allowed per game","_pa",""],["Total yards per game","passing","yardsPerGame"],["Passing yards per game","passing","netPassingYardsPerGame"],["Rushing yards per game","rushing","rushingYardsPerGame"],["Third-down conversion %","miscellaneous","thirdDownConvPct"],["Red-zone touchdown %","miscellaneous","redzoneTouchdownPct"],["Sacks by the defense","defensive","sacks"],["Takeaways","miscellaneous","totalTakeaways"],["Turnover differential","miscellaneous","turnOverDifferential"]];
+function paTable(){
+  return jget("https://site.api.espn.com/apis/v2/sports/football/nfl/standings").then(s=>{
+    const ents=(s.children||[]).flatMap(c=>c.standings?c.standings.entries:(c.children||[]).flatMap(d=>d.standings.entries));
+    const v=ents.map(e=>{const g=k=>(e.stats.find(x=>x.name===k)||{}).value||0;const gp=g("wins")+g("losses")+g("ties");return {id:e.team.id,pa:gp?g("pointsAgainst")/gp:0}});
+    const sorted=[...v].sort((a,b)=>a.pa-b.pa);const out={};
+    v.forEach(x=>{out[x.id]={v:x.pa.toFixed(1),r:sorted.findIndex(y=>y.pa===x.pa)+1}});return out;
+  });
+}
+function teamTable(c){
+  const core=id=>jget(`https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/seasons/${SEASON}/types/2/teams/${id}/statistics`);
+  return Promise.all([core(c.away.team.id),core(c.home.team.id),paTable().catch(()=>({}))]).then(([A,H,PA])=>{
+    const cell=(J,id,cat,n)=>{if(cat==="_pa"){const p=PA[id];return p?{v:p.v,r:p.r}:null}
+      const C=J.splits.categories.find(x=>x.name===cat),x=C&&C.stats.find(y=>y.name===n);return x?{v:x.displayValue,r:x.rank}:null};
+    const rows=TROWS.map(([lbl,cat,n])=>{const a=cell(A,c.away.team.id,cat,n),h=cell(H,c.home.team.id,cat,n);if(!a&&!h)return "";
+      const td=(x,o)=>x?`<td class="${o&&x.r&&o.r&&x.r<o.r?"best":""}">${esc(x.v)}${x.r?`<small>${ordn(x.r)}</small>`:""}</td>`:"<td>-</td>";
+      return `<tr><td>${esc(lbl)}</td>${td(a,h)}${td(h,a)}</tr>`}).join("");
+    return `<table class="stbl"><thead><tr><th></th><th>${esc(T()[D.games.find(x=>x.id===LIVEID).away].short)}</th><th>${esc(T()[D.games.find(x=>x.id===LIVEID).home].short)}</th></tr></thead><tbody>${rows}</tbody></table><p class="note" style="margin-top:8px">Small numbers are league ranks out of 32. Green marks the better rank.</p>`;
+  });
+}
+let LIVEID=null;
+function statsFill(){
+  const box=document.querySelector("[data-live]");if(!box||SPORT!=="nfl")return;
+  const g=D.games.find(x=>x.id===box.dataset.live);if(!g)return;LIVEID=g.id;const film=lvl()==="film";
+  const set=(sel,html)=>{const el=document.querySelector(sel);if(el&&LIVEID===g.id)el.innerHTML=html};
+  espnComp(g).then(c=>{
+    const t=T(),lead=side=>(c[side].leaders||[]).map(l=>{const x=l.leaders&&l.leaders[0];return x?`<div><b>${esc(x.athlete.displayName)}</b> <small>${esc(l.displayName||l.name)}</small><div class="pstat">${esc(x.displayValue)}</div></div>`:""}).join("");
+    set("[data-live-leaders]",`<div class="ppl">${["away","home"].map(s=>`<div class="mhead" style="padding:6px 0 0;color:var(--good)">${esc(t[g[s]].short)}</div>${lead(s)}`).join("")}</div>`);
+    if(film)teamTable(c).then(h=>set("[data-live-teams]",h)).catch(()=>set("[data-live-teams]",`<p class="note">Team stats unavailable right now.</p>`));
+    const ids={[g.away]:c.away.team.id,[g.home]:c.home.team.id};
+    document.querySelectorAll("[data-pl]").forEach(el=>{
+      const [name,team]=el.dataset.pl.split("|");if(!ids[team])return;
+      roster(ids[team]).then(r=>{const a=r.find(x=>norm(x.displayName)===norm(name)||norm(x.fullName||"")===norm(name));if(!a)throw 0;return pstats(a.id)})
+        .then(st=>{const h=statLine(st,film);if(h&&LIVEID===g.id)el.innerHTML=film?h:esc(h)}).catch(()=>{});
+    });
+  }).catch(()=>{set("[data-live-leaders]",`<p class="note">Live stats unavailable right now.</p>`);set("[data-live-teams]","")});
+}
 
 /* views */
 function weekNav(){
@@ -555,7 +632,9 @@ function detail(id){
       <div class="panel"><h2>What to watch for</h2>${watch}</div>
       <div class="panel"><h2>Storylines</h2><ul>${g.stories.map((s,k)=>`<li class="${r.hits.includes(k)?"hit":""}">${esc(s.t)}</li>`).join("")}</ul></div>
       <div class="panel"><h2>What's at stake</h2><p>${esc(g.stakesWhy)}</p></div>
+      ${SPORT==="nfl"?`<div class="panel" data-live="${esc(g.id)}"><h2>Season leaders</h2><div data-live-leaders><p class="note">Loading live stats...</p></div></div>`:""}
       ${peoplePanel(g,film)}
+      ${film&&SPORT==="nfl"?`<div class="panel"><h2>Team stats and league ranks</h2><div data-live-teams><p class="note">Loading team stats...</p></div></div>`:""}
       ${film?listPanel("Coaches and tendencies",g.coaches)+listPanel("Matchups that decide it",g.matchups):""}
       ${listPanel("Fantasy notes",g.fantasy)}
       ${watchPanel(g,film)}
@@ -582,7 +661,7 @@ function about(){
   return page("About Why Watch",`
     <div class="panel"><p>Why Watch gives every NFL game, and every college playoff and bowl game, a personal watch score, so a fan who isn't betting and isn't following every team still knows why a game matters.</p>
     <p class="note">Injury news changes fast, so check status before kickoff. App version 5 (viewer levels, where to watch, live weather, reading lists).</p></div>
-    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds, schedules and storylines come from public reporting by outlets including ESPN, NCAA.com, Sports Illustrated, NBC Sports, Bleacher Report, FOX Sports, FBSchedules, Pro Football Reference and team websites. Point spreads are used only to say how close a game should be. Live weather comes from Open-Meteo.</p></div>`);
+    <div class="panel"><h2>Where the information comes from</h2><p>Standings, odds, schedules and storylines come from public reporting by outlets including ESPN, NCAA.com, Sports Illustrated, NBC Sports, Bleacher Report, FOX Sports, FBSchedules, Pro Football Reference and team websites. Point spreads are used only to say how close a game should be. Live weather comes from Open-Meteo. Season stats and league ranks load live from ESPN.</p></div>`);
 }
 const SOON={nba:["NBA","Every NBA game with a watch score, built around playoff races, stars and rivalries."],cbb:["College basketball","Conference races, the bubble, and March Madness, game by game."],nhl:["NHL","Every NHL game scored, with the playoff race and the stars to watch."],mlb:["MLB","Pennant races, pitching matchups and the games that matter in September."]};
 function soon(k){const x=SOON[k];if(!x)return null;return page(esc(x[0]),`<div class="panel"><p class="soonbig num">Coming soon</p><p>${esc(x[1])}</p><p class="note">For now, Why Watch covers the NFL and college football.</p></div>`)}
@@ -627,7 +706,7 @@ function route(){
       renderMenu();
       document.querySelectorAll(".menu [data-nav]").forEach(el=>{if(el.dataset.nav===cur)el.setAttribute("aria-current","page");else el.removeAttribute("aria-current")});
       window.scrollTo(0,0);
-      wxFill();
+      wxFill();statsFill();
     });
   }).catch(()=>{$("app").innerHTML=`<div class="empty">Games didn't load. Try refreshing.</div>`});
 }
