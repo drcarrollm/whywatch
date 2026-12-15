@@ -22,6 +22,12 @@ Set in "Your picks" and saved as `level` in the `whywatch.prefs.v1` preferences:
 - Sunday Regular: adds the expected margin ("Bills expected to win by about 3", built from `line` and `fav`, never betting odds), total points, storylines, stakes, up to 4 `players`, `injuries`, `fantasy`, the first 3 `reading` links, score breakdown.
 - Film Room: everything, plus `coaches`, `matchups`, all `reading` links, and ESPN depth chart, ESPN team page, official site and SB Nation fan blog for both NFL teams. Mark the week's top 5 to 7 games and every playoff game `film: true`; those get the full write-up.
 
+## Live stats (NFL)
+Game pages load season stats in the reader's browser from ESPN's public feed, so stats are always current and need no weekly research:
+- Sunday Regular and Film Room: each team's season passing, rushing and receiving leaders (scoreboard for that week), plus a season stat line for every name in `players`.
+- Film Room: full season and last-5-games tables for each key player, and a team comparison (points scored and allowed, total, passing and rushing yards, third-down and red-zone rates, sacks, takeaways, turnover differential) with league ranks.
+For a player's stats to appear, the `players` name must match ESPN's spelling (suffixes like Jr. and III are ignored) and `team` must be the correct team code. Points allowed and its rank are calculated from ESPN standings. Yards allowed isn't in the feed. If the feed fails, the page says "Live stats unavailable right now."
+
 ## Game fields added in version 5 (scored weeks)
 - `three`: three short sentences, the Weekend Warrior summary.
 - `players`: `[{name, team, pos, note}]`. `injuries`: `[{name, team, status, note}]`. `coaches`: `[{name, team, note}]`.
