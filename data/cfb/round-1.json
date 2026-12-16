@@ -3,7 +3,7 @@
  "week": "Early bowls",
  "n": 1,
  "dates": "Dec 12 to 16",
- "updated": "Tuesday, Dec 15, 2026, 5:10 PM",
+ "updated": "Wednesday, Dec 16, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -84,11 +84,17 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 7.5,
    "fav": "TULSA",
-   "total": 50,
-   "lineEst": true,
-   "reading": []
+   "total": 55.5,
+   "reading": [
+    {
+     "title": "Tulsa 29-23 Kennesaw State: game recap",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401874403"
+    }
+   ],
+   "final": "Tulsa 29, Kennesaw State 23"
   },
   {
    "id": "c1-friscofoot",
@@ -120,11 +126,17 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 11.5,
    "fav": "NORTHTEXAS",
-   "total": 50,
-   "lineEst": true,
-   "reading": []
+   "total": 57.5,
+   "reading": [
+    {
+     "title": "Buffalo vs. North Texas box score",
+     "source": "FOX Sports",
+     "url": "https://www.foxsports.com/college-football/frisco-football-classic-buffalo-bulls-vs-north-texas-mean-green-dec-15-2026-game-boxscore-44523"
+    }
+   ],
+   "final": "North Texas 44, Buffalo 35"
   },
   {
    "id": "c1-sanjuanbow",
@@ -166,10 +178,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 3.5,
    "fav": "FRESNOSTAT",
-   "total": 50,
-   "lineEst": true,
+   "total": 55,
    "reading": [
     {
      "title": "South Alabama to face Fresno State in San Juan Bowl",

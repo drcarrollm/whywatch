@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Tuesday, Dec 15, 2026, 5:10 PM",
+ "updated": "Wednesday, Dec 16, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -38,10 +38,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "FLORIDAATL",
-   "total": 50,
-   "lineEst": true,
+   "line": 3,
+   "fav": "UCONN",
+   "total": 65.5,
    "reading": []
   },
   {
@@ -92,10 +91,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 3.5,
+   "line": 14,
    "fav": "ALABAMA",
-   "total": 50,
-   "lineEst": true,
+   "total": 54.5,
    "reading": []
   },
   {
@@ -178,6 +176,26 @@
      "players": [
       "Bear Bachmeier"
      ]
+    },
+    {
+     "t": "Cold in Provo: a mid-30s kickoff with a small chance of snow. The CFP inspected BYU's grass field after freeze rumors and says it's fine. BYU has won 14 straight at home.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Indiana's offensive line is missing two starters (center Bray Lynch, guard Joe Brunner) and top cornerback A.J. Harris for the rest of the season.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "OL"
+     ],
+     "players": []
     }
    ],
    "headline": "The defending champion plays a road playoff game it thinks it shouldn't have to, at night in Provo.",
@@ -188,9 +206,9 @@
     "A close game: BYU is expected to win by only about 2."
    ],
    "qAdj": 0,
-   "line": 2,
+   "line": 1.5,
    "fav": "BYU",
-   "total": 42.5,
+   "total": 43.5,
    "venue": {
     "name": "LaVell Edwards Stadium",
     "city": "Provo, Utah",
@@ -266,6 +284,21 @@
    ],
    "reading": [
     {
+     "title": "Which BYU players will miss playoff matchup with Indiana?",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/15/which-byu-players-are-on-the-latest-injury-report-ahead-of-cougars-cfp-matchup-with-indiana/"
+    },
+    {
+     "title": "Indiana vs. BYU prediction: Defending champs carry a grievance into CFP opener",
+     "source": "CBS Sports",
+     "url": "https://cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026"
+    },
+    {
+     "title": "BYU's first College Football Playoff game less than a week away",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/14/byu-football-indiana-cfp-cougars-hoosiers-friday-game-stadium-grass-weather"
+    },
+    {
      "title": "Indiana's Curt Cignetti moves past committee complaints, focuses on BYU",
      "source": "Salt Lake Tribune",
      "url": "https://www.sltrib.com/sports/byu-cougars/2026/12/08/indianas-curt-cignetti-moves-past/"
@@ -299,6 +332,44 @@
      "title": "CFP first-round preview: Indiana at BYU",
      "source": "The Game Haus",
      "url": "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "A.J. Harris",
+     "team": "IU",
+     "status": "Out",
+     "note": "Starting cornerback; not expected back this season"
+    },
+    {
+     "name": "Bray Lynch",
+     "team": "IU",
+     "status": "Out",
+     "note": "Starting center; season-ending injury"
+    },
+    {
+     "name": "Joe Brunner",
+     "team": "IU",
+     "status": "Out",
+     "note": "Starting right guard; season-ending knee injury"
+    },
+    {
+     "name": "Bodie Schoonover",
+     "team": "BYU",
+     "status": "Out",
+     "note": "Defensive end"
+    },
+    {
+     "name": "Vincent Tautua",
+     "team": "BYU",
+     "status": "Out",
+     "note": "Defensive end"
+    },
+    {
+     "name": "LJ Martin",
+     "team": "BYU",
+     "status": "Available",
+     "note": "Running back; back after missing four games with an ankle injury"
     }
    ]
   },
@@ -369,9 +440,9 @@
     "Neyland Stadium in a home playoff game."
    ],
    "qAdj": 0,
-   "line": 3.5,
+   "line": 4.5,
    "fav": "TENN",
-   "total": 36.5,
+   "total": 37.5,
    "venue": {
     "name": "Neyland Stadium",
     "city": "Knoxville, Tenn.",
@@ -453,6 +524,21 @@
    ],
    "reading": [
     {
+     "title": "DeSean Bishop 'feeling good' ahead of Iowa matchup following injury",
+     "source": "Rocky Top Talk",
+     "url": "https://sports.yahoo.com/college-football/articles/desean-bishop-feeling-good-ahead-162435997.html"
+    },
+    {
+     "title": "Iowa football updates injury front, rules out duo in CFP vs. Tennessee",
+     "source": "Hawkeyes Wire (USA Today)",
+     "url": "https://sports.yahoo.com/college-football/articles/iowa-football-updates-injury-front-001036298.html"
+    },
+    {
+     "title": "DeSean Bishop update before Tennessee plays Iowa in College Football Playoff",
+     "source": "On3",
+     "url": "https://www.on3.com/teams/tennessee-volunteers/news/desean-bishop-injury-update-tennessee-football-iowa-cfp/"
+    },
+    {
      "title": "Kirk Ferentz's improbable CFP breakthrough comes at 71, in his 28th year at Iowa",
      "source": "AP (via YourValley)",
      "url": "https://www.yourvalley.net/stories/kirk-ferentzs-improbable-cfp-breakthrough-comes-at-age-71-and-in-his-28th-year-at-iowa,748094"
@@ -477,14 +563,26 @@
     {
      "name": "DeSean Bishop",
      "team": "TENN",
-     "status": "Unclear",
-     "note": "Reports conflict on whether he's healthy"
+     "status": "Expected to play",
+     "note": "Running back; groin, says he feels like his normal self"
     },
     {
      "name": "Kamari Moulton",
      "team": "IOWA",
-     "status": "Out for season",
-     "note": "Running back"
+     "status": "Out",
+     "note": "Running back; had surgery"
+    },
+    {
+     "name": "Tyler Brown",
+     "team": "IOWA",
+     "status": "Out",
+     "note": "Safety"
+    },
+    {
+     "name": "Jacob Wallace",
+     "team": "IOWA",
+     "status": "Questionable",
+     "note": "Defensive back; missed Tuesday's practice"
     }
    ]
   },
@@ -532,6 +630,19 @@
      "players": [
       "Dylan Riley"
      ]
+    },
+    {
+     "t": "Strength vs. strength: Boise State runs for 214.1 yards a game behind Dylan Riley (1,511 yards, third nationally); Texas allows 100.8. Texas safety Jelani McDonald won the Thorpe Award.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Dylan Riley"
+     ]
     }
    ],
    "headline": "Arch Manning and Texas are heavy favorites, but Boise State has made a habit of ruining big programs' plans.",
@@ -542,9 +653,9 @@
     "Upset watch: the 12 seed is the biggest underdog in the field."
    ],
    "qAdj": 0,
-   "line": 21,
+   "line": 20,
    "fav": "TEX",
-   "total": 50.5,
+   "total": 51.5,
    "venue": {
     "name": "Darrell K Royal Stadium",
     "city": "Austin, Texas",
@@ -608,6 +719,21 @@
    ],
    "reading": [
     {
+     "title": "Game Day Guide: Boise State faces No. 5 Texas in College Football Playoff",
+     "source": "KTVB",
+     "url": "https://sports.yahoo.com/college-football/articles/game-day-guide-boise-state-014815501.html"
+    },
+    {
+     "title": "Can Texas' Defense Stop Boise State's Dylan Riley?",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/college-football/texas-defense-boise-state-dylan-riley-playoff"
+    },
+    {
+     "title": "Arch Manning Reveals Truth Behind Viral Picture, Injury Concerns",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/college-football/texas-arch-manning-injury-update-arm-sling-steve-sarkisian-boise-state-cfp"
+    },
+    {
      "title": "Arch Manning injury update after Texas QB uses sling ahead of CFP game",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25543189-arch-manning-injury-update-after-texas-qb-uses-sling-photo-ahead-cfp-game-vs-boise-state"
@@ -633,7 +759,7 @@
      "name": "Arch Manning",
      "team": "TEX",
      "status": "Expected to play",
-     "note": "Minor clavicle issue; wore a sling as a precaution"
+     "note": "Minor collarbone issue from the SEC title game; says \"I'm fine\""
     },
     {
      "name": "Hollywood Smothers",
@@ -655,6 +781,19 @@
    "stakes": 88,
    "draft": 0,
    "stories": [
+    {
+     "t": "Eligibility fight: on Dec. 15 a Kentucky appeals court dissolved the injunction that kept Tommy Castellanos eligible. His lawyers are seeking an order in Texas, Tech's regents chair says he will play \"either way,\" and ESPN reports the CFP is strongly considering a forfeit if he plays without one.",
+     "pts": 12,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tommy Castellanos"
+     ]
+    },
     {
      "t": "Miami QB Darian Mensah finished fourth in the Heisman voting after leading the nation with 3,970 passing yards and 36 TDs.",
      "pts": 12,
@@ -727,15 +866,15 @@
      "players": []
     }
    ],
-   "headline": "A Heisman finalist at quarterback, a revenge-tour QB on the other side, and prime time in Miami.",
+   "headline": "A Heisman finalist at quarterback for Miami, and a Texas Tech quarterback whose eligibility is now in court.",
    "stakesWhy": "Win or go home. The winner plays No. 2 Utah in the Fiesta Bowl quarterfinal on Dec. 30.",
    "watch": [
     "Mensah's big-play passing.",
-    "Castellanos in his third shot at Miami.",
+    "Who plays QB for Texas Tech: Castellanos, if a court clears him, or Will Hammond.",
     "Miami's response to losing the ACC title game."
    ],
    "qAdj": 0,
-   "line": 7,
+   "line": 7.5,
    "fav": "MIA",
    "venue": {
     "name": "Hard Rock Stadium",
@@ -747,8 +886,8 @@
    "film": true,
    "three": [
     "Miami's Darian Mensah led the nation in passing and finished fourth in the Heisman voting.",
-    "Texas Tech has averaged 40 points a game since Tommy Castellanos took over at QB.",
-    "Miami is expected to win by about 7. The winner plays unbeaten Utah."
+    "A court ruled Texas Tech QB Tommy Castellanos ineligible on Tuesday; Tech says he'll play, and the CFP is weighing a forfeit if he does.",
+    "Miami is expected to win by about 7 or 8. The winner plays unbeaten Utah."
    ],
    "players": [
     {
@@ -767,7 +906,7 @@
      "name": "Tommy Castellanos",
      "team": "TTU",
      "pos": "QB",
-     "note": "19 total TDs in six starts"
+     "note": "1,565 yards, 20 TD passes, 3 INTs in six starts; eligibility in court"
     },
     {
      "name": "Austin Romaine",
@@ -798,6 +937,12 @@
      "team": "TTU",
      "pos": "DL",
      "note": "12 sacks"
+    },
+    {
+     "name": "Will Hammond",
+     "team": "TTU",
+     "pos": "QB",
+     "note": "5-1 as a starter this season; starts if Castellanos can't"
     }
    ],
    "coaches": [
@@ -817,6 +962,26 @@
     "Castellanos's running vs. a Miami defense that has to stay disciplined."
    ],
    "reading": [
+    {
+     "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question"
+    },
+    {
+     "title": "Texas Tech's Cody Campbell Makes Castellanos Promise as CFP Weighs Forfeit vs. Miami",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/fannation/college/cfb-hq/news/texas-tech-cody-campbell-tommy-castellanos-promise-cfp-weighs-forfeit-vs-miami"
+    },
+    {
+     "title": "Castellanos fallout: CFP has mess on hands regardless of whether Texas Tech QB plays",
+     "source": "The Sporting News",
+     "url": "https://sports.yahoo.com/college-football/articles/thomas-castellanos-fallout-cfp-mess-182156568.html"
+    },
+    {
+     "title": "Miami Receive Encouraging Practice Updates From Key Players Ahead of Texas Tech Matchup",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/miami/football/miami-receive-encouraging-practice-updates-key-players-ahead-texas-tech-matchup"
+    },
     {
      "title": "No. 6 Miami and No. 9 Texas Tech meet in CFP first round",
      "source": "AP (via ABC News)",
@@ -841,6 +1006,21 @@
      "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
      "source": "Heisman Trust",
      "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+    }
+   ],
+   "total": 64.5,
+   "injuries": [
+    {
+     "name": "Tommy Castellanos",
+     "team": "TTU",
+     "status": "Uncertain",
+     "note": "Kentucky appeals court dissolved the injunction keeping him eligible (Dec. 15). Legal fight ongoing; CFP considering a forfeit if he plays without a new order. Will Hammond (5-1 as a starter) is next"
+    },
+    {
+     "name": "Luka Gilbert",
+     "team": "MIA",
+     "status": "Available",
+     "note": "Tight end; full go after missing the regular season"
     }
    ]
   },
@@ -874,10 +1054,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "MIDDLETENN",
-   "total": 50,
-   "lineEst": true,
+   "line": 4.5,
+   "fav": "APPALACHIA",
+   "total": 52.5,
    "reading": []
   },
   {
@@ -910,10 +1089,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 7.5,
    "fav": "TEXASSTATE",
-   "total": 50,
-   "lineEst": true,
+   "total": 55.5,
    "reading": []
   },
   {
@@ -955,10 +1133,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 2.5,
    "fav": "MIAMIOHIO",
-   "total": 50,
-   "lineEst": true,
+   "total": 55.5,
    "reading": []
   },
   {
@@ -991,10 +1168,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 6.5,
    "fav": "GEORGIASOU",
-   "total": 50,
-   "lineEst": true,
+   "total": 52.5,
    "reading": []
   },
   {
@@ -1036,10 +1212,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 2.5,
+   "line": 3.5,
    "fav": "WASHINGTON",
-   "total": 50,
-   "lineEst": true,
+   "total": 50.5,
    "reading": [
     {
      "title": "Independence Bowl tracking to feature QB matchup of Jake Fette vs. Demond Williams",
@@ -1083,10 +1258,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "JACKSONVIL",
+   "line": 3,
+   "fav": "LOUISIANA",
    "total": 50,
-   "lineEst": true,
    "reading": []
   },
   {
@@ -1119,10 +1293,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 6.5,
    "fav": "AIRFORCE",
-   "total": 50,
-   "lineEst": true,
+   "total": 53.5,
    "reading": []
   },
   {
@@ -1155,10 +1328,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 2,
    "fav": "OREGONSTAT",
-   "total": 50,
-   "lineEst": true,
+   "total": 65.5,
    "reading": []
   },
   {
@@ -1191,10 +1363,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "NEWMEXICO",
-   "total": 50,
-   "lineEst": true,
+   "line": 3,
+   "fav": "LIBERTY",
+   "total": 42,
    "reading": []
   },
   {
@@ -1227,10 +1398,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "TULANE",
-   "total": 50,
-   "lineEst": true,
+   "line": 3.5,
+   "fav": "WYOMING",
+   "total": 45.5,
    "reading": []
   },
   {
@@ -1263,10 +1433,9 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 2.5,
    "fav": "UNLV",
-   "total": 50,
-   "lineEst": true,
+   "total": 51,
    "reading": []
   }
  ]
