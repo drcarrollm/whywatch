@@ -299,8 +299,8 @@
   "SOUTHALABA": {
    "name": "South Alabama",
    "short": "South Alabama",
-   "w": null,
-   "l": null,
+   "w": 7,
+   "l": 6,
    "t": 0,
    "rank": null,
    "conf": null,
@@ -310,8 +310,8 @@
   "FRESNOSTAT": {
    "name": "Fresno State",
    "short": "Fresno State",
-   "w": null,
-   "l": null,
+   "w": 7,
+   "l": 6,
    "t": 0,
    "rank": null,
    "conf": null,

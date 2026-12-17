@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Wednesday, Dec 16, 2026, 5:10 PM",
+ "updated": "Thursday, Dec 17, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -28,6 +28,15 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "UConn (7-5), with a new coaching staff under Jason Candle and more than 80 new players, won its last three games; a win gives the Huskies eight. Florida Atlantic gets to finish in Boca Raton.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
     }
    ],
    "headline": "Boca Raton Bowl: a bowl game to have on in the background.",
@@ -41,7 +50,18 @@
    "line": 3,
    "fav": "UCONN",
    "total": 65.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "UConn prepares to face Florida Atlantic in Boca Raton Bowl",
+     "source": "WFSB (Hartford)",
+     "url": "https://www.wfsb.com/2026/12/14/uconn-prepares-face-florida-atlantic-boca-raton-bowl/"
+    },
+    {
+     "title": "FAU to face UConn in Boca Raton Bowl, giving Owls another chance to finish at home",
+     "source": "CBS12 (West Palm Beach)",
+     "url": "https://cbs12.com/sports/fau-to-face-uconn-in-boca-raton-bowl-giving-owls-another-chance-to-finish-at-home-florida-news-local-news-florida-sports-local-sports"
+    }
+   ]
   },
   {
    "id": "c2-gasparilla",
@@ -81,9 +101,22 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Alabama will be without 10 to 12 starter-level players to opt-outs and injuries, per Kalen DeBoer, with a mostly backup offensive line. Keelon Russell is expected to play quarterback. The expected margin grew from about 11 to about 16.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Keelon Russell"
+     ]
     }
    ],
-   "headline": "Alabama, one of the last teams left out of the playoff, settles for the Gasparilla Bowl.",
+   "headline": "Alabama, one of the last teams left out of the playoff, settles for the Gasparilla Bowl and will be missing 10 to 12 starter-level players.",
    "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
     "Who's actually playing. Opt-outs can change a bowl game completely.",
@@ -91,10 +124,26 @@
     "Coaches using the extra practices to try new things."
    ],
    "qAdj": 0,
-   "line": 14,
+   "line": 16.5,
    "fav": "ALABAMA",
    "total": 54.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Alabama down '10 to 12' players for Gasparilla Bowl matchup against Cincinnati",
+     "source": "Sports Illustrated (Bearcats On SI)",
+     "url": "https://www.si.com/college/cincinnati/football/alabama-down-10-to-12-players-for-gasparilla-bowl-matchup-against-cincinnati-01ma21ys85x9"
+    },
+    {
+     "title": "Alabama football Gasparilla Bowl opt-out tracker: Who's out?",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/alabama-football-gasparilla-bowl-opt-163402772.html"
+    },
+    {
+     "title": "No. 13 Alabama, Cincinnati set for Gasparilla Bowl showdown",
+     "source": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/ncaaf/no-13-alabama-cincinnati-set-for-gasparilla-bowl-showdown/"
+    }
+   ]
   },
   {
    "id": "c2-iu-byu",
@@ -332,6 +381,21 @@
      "title": "CFP first-round preview: Indiana at BYU",
      "source": "The Game Haus",
      "url": "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/"
+    },
+    {
+     "title": "Will BYU’s offense be back to full strength Friday against Indiana in CFP first-round game?",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/16/byu-cougars-coordinators-indiana-cfp-season-success-offense-defense-keys-game/"
+    },
+    {
+     "title": "Indiana vs. BYU prediction and expert picks for first round of CFP",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/"
+    },
+    {
+     "title": "Indiana vs. BYU injury report: IU starting CB A.J. Harris, BYU standout defensive end ruled out",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/"
     }
    ],
    "injuries": [
@@ -429,6 +493,18 @@
      ],
      "players": [
       "Kirk Ferentz"
+     ]
+    },
+    {
+     "t": "Tennessee lists seven players out, including defensive lineman Tyree Weathersby (tied for the team lead with 7 sacks) and receiver Mike Matthews. Iowa gets hybrid defender Jacob Wallace back.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": [
+      "Tyree Weathersby",
+      "Jacob Wallace"
      ]
     }
    ],
@@ -557,6 +633,16 @@
      "title": "Tennessee's running back depth proving to be an asset",
      "source": "NewsChannel 9 (Chattanooga)",
      "url": "https://newschannel9.com/sports/sports-headlines/tennessees-running-back-depth-proving-to-be-an-asset"
+    },
+    {
+     "title": "Iowa vs. Tennessee CFP injury update: Who's out? Who's questionable?",
+     "source": "Sports Illustrated (Hawkeyes On SI)",
+     "url": "https://www.si.com/college/iowa/football/iowa-football-tennessee-cfp-injury-update"
+    },
+    {
+     "title": "Tennessee lists 7 out, 1 questionable as Iowa brings cleaner injury report into Knoxville",
+     "source": "Heavy (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/tennessee-lists-7-1-questionable-185204761.html"
     }
    ],
    "injuries": [
@@ -581,8 +667,44 @@
     {
      "name": "Jacob Wallace",
      "team": "IOWA",
+     "status": "Probable",
+     "note": "CASH (hybrid defensive back); a boost for the Iowa defense"
+    },
+    {
+     "name": "KJ Parker",
+     "team": "IOWA",
+     "status": "Out",
+     "note": "Wide receiver"
+    },
+    {
+     "name": "Brody Schaffer",
+     "team": "IOWA",
      "status": "Questionable",
-     "note": "Defensive back; missed Tuesday's practice"
+     "note": "Wide receiver"
+    },
+    {
+     "name": "Tyree Weathersby",
+     "team": "TENN",
+     "status": "Out",
+     "note": "Defensive lineman; tied for the team lead with 7 sacks"
+    },
+    {
+     "name": "Faizon Brandon",
+     "team": "TENN",
+     "status": "Out",
+     "note": "Backup quarterback; knee"
+    },
+    {
+     "name": "Mike Matthews",
+     "team": "TENN",
+     "status": "Out",
+     "note": "Wide receiver"
+    },
+    {
+     "name": "Justin Baker",
+     "team": "TENN",
+     "status": "Questionable",
+     "note": "Running back"
     }
    ]
   },
@@ -752,6 +874,16 @@
      "title": "Boise State vs. Texas: Broncos relish chance to face 'one of the best'",
      "source": "East Idaho News",
      "url": "https://www.eastidahonews.com/2026/12/boise-state-vs-texas-broncos-relish-chance-to-face-one-of-the-best-in-playoffs/"
+    },
+    {
+     "title": "National experts aren't giving Boise State much of a chance against Texas in College Football Playoff",
+     "source": "Sports Illustrated (Boise State On SI)",
+     "url": "https://www.si.com/college/boise-state/football/what-boise-state-vs-texas-expert-picks-tell-us-to-expect-in-college-football-playoff-matchup"
+    },
+    {
+     "title": "3 reasons Boise State could cover against Texas in the first round of the CFP",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/3-reasons-boise-state-could-213043930.html"
     }
    ],
    "injuries": [
@@ -782,7 +914,7 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Eligibility fight: on Dec. 15 a Kentucky appeals court dissolved the injunction that kept Tommy Castellanos eligible. His lawyers are seeking an order in Texas, Tech's regents chair says he will play \"either way,\" and ESPN reports the CFP is strongly considering a forfeit if he plays without one.",
+     "t": "Eligibility fight: on Dec. 15 a Kentucky appeals court dissolved the injunction that kept Tommy Castellanos eligible. The CFP says he is not currently eligible and Texas Tech would forfeit if it knowingly plays him. On Thursday he filed for a temporary restraining order against the NCAA in Lubbock, with a hearing set for that afternoon.",
      "pts": 12,
      "tags": [
       "drama"
@@ -886,7 +1018,7 @@
    "film": true,
    "three": [
     "Miami's Darian Mensah led the nation in passing and finished fourth in the Heisman voting.",
-    "A court ruled Texas Tech QB Tommy Castellanos ineligible on Tuesday; Tech says he'll play, and the CFP is weighing a forfeit if he does.",
+    "Texas Tech QB Tommy Castellanos was ruled ineligible; on Thursday he asked a Texas court to let him play, and the CFP says Tech forfeits if he plays without clearance.",
     "Miami is expected to win by about 7 or 8. The winner plays unbeaten Utah."
    ],
    "players": [
@@ -963,6 +1095,11 @@
    ],
    "reading": [
     {
+     "title": "Thomas Castellanos files TRO request in Lubbock County ahead of College Football Playoff",
+     "source": "On3 (Red Raider Sports)",
+     "url": "https://www.on3.com/sites/red-raider-sports/news/thomas-castellanos-files-tro-request-in-lubbock-county-ahead-of-college-football-playoff/"
+    },
+    {
      "title": "CFP status of Texas Tech QB Castellanos in question after court overturns eligibility",
      "source": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50791213/court-ruling-puts-status-texas-tech-qb-castellanos-question"
@@ -1006,6 +1143,16 @@
      "title": "Jeremiah Smith wins the 2026 Heisman; full voting results",
      "source": "Heisman Trust",
      "url": "https://www.heisman.com/heisman-winners/jeremiah-smith/"
+    },
+    {
+     "title": "Texas Tech would forfeit CFP game if ineligible QB Castellanos plays, committee says",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50800050/sources-texas-tech-forfeit-cfp-game-ineligible-castellanos-plays"
+    },
+    {
+     "title": "Texas Tech QB Castellanos files lawsuit asking court to restore eligibility",
+     "source": "AP (via ABC News)",
+     "url": "https://abcnews.com/Sports/wireStory/texas-tech-qb-castellanos-files-lawsuit-court-restore-139014078"
     }
    ],
    "total": 64.5,
@@ -1014,7 +1161,7 @@
      "name": "Tommy Castellanos",
      "team": "TTU",
      "status": "Uncertain",
-     "note": "Kentucky appeals court dissolved the injunction keeping him eligible (Dec. 15). Legal fight ongoing; CFP considering a forfeit if he plays without a new order. Will Hammond (5-1 as a starter) is next"
+     "note": "Ruled ineligible after a Kentucky appeals court dissolved his injunction (Dec. 15). Filed for a restraining order in Lubbock County on Thursday; no ruling as of this update. Will Hammond (5-1 as a starter) is next"
     },
     {
      "name": "Luka Gilbert",

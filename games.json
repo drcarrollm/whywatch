@@ -2,7 +2,7 @@
  "week": "Week 15",
  "n": 15,
  "dates": "Dec 17 to Dec 21, 2026",
- "updated": "Wednesday, Dec 16, 2026, 5:10 PM",
+ "updated": "Thursday, Dec 17, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "teams": {
@@ -304,7 +304,7 @@
    "tv": "Prime Video",
    "fav": "SF",
    "line": 10.5,
-   "total": 51,
+   "total": 50.5,
    "qAdj": 0,
    "stakes": 55,
    "draft": 60,
@@ -392,6 +392,19 @@
       "Justin Herbert",
       "Khalil Mack"
      ]
+    },
+    {
+     "t": "The Chargers activated All-Pro safety Derwin James from injured reserve on Thursday. He hasn't played since Week 3 because of a hamstring injury.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "S"
+     ],
+     "players": [
+      "Derwin James"
+     ]
     }
    ],
    "watch": [
@@ -447,6 +460,12 @@
      "team": "LAC",
      "pos": "LB",
      "note": "2 of the Chargers' 7 sacks at Las Vegas"
+    },
+    {
+     "name": "Derwin James",
+     "team": "LAC",
+     "pos": "S",
+     "note": "All-Pro safety back from injured reserve; first game since Week 3"
     }
    ],
    "injuries": [
@@ -471,8 +490,8 @@
     {
      "name": "Derwin James",
      "team": "LAC",
-     "status": "Questionable",
-     "note": "Hamstring; limited"
+     "status": "Active",
+     "note": "Hamstring; activated from injured reserve Thursday and expected to play for the first time since Week 3"
     },
     {
      "name": "Kimani Vidal",
@@ -576,6 +595,16 @@
      "title": "NFL predictions: 49ers vs. Chargers in Week 15",
      "source": "Bolts From The Blue",
      "url": "https://www.boltsfromtheblue.com/los-angeles-chargers-odds/67883/nfl-predictions-49ers-vs-chargers-in-week-15"
+    },
+    {
+     "title": "Chargers defense gets massive boost against 49ers as Derwin James is activated",
+     "source": "Sports Illustrated (Chargers On SI)",
+     "url": "https://si.com/nfl/chargers/onsi/chargers-defense-massive-boost-49ers-derwin-james-activated"
+    },
+    {
+     "title": "49ers injury report: Deommodore Lenoir out vs. Chargers as Mike Evans, Deebo Samuel stay questionable",
+     "source": "Lindy's Sports",
+     "url": "https://lindyssports.com/nfl/san-francisco-49ers/49ers-injury-report-deommodore-lenoir-out-vs-chargers-as-mike-evans-deebo-samuel-stay-questionable"
     }
    ],
    "film": true
@@ -587,8 +616,8 @@
    "kickoff": "2026-12-19T17:00:00-05:00",
    "tv": "FOX",
    "fav": "SEA",
-   "line": 12,
-   "total": 39,
+   "line": 11.5,
+   "total": 39.5,
    "qAdj": 0,
    "stakes": 68,
    "draft": 30,
@@ -672,6 +701,21 @@
      "players": [
       "Nick Sirianni"
      ]
+    },
+    {
+     "t": "Philadelphia ruled out four players Thursday, including tight end Dallas Goedert and cornerbacks Riq Woolen and Kelee Ringo. Jalen Carter (neck) is cleared to play.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "TE",
+      "CB"
+     ],
+     "players": [
+      "Dallas Goedert",
+      "Jalen Carter"
+     ]
     }
    ],
    "watch": [
@@ -728,8 +772,8 @@
     {
      "name": "Jalen Carter",
      "team": "PHI",
-     "status": "Limited",
-     "note": "Neck"
+     "status": "No designation",
+     "note": "Neck; limited Thursday but cleared to play"
     },
     {
      "name": "Irvin Charles",
@@ -764,14 +808,26 @@
     {
      "name": "Riq Woolen",
      "team": "PHI",
-     "status": "Did not practice",
-     "note": "Quad"
+     "status": "Out",
+     "note": "Quad; ruled out Thursday"
     },
     {
      "name": "Dallas Goedert",
      "team": "PHI",
-     "status": "Limited",
-     "note": "Shoulder; first practice since the injury"
+     "status": "Out",
+     "note": "Shoulder; ruled out Thursday"
+    },
+    {
+     "name": "Kelee Ringo",
+     "team": "PHI",
+     "status": "Out",
+     "note": "Hamstring"
+    },
+    {
+     "name": "Darius Cooper",
+     "team": "PHI",
+     "status": "Out",
+     "note": "Knee"
     }
    ],
    "coaches": [],
@@ -832,6 +888,16 @@
      "title": "How to watch Seahawks at Eagles",
      "source": "Seahawks.com",
      "url": "https://www.seahawks.com/game-day/2026/reg-week15/seahawks-at-eagles/how-to-watch"
+    },
+    {
+     "title": "Eagles injury report: Dallas Goedert among 4 ruled out vs. Seahawks",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/eagles-injury-report-dallas-goedert-205638381.html"
+    },
+    {
+     "title": "Eagles-Seahawks Week 15 injury report, with analysis",
+     "source": "PhillyVoice",
+     "url": "https://www.phillyvoice.com/eagles-seahawks-week-15-injury-report-analysis-2026/"
     }
    ],
    "film": true
@@ -954,6 +1020,23 @@
      "players": [
       "Jeffery Simmons"
      ]
+    },
+    {
+     "t": "Final injury reports: Chicago ruled out four, including tight end Colston Loveland and lineman Ozzy Trapilo, but gets D'Andre Swift back. Buffalo pass rusher Greg Rousseau is questionable.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "TE",
+      "RB",
+      "DE"
+     ],
+     "players": [
+      "Colston Loveland",
+      "D'Andre Swift",
+      "Greg Rousseau"
+     ]
     }
    ],
    "watch": [
@@ -1022,8 +1105,8 @@
     {
      "name": "Colston Loveland",
      "team": "CHI",
-     "status": "Did not practice",
-     "note": "Knee; expected to miss a third straight game"
+     "status": "Out",
+     "note": "Knee (MCL); third straight missed game"
     },
     {
      "name": "Devin Bush",
@@ -1034,8 +1117,8 @@
     {
      "name": "D'Andre Swift",
      "team": "CHI",
-     "status": "Full practice",
-     "note": "Knee; practiced fully Tuesday and Wednesday, on track to play"
+     "status": "No designation",
+     "note": "Knee; set to return after missing Week 14"
     },
     {
      "name": "Dee Alford",
@@ -1046,26 +1129,44 @@
     {
      "name": "Greg Rousseau",
      "team": "BUF",
-     "status": "Limited",
-     "note": "Knee; limited two straight days, status unclear"
+     "status": "Questionable",
+     "note": "Knee; limited all week after missing the Green Bay game"
     },
     {
      "name": "Austin Booker",
      "team": "CHI",
-     "status": "Did not practice",
-     "note": "Oblique; trending toward out"
+     "status": "Questionable",
+     "note": "Oblique; limited Thursday. Ben Johnson will decide at the deadline"
     },
     {
      "name": "Clark Phillips III",
      "team": "CHI",
-     "status": "Did not practice",
-     "note": "Knee; Kyler Gordon would play the slot"
+     "status": "Out",
+     "note": "Knee; Kyler Gordon plays the slot"
     },
     {
      "name": "Keleki Latu",
      "team": "BUF",
-     "status": "Did not practice",
+     "status": "Out",
      "note": "Thumb"
+    },
+    {
+     "name": "Cam Lewis",
+     "team": "CHI",
+     "status": "Out",
+     "note": "Ankle"
+    },
+    {
+     "name": "Ozzy Trapilo",
+     "team": "CHI",
+     "status": "Out",
+     "note": "Offensive line; foot"
+    },
+    {
+     "name": "Coby Bryant",
+     "team": "CHI",
+     "status": "Questionable",
+     "note": "Knee; limited Wednesday and Thursday, leaning toward not playing"
     }
    ],
    "coaches": [
@@ -1138,6 +1239,21 @@
      "title": "How to watch Bears vs. Bills",
      "source": "American TV",
      "url": "https://www.americantv.com/how-to-watch-bears-vs-bills-on-directv.php"
+    },
+    {
+     "title": "Bears vs. Bills injury report: Chicago has 4 out, Austin Booker questionable",
+     "source": "Windy City Gridiron",
+     "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130068/bears-vs-bills-injury-report-chicago-has-4-out-austin-booker-questionable-cam-lewis-coby-bryant"
+    },
+    {
+     "title": "Buffalo Bills injury report vs. Bears",
+     "source": "BuffaloBills.com",
+     "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
+    },
+    {
+     "title": "Bears Week 15 final injury report: Who's in, who's out for trip to Bills",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/nfl/bears-week-15-final-injury-report-whos-in-whos-out-for-trip-to-bills"
     }
    ],
    "film": true
@@ -1232,6 +1348,19 @@
      "players": [
       "Chuba Hubbard"
      ]
+    },
+    {
+     "t": "Joe Burrow was limited Thursday with rib soreness and left practice early, though he isn't seen as in danger of missing the game.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Joe Burrow"
+     ]
     }
    ],
    "watch": [
@@ -1244,7 +1373,7 @@
      "name": "Joe Burrow",
      "team": "CIN",
      "pos": "QB",
-     "note": "3,759 yards, 30 TD, 7 INT"
+     "note": "3,759 yards, 30 TD, 7 INT; limited Thursday with rib soreness but expected to play"
     },
     {
      "name": "Ja'Marr Chase",
@@ -1287,8 +1416,8 @@
     {
      "name": "Devin Lloyd",
      "team": "CAR",
-     "status": "Did not practice",
-     "note": "Groin; not expected to play"
+     "status": "Out",
+     "note": "Adductor strain; Dave Canales says week to week, expected to miss about two weeks"
     },
     {
      "name": "Jaycee Horn",
@@ -1317,8 +1446,14 @@
     {
      "name": "B.J. Hill",
      "team": "CIN",
-     "status": "Did not practice",
-     "note": "Illness"
+     "status": "Limited",
+     "note": "Illness; back on the field Thursday"
+    },
+    {
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "status": "Limited",
+     "note": "Ribs; limited Thursday and left practice about 20 minutes early. Not considered in danger of missing the game"
     }
    ],
    "coaches": [],
@@ -1327,6 +1462,11 @@
     "Chase Brown is a solid start after a touchdown vs. KC."
    ],
    "reading": [
+    {
+     "title": "Bengals vs. Panthers injury report: Joe Burrow's rib issue pops up",
+     "source": "Cincy Jungle",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-news/208806/bengals-vs-panthers-injury-report-joe-burrow-rib"
+    },
     {
      "title": "Panthers offense will have Bengals DC Al Golden up all night after dropping 52 on Saints",
      "source": "ClutchPoints (via Yahoo Sports)",
@@ -1366,6 +1506,11 @@
      "title": "Quick Hits: Zac Taylor on the Panthers",
      "source": "Bengals.com",
      "url": "https://www.bengals.com/news/quick-hits-zac-taylor-week-15-2026-panthers"
+    },
+    {
+     "title": "Bengals injury report: Joe Burrow dealing with injury following Thursday practice",
+     "source": "Sports Illustrated (Bengals On SI)",
+     "url": "https://www.si.com/nfl/bengals/onsi/bengals-injury-report-joe-burrow-dealing-with-injury-following-thursday-panthers-practice-01m9zachp6d6"
     }
    ],
    "film": false
@@ -1504,7 +1649,7 @@
      "name": "Malik Willis",
      "team": "MIA",
      "status": "Limited",
-     "note": "Groin; on injured reserve since Nov. 10, threw Wednesday and is day to day. Splitting first-team reps with Kyle McCord"
+     "note": "Groin; limited a second straight day. Jeff Hafley won't say whether Willis or Kyle McCord starts"
     },
     {
      "name": "Ollie Gordon II",
@@ -1516,13 +1661,13 @@
      "name": "Micah Parsons",
      "team": "GB",
      "status": "Limited",
-     "note": "Knee (estimated; walkthrough)"
+     "note": "Knee; limited Thursday"
     },
     {
      "name": "Josh Jacobs",
      "team": "GB",
-     "status": "Limited",
-     "note": "Finger/quad (estimated)"
+     "status": "Did not practice",
+     "note": "Illness on Thursday, after being limited Wednesday with finger and quad injuries"
     }
    ],
    "coaches": [],
@@ -1566,6 +1711,11 @@
      "title": "Mike's Mid-Week Chat: How motivated will the Dolphins be to beat the Packers?",
      "source": "Packers.com",
      "url": "https://packers.com/news/mike-s-mid-week-chat-how-motivated-will-the-dolphins-be-to-beat-the-packers-dec-16-2026"
+    },
+    {
+     "title": "Packers-Dolphins Thursday injury report: Running in opposite directions",
+     "source": "Sports Illustrated (Packer Central)",
+     "url": "https://www.si.com/nfl/packers/onsi/packers-dolphins-thursday-injury-report-running-in-opposite-directions"
     }
    ],
    "film": false
@@ -1586,7 +1736,7 @@
    "headline": "Jacksonville can clinch its division, but Trevor Lawrence entered the concussion protocol after Monday night's win.",
    "three": [
     "A Jaguars win clinches the AFC South and a playoff spot.",
-    "Trevor Lawrence is in the concussion protocol, so check who starts at QB.",
+    "Trevor Lawrence missed practice again Thursday, and Quinn Ewers is preparing to start.",
     "Houston (5-8) is now expected to win by about 3 because of Lawrence's status."
    ],
    "stories": [
@@ -1600,7 +1750,7 @@
      "players": []
     },
     {
-     "t": "Trevor Lawrence entered the concussion protocol after the 27-9 win over Pittsburgh; his status is the story of the week.",
+     "t": "Trevor Lawrence entered the concussion protocol after the 27-9 win over Pittsburgh and missed practice Wednesday and Thursday; his status is the story of the week.",
      "pts": 13,
      "tags": [
       "stars",
@@ -1696,13 +1846,13 @@
      "name": "Trevor Lawrence",
      "team": "JAX",
      "pos": "QB",
-     "note": "3,167 yards, 23 TDs; in the concussion protocol, not seen at Wednesday practice"
+     "note": "3,167 yards, 23 TDs; in the concussion protocol, missed practice Wednesday and Thursday"
     },
     {
      "name": "Quinn Ewers",
      "team": "JAX",
      "pos": "QB",
-     "note": "Starts if Lawrence can't"
+     "note": "Preparing to start if Lawrence can't; 1 of 3 for 8 yards this season, 3 starts for Miami as a rookie"
     },
     {
      "name": "J.K. Dobbins",
@@ -1745,14 +1895,14 @@
     {
      "name": "Trevor Lawrence",
      "team": "JAX",
-     "status": "Not seen at practice",
-     "note": "Concussion protocol; Liam Coen says he is improving, but clearing on a short week will be tough. Quinn Ewers would start"
+     "status": "Did not practice",
+     "note": "Concussion protocol; missed practice Wednesday and Thursday but is attending meetings. Quinn Ewers is preparing to start"
     },
     {
      "name": "Parker Washington",
      "team": "JAX",
-     "status": "Practiced",
-     "note": "Shoulder; trending toward a return"
+     "status": "Expected to play",
+     "note": "Shoulder; Liam Coen calls him a \"full go.\" Team leader with 748 receiving yards and 6 TDs"
     },
     {
      "name": "Walker Little",
@@ -1782,6 +1932,11 @@
     "Dobbins and Tuten split work; Dobbins scored in his debut."
    ],
    "reading": [
+    {
+     "title": "Quinn Ewers preps for Jaguars start vs. Texans with Trevor Lawrence in protocol",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/nfl/jacksonville-jaguars/jaguars-quinn-ewers-start-trevor-lawrence-concussion-texans"
+    },
     {
      "title": "Jaguars place QB Lawrence in concussion protocol after win",
      "source": "ESPN",
@@ -1841,6 +1996,11 @@
      "title": "Seven NFL teams can clinch a playoff berth in Week 15: all 17 possible scenarios",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nfl/news/nfl-playoff-clinching-scenarios-week-15-2026/"
+    },
+    {
+     "title": "Trevor Lawrence misses practice on Thursday",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/trevor-lawrence-misses-practice-thursday-191307924.html"
     }
    ],
    "film": true
@@ -2009,7 +2169,7 @@
      "name": "Quinshon Judkins",
      "team": "CLE",
      "status": "Did not practice",
-     "note": "Concussion; Todd Monken has no feel yet for his return"
+     "note": "Concussion; missed Wednesday and Thursday. Todd Monken says playing without practice would be difficult. Dylan Sampson and Raheim Sanders would share the work"
     },
     {
      "name": "Jaxson Dart",
@@ -2033,7 +2193,7 @@
      "name": "Denzel Boston",
      "team": "CLE",
      "status": "Did not practice",
-     "note": "Concussion/quad"
+     "note": "Concussion; missed Wednesday and Thursday, increasingly likely to sit"
     },
     {
      "name": "Elgton Jenkins",
@@ -2113,6 +2273,16 @@
      "title": "Everything Shedeur Sanders said after win vs. Falcons",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544950-everything-shedeur-sanders-said-after-making-browns-history-win-vs-stefanski-falcons"
+    },
+    {
+     "title": "Browns update does not bode well for Quinshon Judkins, Denzel Boston to play in Week 15",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-does-not-bode-well-181148042.html"
+    },
+    {
+     "title": "Shedeur Sanders, ascending Browns set sights on Giants",
+     "source": "National Football Post",
+     "url": "https://www.nationalfootballpost.com/2026/12/17/shedeur-sanders-ascending-browns-set-sights-on-giants"
     }
    ],
    "film": false
@@ -2230,20 +2400,20 @@
     {
      "name": "JC Latham",
      "team": "TEN",
-     "status": "Did not practice",
-     "note": "Shoulder"
+     "status": "Limited",
+     "note": "Shoulder; limited Thursday after missing Wednesday"
     },
     {
      "name": "Peter Skoronski",
      "team": "TEN",
      "status": "Limited",
-     "note": "Designated to return from injured reserve"
+     "note": "Hamstring; designated to return from injured reserve, limited Wednesday and Thursday"
     },
     {
      "name": "Tony Pollard",
      "team": "TEN",
-     "status": "Did not practice",
-     "note": "Ankle"
+     "status": "Full practice",
+     "note": "Ankle; full on Thursday after missing Wednesday"
     }
    ],
    "coaches": [
@@ -2290,6 +2460,11 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Week 15 injury report: Titans vs. Colts",
+     "source": "TennesseeTitans.com",
+     "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts"
     }
    ],
    "film": false
@@ -2302,7 +2477,7 @@
    "tv": "CBS",
    "fav": "PIT",
    "line": 2.5,
-   "total": 39,
+   "total": 39.5,
    "qAdj": 0,
    "stakes": 66,
    "draft": 25,
@@ -2485,19 +2660,19 @@
      "name": "Sean Murphy-Bunting",
      "team": "PIT",
      "status": "Did not practice",
-     "note": "Quad"
+     "note": "Quad; trending toward sitting out"
     },
     {
      "name": "Zach Frazier",
      "team": "PIT",
      "status": "Limited",
-     "note": "Knee; new injury"
+     "note": "Knee; practiced in a brace. Ryan McCollum starts at center if he sits"
     },
     {
      "name": "Chris Boswell",
      "team": "PIT",
      "status": "Limited",
-     "note": "Back; new injury"
+     "note": "Back; limited again Thursday but kicked field goals in practice. No other kicker signed"
     },
     {
      "name": "Zay Flowers",
@@ -2580,6 +2755,16 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Steelers' Week 15 Thursday injury report: Key starters remain limited",
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/steelers-week-15-thursday-injury-report-key-starters-remain-limited/"
+    },
+    {
+     "title": "Mike McCarthy makes Steelers QB decision on Rudolph vs. Howard before Ravens",
+     "source": "Lindy's Sports (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthy-makes-steelers-qb-013200403.html"
     }
    ],
    "film": true
@@ -2592,7 +2777,7 @@
    "tv": "FOX",
    "fav": "TB",
    "line": 6.5,
-   "total": 43.5,
+   "total": 42.5,
    "qAdj": 0,
    "stakes": 38,
    "draft": 45,
@@ -2601,11 +2786,11 @@
    "three": [
     "Tampa Bay (5-8) is two games behind Carolina in the NFC South.",
     "The Saints (3-10) are out of the race.",
-    "Bucky Irving, the NFL's fourth-leading rusher, was excused from practice after social posts hinting at retirement."
+    "Bucky Irving, the NFL's fourth-leading rusher, is away from the team and says he is \"not a football player no more\"; Sean Tucker is expected to start."
    ],
    "stories": [
     {
-     "t": "Bucky Irving, fourth in the NFL with 1,491 rushing yards, posted that he was \"closing a chapter\" after a sideline argument with his offensive coordinator. Bowles says he never said Irving retired; Sean Tucker would start if he sits.",
+     "t": "Bucky Irving, fourth in the NFL with 1,491 rushing yards, posted that he was \"closing a chapter\" after a sideline argument with his offensive coordinator, then said in a video that he is \"not a football player no more.\" Bowles says he never said Irving retired; Sean Tucker is on track to start.",
      "pts": 10,
      "tags": [
       "drama",
@@ -2671,7 +2856,7 @@
     }
    ],
    "watch": [
-    "Whether Bucky Irving plays at all.",
+    "Sean Tucker in the lead role with Bucky Irving away from the team.",
     "Whether Tampa can keep its slim hopes alive.",
     "Spencer Rattler, starting again with Tyler Shough out, against the league's best ball-hawking defense.",
     "Draft order for New Orleans."
@@ -2711,7 +2896,13 @@
      "name": "Bucky Irving",
      "team": "TB",
      "pos": "RB",
-     "note": "1,491 rushing yards; status unclear after retirement hints"
+     "note": "1,491 rushing yards; excused from the team and says he is \"not a football player no more\""
+    },
+    {
+     "name": "Sean Tucker",
+     "team": "TB",
+     "pos": "RB",
+     "note": "On track to lead the backfield; 104 yards and 2 TDs on 19 carries this season"
     }
    ],
    "injuries": [
@@ -2736,8 +2927,8 @@
     {
      "name": "Bucky Irving",
      "team": "TB",
-     "status": "Excused from practice",
-     "note": "Ankle and personal matter; posted hints at retirement. Todd Bowles: \"Everything is fluid right now\""
+     "status": "Not expected to play",
+     "note": "Ankle (walking boot) and excused from team activities for personal reasons. In a video this week he said he is \"not a football player no more\"; Todd Bowles has not called it a retirement"
     },
     {
      "name": "Alex Anzalone",
@@ -2750,6 +2941,11 @@
    "matchups": [],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Buccaneers' Bucky Irving seems to confirm he's 'not a football player' after Todd Bowles declines to say RB is retired",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/buccaneers_bucky_irving_seems_to_confirm_hes_not_a_football_player_after_todd_bowles_declines_to_say_rb_is_retired/s1_13132_44726317"
+    },
     {
      "title": "Buccaneers excuse RB Bucky Irving from practice after social media posts",
      "source": "Yahoo Sports",
@@ -2789,6 +2985,11 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Buccaneers' Bucky Irving excused from team activities following posts about playing future",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/buccaneers-bucky-irving-excused-from-team-activities-following-recent-social-media-posts"
     }
    ],
    "film": false
@@ -2939,7 +3140,7 @@
      "name": "Brandon Aiyuk",
      "team": "WAS",
      "status": "Practice squad",
-     "note": "Not yet elevated; reported to be inching toward his Commanders debut"
+     "note": "Not seen during the open part of Thursday practice; still learning the offense after more than two years away. Not yet elevated"
     },
     {
      "name": "Jayden Daniels",
@@ -2964,6 +3165,11 @@
    "matchups": [],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Commanders vs. Falcons Thursday injury report: Brandon Aiyuk not seen during open practice",
+     "source": "Hogs Haven",
+     "url": "https://www.hogshaven.com/washington-commanders-injuries/462792/commanders-vs-falcons-thursday-injury-report-brandon-aiyuk-antonio-williams"
+    },
     {
      "title": "Commanders finally ran rampant against the Texans. Can they keep it up?",
      "source": "The Washington Post",
@@ -3003,6 +3209,11 @@
      "title": "Commanders Will Decide On HC Dan Quinn's Future After 2026 Season",
      "source": "Pro Football Rumors",
      "url": "https://www.profootballrumors.com/2026/12/commanders-will-decide-on-hc-dan-quinns-future-after-2026-season"
+    },
+    {
+     "title": "Brandon Aiyuk not spotted at practice on Thursday",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-17/brandon-aiyuk-not-spotted-at-practice-on-thursday"
     }
    ],
    "film": false
@@ -3014,7 +3225,7 @@
    "kickoff": "2026-12-20T16:05:00-05:00",
    "tv": "CBS",
    "fav": "NYJ",
-   "line": 3.5,
+   "line": 4.5,
    "total": 43.5,
    "qAdj": 0,
    "stakes": 8,
@@ -3183,6 +3394,16 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Cardinals' Kedon Slovis gets another start in Week 15 vs. Jets with Carson Beck still sidelined",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/cardinals-kedon-slovis-gets-another-114739806.html"
+    },
+    {
+     "title": "Cardinals vs. Jets Week 15: How to watch, injury news, storylines, prediction",
+     "source": "Raising Zona",
+     "url": "https://raisingzona.com/cardinals-jets-week-15-watch-injury-news-storylines-prediction"
     }
    ],
    "film": false
@@ -3195,7 +3416,7 @@
    "tv": "CBS",
    "fav": "DEN",
    "line": 6.5,
-   "total": 44.5,
+   "total": 45,
    "qAdj": 0,
    "stakes": 62,
    "draft": 0,
@@ -3325,8 +3546,8 @@
     {
      "name": "Jonathon Cooper",
      "team": "DEN",
-     "status": "Not seen at practice",
-     "note": "Ankle; left the Jets game in the third quarter"
+     "status": "Did not practice",
+     "note": "Ankle; status in doubt for Sunday after leaving the Jets game in the third quarter"
     },
     {
      "name": "Jack Bech",
@@ -3385,6 +3606,11 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Broncos injury report: Jonathon Cooper's status in doubt for Raiders game",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/broncos-injury-report-jonathon-coopers-211746761.html"
     }
    ],
    "film": false
@@ -3633,6 +3859,11 @@
      "title": "NFL playoff picture and standings after Week 14",
      "source": "Bleacher Report",
      "url": "https://bleacherreport.com/articles/25544869-nfl-playoff-bracket-picture-2026-27-and-afc-nfc-standings-after-week-14-early-slate"
+    },
+    {
+     "title": "Rams injury report: Trent McDuffie, Konata Mumpfield added as playoff push hits Week 15 vs. Cowboys",
+     "source": "Sports Illustrated (Rams On SI)",
+     "url": "https://www.si.com/nfl/rams/onsi/rams-injury-report-trent-mcduffie-konata-mumpfield"
     }
    ],
    "film": false
@@ -3764,7 +3995,7 @@
      "name": "Jahmyr Gibbs",
      "team": "DET",
      "pos": "RB",
-     "note": "Leads the NFL with 1,337 rushing yards and 17 rushing TDs; limited Wednesday (ankle)"
+     "note": "Leads the NFL with 1,337 rushing yards and 17 rushing TDs; limited Wednesday and Thursday (ankle)"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -3808,7 +4039,7 @@
      "name": "Jahmyr Gibbs",
      "team": "DET",
      "status": "Limited",
-     "note": "Ankle; practiced Wednesday (walkthrough estimate)"
+     "note": "Ankle; limited Wednesday and Thursday, on track to return"
     },
     {
      "name": "Penei Sewell",
@@ -3844,19 +4075,19 @@
      "name": "Sione Vaki",
      "team": "DET",
      "status": "Did not practice",
-     "note": "Concussion"
+     "note": "Concussion; missed Wednesday and Thursday"
     },
     {
      "name": "T.J. Hockenson",
      "team": "MIN",
-     "status": "Not practicing",
-     "note": "Illness and a minor chest injury"
+     "status": "Limited",
+     "note": "Illness and chest; back on the field Thursday after missing Wednesday"
     },
     {
      "name": "Isaiah Rodgers",
      "team": "MIN",
-     "status": "Practicing",
-     "note": "Thigh; back after missing four games"
+     "status": "Full practice",
+     "note": "Thigh; full Wednesday and Thursday, back after missing four games"
     },
     {
      "name": "Gavin Bartholomew",
@@ -3935,6 +4166,11 @@
      "title": "Vikings unveil Rivalries uniforms for the Lions game",
      "source": "Vikings.com",
      "url": "https://www.vikings.com/news/2026-game-themes-us-bank-stadium"
+    },
+    {
+     "title": "Updated Vikings against Lions injury report for Week 15",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/lions-injury-report-week-15-2026-nfl-season"
     }
    ],
    "film": true
@@ -3947,20 +4183,20 @@
    "tv": "ESPN / ABC",
    "fav": "KC",
    "line": 10.5,
-   "total": 39,
+   "total": 38.5,
    "qAdj": 5,
    "stakes": 72,
    "draft": 0,
    "stakesWhy": "The Chiefs (9-4) are a game behind Denver in the AFC West. The Patriots (7-6) are a game out of the AFC's last wild-card spot, and a New England loss clinches the AFC East for Buffalo.",
-   "headline": "A must-win for both, but New England may be down to its third-string quarterback.",
+   "headline": "A must-win for both: Tommy DeVito plans to play through a rib injury for New England, and Patrick Mahomes practiced fully on his sore hamstring.",
    "three": [
     "New England (7-6) is clinging to the last AFC wild-card spot.",
-    "Drake Maye is out with a fractured fibula, and backup Tommy DeVito has a rib injury.",
+    "Drake Maye is out with a fractured fibula; backup Tommy DeVito plans to start despite a rib injury.",
     "Kansas City (9-4) needs it to keep pace with Denver."
    ],
    "stories": [
     {
-     "t": "Drake Maye is out with a fractured right fibula, and backup Tommy DeVito hurt his ribs against Minnesota. Rookie Behren Morton could start.",
+     "t": "Drake Maye is out with a fractured right fibula and will watch from the sideline. Backup Tommy DeVito hurt his ribs against Minnesota but plans to start; rookie Behren Morton is next.",
      "pts": 14,
      "tags": [
       "drama"
@@ -4042,10 +4278,25 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "A.J. Brown's regular season is over: New England used its final injured-reserve return on running back TreVeyon Henderson instead.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR",
+      "RB"
+     ],
+     "players": [
+      "A.J. Brown",
+      "TreVeyon Henderson"
+     ]
     }
    ],
    "watch": [
-    "Who starts at quarterback for New England.",
+    "How DeVito's ribs hold up, and whether rookie Behren Morton has to come in.",
     "Mahomes and Kelce in a must-win prime-time game.",
     "Patriots defense: can it keep the game close enough for an upset?"
    ],
@@ -4054,7 +4305,7 @@
      "name": "Patrick Mahomes",
      "team": "KC",
      "pos": "QB",
-     "note": "Hamstring tweak; expects to play"
+     "note": "Full practice Thursday on his hamstring; expects to play"
     },
     {
      "name": "Travis Kelce",
@@ -4078,13 +4329,13 @@
      "name": "Tommy DeVito",
      "team": "NE",
      "pos": "QB",
-     "note": "Back at practice Wednesday (ribs); starter not yet named"
+     "note": "Plans to start through a rib injury; his fourth straight start"
     },
     {
      "name": "Behren Morton",
      "team": "NE",
      "pos": "QB",
-     "note": "Rookie; would debut if DeVito sits"
+     "note": "Rookie; would debut if DeVito can't finish"
     },
     {
      "name": "Rhamondre Stevenson",
@@ -4110,25 +4361,25 @@
      "name": "Drake Maye",
      "team": "NE",
      "status": "Out",
-     "note": "Fibula; improving and likely to travel to Kansas City"
+     "note": "Fibula; will travel and watch from the sideline, but Mike Vrabel says a return is not imminent"
     },
     {
      "name": "Tommy DeVito",
      "team": "NE",
-     "status": "Returned to practice",
-     "note": "Ribs; sat out Tuesday, back Wednesday. Starter not yet named; rookie Behren Morton would start if he can't"
+     "status": "Expected to start",
+     "note": "Ribs; missed Tuesday, back Wednesday, and plans to start: \"I'd go out there with one leg if I had to\""
     },
     {
      "name": "Patrick Mahomes",
      "team": "KC",
-     "status": "Expected to play",
-     "note": "Hamstring; Kansas City's first practice of the week is Thursday"
+     "status": "Full practice",
+     "note": "Hamstring; practiced fully Thursday and expects to play"
     },
     {
      "name": "TreVeyon Henderson",
      "team": "NE",
-     "status": "Injured reserve, practicing",
-     "note": "Return window open"
+     "status": "Returning",
+     "note": "Running back; got New England's final injured-reserve return spot, out since Week 7"
     },
     {
      "name": "Harold Landry",
@@ -4145,8 +4396,8 @@
     {
      "name": "A.J. Brown",
      "team": "NE",
-     "status": "Expected out",
-     "note": "Mike Vrabel said he would miss about one game"
+     "status": "Out for regular season",
+     "note": "The Patriots used their last injured-reserve return on TreVeyon Henderson, so Brown can't come back until the playoffs"
     }
    ],
    "coaches": [
@@ -4165,6 +4416,11 @@
     "Kelce is back to being a weekly start."
    ],
    "reading": [
+    {
+     "title": "With Drake Maye watching from the Patriots sideline, Tommy DeVito set to start against Chiefs",
+     "source": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/16/sports/patriots-drake-maye-tommy-devito/"
+    },
     {
      "title": "Patriots practice update: Tommy DeVito returns on Wednesday",
      "source": "Pats Pulpit",
@@ -4229,6 +4485,21 @@
      "title": "The Patriots' path to the playoffs just narrowed",
      "source": "Sports Illustrated",
      "url": "https://www.si.com/nfl/patriots-path-to-playoffs-narrowed-with-tommy-devito-news"
+    },
+    {
+     "title": "A.J. Brown's disappointing regular season comes to an unceremonious end",
+     "source": "Pats Pulpit",
+     "url": "https://www.patspulpit.com/new-england-patriots-news/147504/aj-browns-regular-season-over-playoff-return-injury"
+    },
+    {
+     "title": "Chiefs expect Mahomes to be unimpacted by hamstring injury against Patriots",
+     "source": "KCTV5",
+     "url": "https://www.kctv5.com/2026/12/17/chiefs-expect-mahomes-be-unimpacted-by-hamstring-injury-against-patriots/"
+    },
+    {
+     "title": "Chiefs' Patrick Mahomes (hamstring) expects to play Monday against Patriots",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50811759/chiefs-mahomes-hamstring-expects-play-monday-vs-patriots"
     }
    ],
    "film": true
