@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Thursday, Dec 17, 2026, 5:10 PM",
+ "updated": "Friday, Dec 18, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -52,6 +52,16 @@
    "total": 65.5,
    "reading": [
     {
+     "title": "UConn stomps FAU in Boca Raton Bowl to close Candle's first year",
+     "source": "On3 (UConn Report)",
+     "url": "https://www.on3.com/sites/uconn-report/news/uconn-fau-2026-boca-raton-bowl-recap/"
+    },
+    {
+     "title": "UConn blows out FAU in Boca Raton Bowl, 42-17",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/uconn-blows-fau-boca-raton-195122804.html"
+    },
+    {
      "title": "UConn prepares to face Florida Atlantic in Boca Raton Bowl",
      "source": "WFSB (Hartford)",
      "url": "https://www.wfsb.com/2026/12/14/uconn-prepares-face-florida-atlantic-boca-raton-bowl/"
@@ -61,7 +71,8 @@
      "source": "CBS12 (West Palm Beach)",
      "url": "https://cbs12.com/sports/fau-to-face-uconn-in-boca-raton-bowl-giving-owls-another-chance-to-finish-at-home-florida-news-local-news-florida-sports-local-sports"
     }
-   ]
+   ],
+   "final": "UConn 42, Florida Atlantic 17"
   },
   {
    "id": "c2-gasparilla",
@@ -193,7 +204,7 @@
      "players": []
     },
     {
-     "t": "Close to a coin flip: BYU is now about a 2-point favorite after Indiana opened as the favorite.",
+     "t": "A true coin flip: the expected margin has flipped back and forth all week, and ESPN's models give each team about a 50% chance.",
      "pts": 6,
      "tags": [
       "race"
@@ -227,7 +238,7 @@
      ]
     },
     {
-     "t": "Cold in Provo: a mid-30s kickoff with a small chance of snow. The CFP inspected BYU's grass field after freeze rumors and says it's fine. BYU has won 14 straight at home.",
+     "t": "Cold but calm in Provo: about 36 degrees at kickoff with light wind and almost no chance of precipitation, in the latest game ever played there. The CFP inspected BYU's grass field after freeze rumors and says it's fine.",
      "pts": 5,
      "tags": [
       "drama"
@@ -338,6 +349,11 @@
      "url": "https://www.deseret.com/sports/2026/12/15/which-byu-players-are-on-the-latest-injury-report-ahead-of-cougars-cfp-matchup-with-indiana/"
     },
     {
+     "title": "IU football game day: Indiana at BYU, CFP first round primer and prediction",
+     "source": "The Daily Hoosier",
+     "url": "https://www.thedailyhoosier.com/iu-football-game-day-indiana-at-byu-cfp-first-round-primer-and-prediction/"
+    },
+    {
      "title": "Indiana vs. BYU prediction: Defending champs carry a grievance into CFP opener",
      "source": "CBS Sports",
      "url": "https://cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026"
@@ -396,6 +412,11 @@
      "title": "Indiana vs. BYU injury report: IU starting CB A.J. Harris, BYU standout defensive end ruled out",
      "source": "247Sports",
      "url": "https://247sports.com/college/indiana/article/indiana-vs-byu-injury-report-availability-report-aj-harris-bodie-schoonover-bray-lynch-college-football-playoff-cfb-first-round-294446765/"
+    },
+    {
+     "title": "BYU vs. Indiana game week: Sold out, a forecast in the 30s and GameDay",
+     "source": "Provo.com",
+     "url": "https://provo.com/news/byu-indiana-game-week-forecast-sold-out-december-2026/"
     }
    ],
    "injuries": [
@@ -846,6 +867,16 @@
      "url": "https://sports.yahoo.com/college-football/articles/game-day-guide-boise-state-014815501.html"
     },
     {
+     "title": "Boise State receives mixed injury news ahead of College Football Playoff matchup with Texas",
+     "source": "Sports Illustrated (Boise State On SI)",
+     "url": "https://www.si.com/college/boise-state/football/boise-state-down-key-defensive-player-for-college-football-playoff-matchup-with-texas"
+    },
+    {
+     "title": "Arch Manning, No. 5 Texas vs. No. 12 Boise State: preview, how to watch",
+     "source": "Austin American-Statesman",
+     "url": "https://www.statesman.com/sports/longhorns/football/article/texas-football-arch-manning-boise-state-cfp-22580037.php"
+    },
+    {
      "title": "Can Texas' Defense Stop Boise State's Dylan Riley?",
      "source": "Athlon Sports",
      "url": "https://athlonsports.com/college-football/texas-defense-boise-state-dylan-riley-playoff"
@@ -898,6 +929,24 @@
      "team": "TEX",
      "status": "Out for season",
      "note": "Running back"
+    },
+    {
+     "name": "Trevor Goosby",
+     "team": "TEX",
+     "status": "Out",
+     "note": "Offensive tackle"
+    },
+    {
+     "name": "Mikaio Edward",
+     "team": "BSU",
+     "status": "Out",
+     "note": "Starting defensive tackle; a loss for a run defense facing Texas"
+    },
+    {
+     "name": "Dylan Riley",
+     "team": "BSU",
+     "status": "Available",
+     "note": "Running back; no injury designation"
     }
    ]
   },
@@ -914,7 +963,7 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Eligibility fight: on Dec. 15 a Kentucky appeals court dissolved the injunction that kept Tommy Castellanos eligible. The CFP says he is not currently eligible and Texas Tech would forfeit if it knowingly plays him. On Thursday he filed for a temporary restraining order against the NCAA in Lubbock, with a hearing set for that afternoon.",
+     "t": "Eligibility fight: a Lubbock judge granted Tommy Castellanos a temporary restraining order Thursday night, blocking the NCAA from declaring him ineligible. The CFP says he can play without a forfeit while the order stands. On Friday the NCAA asked a Texas appeals court in Amarillo to freeze the order before kickoff, by 1 p.m. ET Saturday.",
      "pts": 12,
      "tags": [
       "drama"
@@ -998,11 +1047,11 @@
      "players": []
     }
    ],
-   "headline": "A Heisman finalist at quarterback for Miami, and a Texas Tech quarterback whose eligibility is now in court.",
+   "headline": "A Heisman finalist at quarterback for Miami, and a Texas Tech quarterback who won a court order to play, with the NCAA racing to overturn it before kickoff.",
    "stakesWhy": "Win or go home. The winner plays No. 2 Utah in the Fiesta Bowl quarterfinal on Dec. 30.",
    "watch": [
     "Mensah's big-play passing.",
-    "Who plays QB for Texas Tech: Castellanos, if a court clears him, or Will Hammond.",
+    "Who plays QB for Texas Tech: Castellanos, unless an appeals court blocks his order Saturday, or Will Hammond.",
     "Miami's response to losing the ACC title game."
    ],
    "qAdj": 0,
@@ -1018,7 +1067,7 @@
    "film": true,
    "three": [
     "Miami's Darian Mensah led the nation in passing and finished fourth in the Heisman voting.",
-    "Texas Tech QB Tommy Castellanos was ruled ineligible; on Thursday he asked a Texas court to let him play, and the CFP says Tech forfeits if he plays without clearance.",
+    "Texas Tech QB Tommy Castellanos won a court order to play Thursday night; the NCAA is asking an appeals court to block it before kickoff.",
     "Miami is expected to win by about 7 or 8. The winner plays unbeaten Utah."
    ],
    "players": [
@@ -1095,6 +1144,26 @@
    ],
    "reading": [
     {
+     "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
+    },
+    {
+     "title": "Judge grants Texas Tech QB Castellanos temporary restraining order, eligible to play Saturday at Miami",
+     "source": "KCBD (Lubbock)",
+     "url": "https://www.kcbd.com/2026/12/17/thomas-castellanos-challenges-ncaa-eligibility-rule-court/"
+    },
+    {
+     "title": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/college-football/news/texas-tech-qb-thomas-castellanos-gets-court-order-allowing-him-to-play-in-cfp-game-vs-miami"
+    },
+    {
+     "title": "NCAA files emergency motion looking to halt Thomas Castellanos' TRO before Texas Tech's CFP game",
+     "source": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/sports/texas-tech-red-raiders/article/ncaa-emergency-motion-castellanos-tro-texas-tech-22588079.php"
+    },
+    {
      "title": "Thomas Castellanos files TRO request in Lubbock County ahead of College Football Playoff",
      "source": "On3 (Red Raider Sports)",
      "url": "https://www.on3.com/sites/red-raider-sports/news/thomas-castellanos-files-tro-request-in-lubbock-county-ahead-of-college-football-playoff/"
@@ -1160,8 +1229,8 @@
     {
      "name": "Tommy Castellanos",
      "team": "TTU",
-     "status": "Uncertain",
-     "note": "Ruled ineligible after a Kentucky appeals court dissolved his injunction (Dec. 15). Filed for a restraining order in Lubbock County on Thursday; no ruling as of this update. Will Hammond (5-1 as a starter) is next"
+     "status": "Cleared by court order",
+     "note": "A Lubbock judge granted a restraining order Thursday night, and the CFP says Tech won't forfeit while it stands. The NCAA filed an emergency appeal Friday seeking a ruling by 1 p.m. ET Saturday. Will Hammond (5-1 as a starter) is next if it is overturned"
     },
     {
      "name": "Luka Gilbert",
