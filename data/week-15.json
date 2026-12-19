@@ -2,7 +2,7 @@
  "week": "Week 15",
  "n": 15,
  "dates": "Dec 17 to Dec 21, 2026",
- "updated": "Friday, Dec 18, 2026, 5:10 PM",
+ "updated": "Saturday, Dec 19, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "teams": {
@@ -768,6 +768,21 @@
      "players": [
       "Joe Milton III"
      ]
+    },
+    {
+     "t": "Saturday inactives: Seattle's Zach Charbonnet and Jarran Reed are active; DeMarcus Lawrence, Nehemiah Pritchett and Ty Okada sit. For Philadelphia, Woolen, Ringo, Goedert and Darius Cooper are out, but linebacker Jeremiah Trotter Jr. returns from a concussion.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "LB"
+     ],
+     "players": [
+      "Zach Charbonnet",
+      "Jeremiah Trotter Jr."
+     ]
     }
    ],
    "watch": [
@@ -890,26 +905,32 @@
     {
      "name": "Zach Charbonnet",
      "team": "SEA",
-     "status": "Questionable",
-     "note": "Knee"
+     "status": "Active",
+     "note": "Knee; listed questionable, active Saturday"
     },
     {
      "name": "Jarran Reed",
      "team": "SEA",
-     "status": "Questionable",
-     "note": "Toe"
+     "status": "Active",
+     "note": "Toe; listed questionable, active Saturday"
     },
     {
      "name": "Drew Kendall",
      "team": "PHI",
-     "status": "Questionable",
-     "note": "Center; knee/heel, did not practice early in the week"
+     "status": "Active",
+     "note": "Center; knee/heel, active Saturday"
     },
     {
      "name": "Jonathan Jones",
      "team": "PHI",
-     "status": "Questionable",
-     "note": "Cornerback; ankle. With Woolen and Ringo out, the Eagles are thin at corner"
+     "status": "Active",
+     "note": "Cornerback; ankle, active Saturday. Mac McWilliams is also active, which helps with Woolen and Ringo out"
+    },
+    {
+     "name": "Jeremiah Trotter Jr.",
+     "team": "PHI",
+     "status": "Active",
+     "note": "Linebacker; back after missing Week 14 with a concussion"
     }
    ],
    "coaches": [],
@@ -930,6 +951,16 @@
      "title": "Eagles-Seahawks predictions roundup: It's looking bleak for the Birds as they face elimination",
      "source": "Philadelphia Inquirer",
      "url": "https://www.inquirer.com/eagles/eagles-seattle-seahawks-predictions-nfl-media-20261218.html"
+    },
+    {
+     "title": "Eagles vs. Seahawks inactives: Drew Kendall will suit up",
+     "source": "Bleeding Green Nation",
+     "url": "https://www.bleedinggreennation.com/news/194217/eagles-vs-seahawks-inactives-drew-kendall-will-suit-up"
+    },
+    {
+     "title": "Seahawks-Eagles: Live updates, score, how to watch",
+     "source": "The Seattle Times",
+     "url": "https://www.seattletimes.com/sports/seahawks/seahawks-eagles-live-updates-score-how-to-watch-saturday-nfl-week-15-game/"
     },
     {
      "title": "Behind Enemy Lines: Can the Seahawks avoid a Saturday slip-up against the Eagles?",
@@ -995,6 +1026,16 @@
      "title": "Game preview vs. Seahawks: Six storylines to follow",
      "source": "PhiladelphiaEagles.com",
      "url": "https://www.philadelphiaeagles.com/news/game-preview-vs-seahawks-six-storylines-to-follow-eagles-nfl-week-15-2026-jaxon-smith-njigba-jsn-devonta-smith-joe-milton-sam-darnold"
+    },
+    {
+     "title": "Seattle Seahawks inactives: Who's in, who's out vs. Eagles",
+     "source": "Seattle Sports (KIRO)",
+     "url": "https://sports.mynorthwest.com/nfl/seattle-seahawks/seattle-seahawks-inactives-whos-in-whos-out-vs-philadelphia-eagles"
+    },
+    {
+     "title": "Seahawks vs. Eagles inactives",
+     "source": "PhiladelphiaEagles.com",
+     "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones"
     }
    ],
    "film": true
@@ -1006,7 +1047,7 @@
    "kickoff": "2026-12-19T20:20:00-05:00",
    "tv": "CBS",
    "fav": "BUF",
-   "line": 3,
+   "line": 3.5,
    "total": 56.5,
    "qAdj": 0,
    "stakes": 78,
@@ -1015,7 +1056,7 @@
    "headline": "Two 11-2 teams on a Saturday night in Buffalo in December. The highest projected scoring game of the week, and a possible Super Bowl preview.",
    "three": [
     "Both teams are 11-2 and chasing the only first-round bye in their conference.",
-    "It's the highest projected scoring game of the week, about 55 points.",
+    "Buffalo is expected to win by about 3 or 4, in the highest projected scoring game of the week, about 56 points.",
     "Buffalo in December at night: weather could be part of the story."
    ],
    "stories": [
@@ -1057,6 +1098,22 @@
      ],
      "players": [
       "James Cook"
+     ]
+    },
+    {
+     "t": "Chicago's secondary is thin: safety Coby Bryant was downgraded to out Saturday, so with Cam Lewis and cornerback Clark Phillips III also out, Elijah Hicks starts at safety. Buffalo elevated veteran cornerback Tre'Davious White from its practice squad.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "S",
+      "CB"
+     ],
+     "players": [
+      "Coby Bryant",
+      "Elijah Hicks",
+      "Tre'Davious White"
      ]
     },
     {
@@ -1139,7 +1196,7 @@
    "watch": [
     "Inside the 10-yard line: Buffalo runs it in, Chicago has struggled to throw it in.",
     "Josh Allen vs. Caleb Williams: which young star makes the big play late.",
-    "The weather at kickoff in Orchard Park.",
+    "Chicago's thin secondary: two starting safeties are out, and Josh Allen will test it.",
     "The wind in Orchard Park: it could shape how much both teams throw."
    ],
    "players": [
@@ -1233,7 +1290,7 @@
      "name": "Austin Booker",
      "team": "CHI",
      "status": "Questionable",
-     "note": "Oblique; limited Thursday. Ben Johnson will decide at the deadline"
+     "note": "Oblique; game-time decision Saturday"
     },
     {
      "name": "Clark Phillips III",
@@ -1256,20 +1313,20 @@
     {
      "name": "Ozzy Trapilo",
      "team": "CHI",
-     "status": "Out",
-     "note": "Offensive line; foot"
+     "status": "Injured reserve",
+     "note": "Offensive line; foot, placed on injured reserve Saturday"
     },
     {
      "name": "Coby Bryant",
      "team": "CHI",
-     "status": "Questionable",
-     "note": "Knee; limited Wednesday and Thursday, leaning toward not playing"
+     "status": "Out",
+     "note": "Knee; downgraded to out Saturday and stays on injured reserve. Elijah Hicks is expected to start at safety with Cam Lewis also out"
     },
     {
      "name": "Hayden Large",
      "team": "CHI",
-     "status": "Questionable",
-     "note": "Tight end; abdomen. With Colston Loveland out, the Bears are thin at tight end"
+     "status": "Active",
+     "note": "Tight end; activated from injured reserve Saturday, which helps with Colston Loveland out"
     }
    ],
    "coaches": [
@@ -1292,6 +1349,11 @@
      "title": "Bills vs. Bears weather: Will snow impact Saturday night's game?",
      "source": "Rochester Democrat and Chronicle",
      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-snow-094321201.html"
+    },
+    {
+     "title": "Week 15 Bears roster moves: Hayden Large up, new safety in, Ozzy Trapilo out",
+     "source": "Bleacher Nation",
+     "url": "https://www.bleachernation.com/bears/2026/12/19/bears-roster-moves-wk-15/"
     },
     {
      "title": "Chicago Bears vs. Buffalo Bills Week 15 game preview",
@@ -1372,6 +1434,21 @@
      "title": "Bears at Bills Q&A: Iceman vs Winter Soldier",
      "source": "Windy City Gridiron",
      "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130185/bears-at-bills-qa-iceman-vs-winter-soldier"
+    },
+    {
+     "title": "Bears' injury report: Coby Bryant questionable, D'Andre Swift a go",
+     "source": "NBC Chicago",
+     "url": "https://www.nbcchicago.com/news/local/bears-injury-report-coby-bryant-austin-booker-questionable-to-play-vs-bills/4030604/"
+    },
+    {
+     "title": "Bears practice report: DE Austin Booker questionable",
+     "source": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/bears/2026/12/17/bears-bills-practice-report-de-austin-booker-questionable-gregory-rousseau-nfl"
+    },
+    {
+     "title": "Injury update: 4 players out for Saturday night's game in Buffalo",
+     "source": "ChicagoBears.com",
+     "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
     }
    ],
    "film": true
@@ -1384,7 +1461,7 @@
    "tv": "CBS",
    "fav": "CIN",
    "line": 3.5,
-   "total": 56.5,
+   "total": 55.5,
    "qAdj": 0,
    "stakes": 70,
    "draft": 0,
@@ -1668,6 +1745,11 @@
      "title": "Taylor: Joe Burrow \"good to go\" Sunday against Panthers",
      "source": "WLWT (Cincinnati)",
      "url": "https://www.wlwt.com/article/cincinnati-bengals-joe-burrow-health-update-panthers-ribs/74744966"
+    },
+    {
+     "title": "Know your foe: Cincinnati Bengals, Week 15",
+     "source": "Panthers.com",
+     "url": "https://www.panthers.com/news/know-your-foe-cincinnati-bengals-week-15"
     }
    ],
    "film": false
@@ -1713,6 +1795,21 @@
      "players": []
     },
     {
+     "t": "Miami activated Malik Willis from injured reserve Saturday, and he is expected to start in his return to Green Bay, where he played the past two seasons. In eight games for Miami he has 1,396 yards, 6 TDs and 6 interceptions; Kyle McCord threw for a career-high 315 yards last week in his place.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Malik Willis",
+      "Kyle McCord"
+     ]
+    },
+    {
      "t": "Dolphins coach Jeff Hafley was Green Bay's defensive coordinator the past two seasons.",
      "pts": 5,
      "tags": [
@@ -1747,7 +1844,7 @@
    ],
    "watch": [
     "Whether Green Bay plays with urgency.",
-    "Miami's quarterback: Kyle McCord again, or Malik Willis back from a groin injury.",
+    "Malik Willis back at Lambeau, the place he played the past two seasons, in his first game since a groin injury.",
     "Lambeau in late December: watch the weather.",
     "Cold: about 39 degrees with a slight chance of snow at Lambeau."
    ],
@@ -1805,8 +1902,8 @@
     {
      "name": "Malik Willis",
      "team": "MIA",
-     "status": "Questionable",
-     "note": "Groin; Jeff Hafley: \"If Malik can play, Malik is going to play.\" Decision Saturday. Kyle McCord starts if not"
+     "status": "Expected to start",
+     "note": "Groin; activated from injured reserve Saturday after missing five games. Kyle McCord starts only if Willis can't go"
     },
     {
      "name": "Ollie Gordon II",
@@ -1829,8 +1926,8 @@
     {
      "name": "Karl Brooks",
      "team": "GB",
-     "status": "Out",
-     "note": "Defensive tackle; knee. Warren Brinson (groin) is also out, so the Packers are thin inside"
+     "status": "Injured reserve",
+     "note": "Defensive tackle; knee, placed on injured reserve Saturday. Warren Brinson (groin) is also out"
     }
    ],
    "coaches": [],
@@ -1840,6 +1937,11 @@
     "Tucker Kraft is out; don't start him."
    ],
    "reading": [
+    {
+     "title": "Dolphins QB Malik Willis returning to face Packers after IR activation",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve"
+    },
     {
      "title": "Packers vs. Bills final score: Green Bay blows another big lead in 40-37 loss",
      "source": "Acme Packing Company",
@@ -1894,6 +1996,11 @@
      "title": "Malik Willis' status still up in the air for Dolphins vs. Packers",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/malik-willis-status-still-air-162217672.html"
+    },
+    {
+     "title": "Dolphins activate QB Malik Willis (groin) from injured reserve ahead of Packers game",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/dolphins-activate-qb-malik-willis-injured-reserve-packers"
     }
    ],
    "film": false
@@ -1906,7 +2013,7 @@
    "tv": "CBS",
    "fav": "HOU",
    "line": 3.5,
-   "total": 42.5,
+   "total": 40.5,
    "qAdj": 4,
    "stakes": 75,
    "draft": 0,
@@ -2139,6 +2246,11 @@
      "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-injury-update-jaguars-qb-out-texans-concussion-quinn-ewers/"
     },
     {
+     "title": "Jaguars turn to Quinn Ewers as Lawrence ruled out vs. Texans",
+     "source": "Big Cat Country",
+     "url": "https://www.bigcatcountry.com/jacksonville-jaguars-injuries/92834/jaguars-turn-to-quinn-ewers-as-lawrence-ruled-out-vs-texans"
+    },
+    {
      "title": "Quinn Ewers preps for Jaguars start vs. Texans with Trevor Lawrence in protocol",
      "source": "Athlon Sports",
      "url": "https://athlonsports.com/nfl/jacksonville-jaguars/jaguars-quinn-ewers-start-trevor-lawrence-concussion-texans"
@@ -2217,6 +2329,11 @@
      "title": "Jaguars rule QB Trevor Lawrence out for Houston game",
      "source": "News4JAX",
      "url": "https://www.news4jax.com/sports/2026/12/18/jaguars-rule-qb-trevor-lawrence-out-for-houston-game-after-concussion-on-monday-night/"
+    },
+    {
+     "title": "Trevor Lawrence (concussion) out vs. Texans; Quinn Ewers to start for Jaguars",
+     "source": "NFL.com",
+     "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars"
     }
    ],
    "film": true
@@ -2228,8 +2345,8 @@
    "kickoff": "2026-12-20T13:00:00-05:00",
    "tv": "CBS",
    "fav": "NYG",
-   "line": 3,
-   "total": 41,
+   "line": 2.5,
+   "total": 41.5,
    "qAdj": 0,
    "stakes": 70,
    "draft": 0,
@@ -2238,7 +2355,7 @@
    "three": [
     "Cleveland (8-5) is in a wild-card spot behind QB Shedeur Sanders.",
     "The Giants lead the NFC East but lost 38-10 at Seattle and start J.J. McCarthy at quarterback.",
-    "Close game: the Giants are expected to win by about 3."
+    "Close game: the Giants are expected to win by about 2 or 3."
    ],
    "stories": [
     {
@@ -2509,6 +2626,16 @@
      "title": "Shedeur Sanders, ascending Browns set sights on Giants",
      "source": "National Football Post",
      "url": "https://www.nationalfootballpost.com/2026/12/17/shedeur-sanders-ascending-browns-set-sights-on-giants"
+    },
+    {
+     "title": "Week 15 preview: Cleveland Browns",
+     "source": "Giants.com",
+     "url": "https://www.giants.com/news/week-15-cleveland-browns-jj-mccarthy-cam-skattebo-john-michael-schmitz-abdul-carter-jevon-holland"
+    },
+    {
+     "title": "Giants vs. Browns preview",
+     "source": "amNewYork",
+     "url": "https://www.amny.com/sports/giants-browns-pre-w15-12-16-26/"
     }
    ],
    "film": false
@@ -2632,8 +2759,8 @@
     {
      "name": "Peter Skoronski",
      "team": "TEN",
-     "status": "Limited",
-     "note": "Hamstring; designated to return from injured reserve, limited Wednesday and Thursday"
+     "status": "Active",
+     "note": "Guard; activated from injured reserve Saturday"
     },
     {
      "name": "Tony Pollard",
@@ -2811,6 +2938,20 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Kicking watch: Pittsburgh elevated kicker Michael Badgley on Saturday with Chris Boswell (back) questionable, and Baltimore activated rookie kicker Tyler Loop from injured reserve.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "K"
+     ],
+     "players": [
+      "Chris Boswell",
+      "Tyler Loop"
+     ]
     }
    ],
    "watch": [
@@ -2898,7 +3039,7 @@
      "name": "Chris Boswell",
      "team": "PIT",
      "status": "Questionable",
-     "note": "Back; limited all week. He is the team's leading scorer and no other kicker is signed"
+     "note": "Back; limited all week. The Steelers elevated kicker Michael Badgley from the practice squad Saturday as insurance"
     },
     {
      "name": "Zay Flowers",
@@ -2937,6 +3078,11 @@
      "title": "Steelers HC Mike McCarthy weighs in on DK Metcalf barking at Mason Rudolph",
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/steelers-hc-mike-mccarthy-downplays-sideline-spat-between-dk-metcalf-mason-rudolph"
+    },
+    {
+     "title": "Steelers Week 15 keys to victory vs. Ravens",
+     "source": "Behind the Steel Curtain",
+     "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-analysis/179773/steelers-week-15-keys-to-victory-vs-ravens"
     },
     {
      "title": "Zach Frazier, Chris Boswell limited in Steelers practice",
@@ -3012,6 +3158,11 @@
      "title": "Ravens' Week 15 Friday injury report: Three key defenders ruled out",
      "source": "Steelers Depot",
      "url": "https://steelersdepot.com/2026/12/ravens-week-15-friday-injury-report-three-key-defenders-ruled-out/"
+    },
+    {
+     "title": "Steelers call up two for Week 15, including K Michael Badgley",
+     "source": "NFL Trade Rumors",
+     "url": "https://nfltraderumors.co/steelers-call-up-two-for-week-15-including-k-michael-badgley/"
     }
    ],
    "film": true
@@ -3396,8 +3547,8 @@
     {
      "name": "Dyami Brown",
      "team": "WAS",
-     "status": "Out",
-     "note": "Knee sprain"
+     "status": "Injured reserve",
+     "note": "Knee sprain; placed on injured reserve Saturday"
     },
     {
      "name": "Brandon Aiyuk",
@@ -3438,8 +3589,8 @@
     {
      "name": "Brian Robinson",
      "team": "ATL",
-     "status": "Questionable",
-     "note": "Running back; hamstring"
+     "status": "Active",
+     "note": "Running back; hamstring, activated from injured reserve Saturday"
     }
    ],
    "coaches": [],
@@ -3711,7 +3862,7 @@
    "kickoff": "2026-12-20T16:25:00-05:00",
    "tv": "CBS",
    "fav": "DEN",
-   "line": 7,
+   "line": 6.5,
    "total": 45.5,
    "qAdj": 0,
    "stakes": 62,
@@ -3720,7 +3871,7 @@
    "headline": "Denver needs to keep its one-game lead in the AFC West, on the road against a division rival.",
    "three": [
     "Denver (10-3) leads Kansas City by one game in the AFC West.",
-    "Division road games are tricky, even against a 5-8 team.",
+    "Division road games are tricky, even against a 5-8 team; Denver is expected to win by about 6 or 7.",
     "Buffalo comes to Denver on Christmas next week."
    ],
    "stories": [
@@ -4191,6 +4342,16 @@
      "title": "NFL Week 15 picks, predictions: Rams drive nail in Cowboys coffin",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-picks-predictions-best-bets-cowboys-rams-2026/"
+    },
+    {
+     "title": "Rams-Cowboys game preview, Week 15",
+     "source": "TheRams.com",
+     "url": "https://www.therams.com/news/rams-cowboys-game-preview-week-15"
+    },
+    {
+     "title": "Big picture: 10 Cowboys-Rams storylines",
+     "source": "DallasCowboys.com",
+     "url": "https://www.dallascowboys.com/news/big-picture-10-cowboys-rams-storylines"
     }
    ],
    "film": false
@@ -4203,7 +4364,7 @@
    "tv": "NBC / Peacock",
    "fav": "MIN",
    "line": 4.5,
-   "total": 45.5,
+   "total": 44.5,
    "qAdj": 0,
    "stakes": 88,
    "draft": 0,
@@ -4303,6 +4464,20 @@
      ],
      "players": [
       "Kirk Cousins"
+     ]
+    },
+    {
+     "t": "Detroit is patching its backfield and line: it signed veteran center Jimmy Morrissey and elevated running back Jabari Small, with Isiah Pacheco and Sione Vaki out behind Jahmyr Gibbs.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "OL"
+     ],
+     "players": [
+      "Jahmyr Gibbs"
      ]
     }
    ],
@@ -4519,6 +4694,16 @@
      "title": "Campbell expects Gibbs (ankle) to play vs. Vikes",
      "source": "NBC Sports",
      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/campbell-expects-gibbs-ankle-to-play-vs-vikes"
+    },
+    {
+     "title": "Vikings vs. Lions Week 15 game preview",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/detroit-lions-game-preview-nfl-week-15-2026"
+    },
+    {
+     "title": "Lions sign veteran offensive lineman, elevate 2 players",
+     "source": "Detroit Sports Nation",
+     "url": "https://detroitsportsnation.com/detroit-lions-4-roster-moves-minnesota-vikings-week-15/ddrysdale/detroit-lions/12/19/2026/516500/"
     }
    ],
    "film": true

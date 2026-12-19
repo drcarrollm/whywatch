@@ -3,7 +3,7 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Saturday, Dec 12, 2026",
+ "updated": "Saturday, Dec 19, 2026, 5:10 PM",
  "status": "projected",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -311,7 +311,7 @@
   },
   {
    "id": "c4-cotton",
-   "away": "W-IOWATENN",
+   "away": "IOWA",
    "home": "ND",
    "kickoff": "2027-01-01T12:00:00-05:00",
    "tv": "TNT/truTV",
@@ -331,14 +331,18 @@
      "players": []
     },
     {
-     "t": "Notre Dame's opponent is the winner of Iowa vs. Tennessee.",
-     "pts": 4,
-     "tags": [],
+     "t": "Iowa (11-2) arrives after a 25-24 upset at Tennessee, won on Hank Brown's fumble recovery in the end zone.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
      "pos": [],
-     "players": []
+     "players": [
+      "Hank Brown"
+     ]
     }
    ],
-   "headline": "Notre Dame opens its playoff run against a defense-first team from the Iowa-Tennessee game.",
+   "headline": "Notre Dame opens its playoff run against Iowa, which just won a one-point thriller at Tennessee.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
    "qAdj": 0,
@@ -353,7 +357,7 @@
   },
   {
    "id": "c4-peach",
-   "away": "W-IUBYU",
+   "away": "BYU",
    "home": "UGA",
    "kickoff": "2027-01-01T16:00:00-05:00",
    "tv": "ABC/ESPN",
@@ -376,17 +380,18 @@
      ]
     },
     {
-     "t": "If Indiana wins in Provo, it's the defending champion against the No. 1 seed.",
+     "t": "BYU (11-2) arrives after knocking out defending champion Indiana 31-21 for the first playoff win in school history.",
      "pts": 10,
      "tags": [
-      "history",
-      "stars"
+      "history"
      ],
      "pos": [],
-     "players": []
+     "players": [
+      "Bear Bachmeier"
+     ]
     }
    ],
-   "headline": "The No. 1 seed in its own backyard, possibly against the defending national champion.",
+   "headline": "The No. 1 seed in its own backyard against BYU, fresh off eliminating the defending national champion.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
    "qAdj": 0,

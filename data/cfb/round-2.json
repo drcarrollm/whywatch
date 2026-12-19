@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Friday, Dec 18, 2026, 5:10 PM",
+ "updated": "Saturday, Dec 19, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -87,6 +87,19 @@
    "draft": 0,
    "stories": [
     {
+     "t": "Final: Alabama 37, Cincinnati 27. Keelon Russell threw 4 touchdown passes, set a Gasparilla Bowl record and was named MVP as Alabama finished 10-3.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Keelon Russell"
+     ]
+    },
+    {
      "t": "Alabama was one of the last two teams left out of the playoff.",
      "pts": 10,
      "tags": [
@@ -140,6 +153,16 @@
    "total": 54.5,
    "reading": [
     {
+     "title": "Russell tosses 4 TDs as Tide put bow on season with Gasparilla Bowl win",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl"
+    },
+    {
+     "title": "Keelon Russell earns MVP honors, sets Gasparilla Bowl record in win over Cincinnati",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/alabama/keelon-russell-sets-gasparilla-bowl-record-in-win-over-cincinnati"
+    },
+    {
      "title": "Alabama down '10 to 12' players for Gasparilla Bowl matchup against Cincinnati",
      "source": "Sports Illustrated (Bearcats On SI)",
      "url": "https://www.si.com/college/cincinnati/football/alabama-down-10-to-12-players-for-gasparilla-bowl-matchup-against-cincinnati-01ma21ys85x9"
@@ -153,8 +176,14 @@
      "title": "No. 13 Alabama, Cincinnati set for Gasparilla Bowl showdown",
      "source": "Field Level Media",
      "url": "https://fieldlevelmedia.com/ncaaf/no-13-alabama-cincinnati-set-for-gasparilla-bowl-showdown/"
+    },
+    {
+     "title": "2026 Gasparilla Bowl box score, player stats and highlights",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25546729-2026-gasparilla-bowl-box-score-player-stats-highlights-alabamas-win-vs-cincinnati"
     }
-   ]
+   ],
+   "final": "Alabama 37, Cincinnati 27"
   },
   {
    "id": "c2-iu-byu",
@@ -168,6 +197,22 @@
    "stakes": 86,
    "draft": 0,
    "stories": [
+    {
+     "t": "Final: BYU 31, Indiana 21. The defending champions are out. Faletau Satuala intercepted Josh Hoover at the goal line and returned it 100 yards for a touchdown, and Bear Bachmeier threw 3 TD passes and ran for 73 yards. It is BYU's first playoff win.",
+     "pts": 14,
+     "tags": [
+      "history",
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "S"
+     ],
+     "players": [
+      "Bear Bachmeier",
+      "Josh Hoover"
+     ]
+    },
     {
      "t": "Defending national champion Indiana starts its title defense on the road.",
      "pts": 12,
@@ -258,7 +303,7 @@
      "players": []
     }
    ],
-   "headline": "The defending champion plays a road playoff game it thinks it shouldn't have to, at night in Provo.",
+   "headline": "BYU knocked out the defending national champion at home, and its fans stormed the field.",
    "stakesWhy": "Win or go home. The winner plays No. 1 Georgia in the Peach Bowl quarterfinal on New Year's Day.",
    "watch": [
     "Indiana QB Josh Hoover against a BYU crowd that has turned night games into a fortress.",
@@ -278,9 +323,9 @@
    },
    "film": true,
    "three": [
-    "Defending national champion Indiana opens on the road, at night, in Provo.",
-    "BYU is now a slight favorite, by about 2, after Indiana opened as the favorite.",
-    "Both quarterbacks have been shaky, so turnovers may decide it."
+    "Final: BYU 31, Indiana 21, the first playoff win in BYU history.",
+    "Faletau Satuala's 100-yard interception return at the goal line swung the game, and Bear Bachmeier threw 3 TD passes.",
+    "BYU plays No. 1 Georgia in the Peach Bowl on New Year's Day."
    ],
    "players": [
     {
@@ -343,6 +388,26 @@
     "BYU's run game (about 175 yards a game) vs. Indiana's front."
    ],
    "reading": [
+    {
+     "title": "BYU defeats Indiana 31-21 in College Football Playoff opener",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/18/byu-defeats-indiana-college-football-playoff-3-takeaways/"
+    },
+    {
+     "title": "Curt Cignetti rues goal-line disaster that sank Indiana's CFP hopes against BYU",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50824999/indiana-curt-cignetti-rues-goal-line-disaster-cfp-loss-byu"
+    },
+    {
+     "title": "No. 8 BYU tops No. 9 Indiana 31-21, moves on to play No. 1 Georgia",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/live/no-8-byu-tops-no-9-indiana-31-21-moves-on-to-play-no-1-georgia-in-college-football-playoff-quarterfinals-163113168.html"
+    },
+    {
+     "title": "BYU dethrones reigning national champs Indiana to claim first playoff win",
+     "source": "KSL Sports",
+     "url": "https://sports.ksl.com/ncaa/byu-football/byu-dethrones-reigning-national-champs-indiana-to-claim-first-playoff-win/579645"
+    },
     {
      "title": "Which BYU players will miss playoff matchup with Indiana?",
      "source": "Deseret News",
@@ -417,6 +482,11 @@
      "title": "BYU vs. Indiana game week: Sold out, a forecast in the 30s and GameDay",
      "source": "Provo.com",
      "url": "https://provo.com/news/byu-indiana-game-week-forecast-sold-out-december-2026/"
+    },
+    {
+     "title": "Postgame: Curt Cignetti's press conference after Indiana's loss at BYU",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/indiana/article/postgame-curt-cignetti-press-conference-indiana-iu-football-loss-at-byu-college-football-playoff-294584777/"
     }
    ],
    "injuries": [
@@ -456,7 +526,8 @@
      "status": "Available",
      "note": "Running back; back after missing four games with an ankle injury"
     }
-   ]
+   ],
+   "final": "BYU 31, Indiana 21"
   },
   {
    "id": "c2-iowa-tenn",
@@ -470,6 +541,23 @@
    "stakes": 86,
    "draft": 0,
    "stories": [
+    {
+     "t": "Final: Iowa 25, Tennessee 24. With 2:35 left, Hank Brown ran 17 yards and fumbled into the end zone, then recovered it himself for the winning touchdown. L.J. Phillips Jr. ran for 109 yards; Tennessee's George MacIntyre threw for 245 yards and 2 TDs.",
+     "pts": 14,
+     "tags": [
+      "history",
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "RB"
+     ],
+     "players": [
+      "Hank Brown",
+      "L.J. Phillips Jr.",
+      "George MacIntyre"
+     ]
+    },
     {
      "t": "Two elite defenses. Tennessee leads the country with 51 sacks, a program record.",
      "pts": 10,
@@ -529,7 +617,7 @@
      ]
     }
    ],
-   "headline": "A defensive slugfest at Neyland: Tennessee's record-setting pass rush against Iowa's stingy defense.",
+   "headline": "Iowa stunned Tennessee in Knoxville on a quarterback's fumble that he recovered himself in the end zone.",
    "stakesWhy": "Win or go home. The winner plays No. 3 Notre Dame in the Cotton Bowl quarterfinal on New Year's Day.",
    "watch": [
     "Tennessee's pass rush against Iowa's offensive line.",
@@ -549,9 +637,9 @@
    },
    "film": true,
    "three": [
-    "Two of the best defenses in the country. Points will be hard to come by.",
-    "Tennessee has a program-record 51 sacks.",
-    "Lowest projected score of the playoff, about 37 points."
+    "Final: Iowa 25, Tennessee 24, a road upset at Neyland.",
+    "Hank Brown recovered his own fumble in the end zone for the winning touchdown with 2:35 left.",
+    "Iowa plays No. 3 Notre Dame in the Cotton Bowl on New Year's Day."
    ],
    "players": [
     {
@@ -621,6 +709,21 @@
    ],
    "reading": [
     {
+     "title": "CFP First Round Recap: No. 11 Iowa at No. 6 Tennessee",
+     "source": "CollegeFootballPlayoff.com",
+     "url": "https://collegefootballplayoff.com/news/2026/12/19/R1-IOWA-TENN-recap"
+    },
+    {
+     "title": "Iowa edges Tennessee: Hawkeyes prevail in thriller to set up Cotton Bowl showdown with Notre Dame",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-live-updates-college-football-playoff-score-results-2026/live/"
+    },
+    {
+     "title": "Tennessee suffers heartbreaking playoff loss after Iowa stuns the Vols in Knoxville",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/tennessee-suffers-heartbreaking-playoff-loss-212845239.html"
+    },
+    {
      "title": "DeSean Bishop 'feeling good' ahead of Iowa matchup following injury",
      "source": "Rocky Top Talk",
      "url": "https://sports.yahoo.com/college-football/articles/desean-bishop-feeling-good-ahead-162435997.html"
@@ -664,6 +767,11 @@
      "title": "Tennessee lists 7 out, 1 questionable as Iowa brings cleaner injury report into Knoxville",
      "source": "Heavy (via Yahoo Sports)",
      "url": "https://sports.yahoo.com/college-football/articles/tennessee-lists-7-1-questionable-185204761.html"
+    },
+    {
+     "title": "College Football Playoff: score updates and highlights from Iowa at Tennessee",
+     "source": "KCCI Des Moines",
+     "url": "https://www.kcci.com/article/iowa-tennessee-college-football-playoff-score-highlights-injuries/74746525"
     }
    ],
    "injuries": [
@@ -727,7 +835,8 @@
      "status": "Questionable",
      "note": "Running back"
     }
-   ]
+   ],
+   "final": "Iowa 25, Tennessee 24"
   },
   {
    "id": "c2-bsu-tex",
