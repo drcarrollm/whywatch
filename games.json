@@ -2,7 +2,7 @@
  "week": "Week 15",
  "n": 15,
  "dates": "Dec 17 to Dec 21, 2026",
- "updated": "Saturday, Dec 19, 2026, 5:10 PM",
+ "updated": "Sunday, Dec 20, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "teams": {
@@ -11,7 +11,7 @@
    "short": "Bills",
    "conf": "AFC",
    "div": "AFC East",
-   "w": 11,
+   "w": 12,
    "l": 2,
    "t": 0
   },
@@ -39,7 +39,7 @@
    "conf": "AFC",
    "div": "AFC East",
    "w": 1,
-   "l": 12,
+   "l": 13,
    "t": 0
   },
   "CIN": {
@@ -48,7 +48,7 @@
    "conf": "AFC",
    "div": "AFC North",
    "w": 9,
-   "l": 4,
+   "l": 5,
    "t": 0
   },
   "PIT": {
@@ -58,7 +58,7 @@
    "div": "AFC North",
    "w": 8,
    "l": 5,
-   "t": 0
+   "t": 1
   },
   "CLE": {
    "name": "Cleveland Browns",
@@ -66,7 +66,7 @@
    "conf": "AFC",
    "div": "AFC North",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 0
   },
   "BAL": {
@@ -76,14 +76,14 @@
    "div": "AFC North",
    "w": 4,
    "l": 9,
-   "t": 0
+   "t": 1
   },
   "JAX": {
    "name": "Jacksonville Jaguars",
    "short": "Jaguars",
    "conf": "AFC",
    "div": "AFC South",
-   "w": 9,
+   "w": 10,
    "l": 4,
    "t": 0
   },
@@ -93,7 +93,7 @@
    "conf": "AFC",
    "div": "AFC South",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "IND": {
@@ -102,7 +102,7 @@
    "conf": "AFC",
    "div": "AFC South",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "TEN": {
@@ -110,7 +110,7 @@
    "short": "Titans",
    "conf": "AFC",
    "div": "AFC South",
-   "w": 2,
+   "w": 3,
    "l": 11,
    "t": 0
   },
@@ -155,7 +155,7 @@
    "short": "Giants",
    "conf": "NFC",
    "div": "NFC East",
-   "w": 7,
+   "w": 8,
    "l": 5,
    "t": 1
   },
@@ -165,7 +165,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 6,
-   "l": 6,
+   "l": 7,
    "t": 1
   },
   "DAL": {
@@ -183,7 +183,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "CHI": {
@@ -192,7 +192,7 @@
    "conf": "NFC",
    "div": "NFC North",
    "w": 11,
-   "l": 2,
+   "l": 3,
    "t": 0
   },
   "DET": {
@@ -218,7 +218,7 @@
    "short": "Packers",
    "conf": "NFC",
    "div": "NFC North",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
@@ -227,7 +227,7 @@
    "short": "Panthers",
    "conf": "NFC",
    "div": "NFC South",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
@@ -237,7 +237,7 @@
    "conf": "NFC",
    "div": "NFC South",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "ATL": {
@@ -245,7 +245,7 @@
    "short": "Falcons",
    "conf": "NFC",
    "div": "NFC South",
-   "w": 3,
+   "w": 4,
    "l": 10,
    "t": 0
   },
@@ -254,7 +254,7 @@
    "short": "Saints",
    "conf": "NFC",
    "div": "NFC South",
-   "w": 3,
+   "w": 4,
    "l": 10,
    "t": 0
   },
@@ -281,7 +281,7 @@
    "short": "Seahawks",
    "conf": "NFC",
    "div": "NFC West",
-   "w": 8,
+   "w": 9,
    "l": 5,
    "t": 0
   },
@@ -663,11 +663,18 @@
    "stakesWhy": "The Seahawks (8-5) hold the NFC's last wild-card spot, a game ahead of the Rams and Packers. The Eagles (4-9) are eliminated with a loss.",
    "headline": "The defending champs on the road on a Saturday, against an Eagles offense that's the worst in the league by yards per play.",
    "three": [
-    "Seattle (8-5) is fighting for a wild-card spot with the Rams and Packers right behind.",
+    "Final: Seahawks 25, Eagles 17.",
     "The Eagles' offense is the worst in the NFL by yards per play.",
     "Joe Milton III starts again for the Eagles after a 27-0 shutout loss. Seattle is expected to win by about 11."
    ],
    "stories": [
+    {
+     "t": "Final: Seahawks 25, Eagles 17. Seattle rallied in the second half; Sam Darnold threw for 221 yards and 2 TDs, and Jaxon Smith-Njigba's touchdown was his 15th, a Seahawks record. Philadelphia is eliminated; Joe Milton (ankle) and Saquon Barkley (stinger) both left hurt.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Jaxon Smith-Njigba has 1,548 receiving yards through 13 games, ahead of Calvin Johnson's record pace, and his nine 100-yard games tie the NFL record. ESPN projects him to be the first receiver to reach 2,000.",
      "pts": 11,
@@ -943,6 +950,11 @@
    ],
    "reading": [
     {
+     "title": "Seahawks beat Eagles 25-17, maintain position as NFC's No. 7 seed",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-beat-eagles-25-17-maintain-position-as-nfcs-no-7-seed"
+    },
+    {
      "title": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
      "source": "ESPN",
      "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14"
@@ -1038,7 +1050,8 @@
      "url": "https://www.philadelphiaeagles.com/news/seahawks-vs-eagles-inactives-injuries-week-15-2026-jeremiah-trotter-jr-dallas-goedert-drew-kendall-jonathan-jones"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Seahawks 25, Eagles 17"
   },
   {
    "id": "w15-chi-buf",
@@ -1055,11 +1068,18 @@
    "stakesWhy": "Both teams are 11-2. Buffalo holds the AFC's top seed and clinches the AFC East with a win or tie. Chicago clinches a playoff spot with a win or tie, and after San Francisco won Thursday to reach 13-1, it needs this one to stay in the race for the NFC's only bye.",
    "headline": "Two 11-2 teams on a Saturday night in Buffalo in December. The highest projected scoring game of the week, and a possible Super Bowl preview.",
    "three": [
-    "Both teams are 11-2 and chasing the only first-round bye in their conference.",
+    "Final: Bills 34, Bears 28.",
     "Buffalo is expected to win by about 3 or 4, in the highest projected scoring game of the week, about 56 points.",
     "Buffalo in December at night: weather could be part of the story."
    ],
    "stories": [
+    {
+     "t": "Final: Bills 34, Bears 28. Josh Allen threw 4 TDs (296 yards) and Buffalo clinched the AFC East, its sixth division title in seven years. Caleb Williams threw for 391 yards; DJ Moore caught 2 TDs against his old team. Chicago's loss opened the NFC North.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "A possible Super Bowl preview: two 11-2 teams, each fighting for its conference's top seed.",
      "pts": 14,
@@ -1346,6 +1366,11 @@
    ],
    "reading": [
     {
+     "title": "Buffalo Bills clinch 2026 AFC East title",
+     "source": "Bills.com",
+     "url": "https://buffalobills.com/news/buffalo-bills-clinch-2026-afc-east-title"
+    },
+    {
      "title": "Bills vs. Bears weather: Will snow impact Saturday night's game?",
      "source": "Rochester Democrat and Chronicle",
      "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-snow-094321201.html"
@@ -1449,9 +1474,15 @@
      "title": "Injury update: 4 players out for Saturday night's game in Buffalo",
      "source": "ChicagoBears.com",
      "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
+    },
+    {
+     "title": "Bills beat Bears: box score, stats and highlights",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25547206-bills-beat-bears-box-score-stats-highlights-caleb-williams-josh-allen-top-players"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Bills 34, Bears 28"
   },
   {
    "id": "w15-cin-car",
@@ -1468,11 +1499,18 @@
    "stakesWhy": "The Bengals (9-4) lead the AFC North by a game. The Panthers (7-6) lead the NFC South by two games and clinch it with a win plus a Buccaneers loss.",
    "headline": "Two division leaders, and Cincinnati riding a big win over the Chiefs. One of the higher-scoring projections of the week.",
    "three": [
-    "The Bengals lead the AFC North after beating Kansas City 30-20.",
+    "Final: Panthers 45, Bengals 20.",
     "Carolina leads the NFC South and needs wins to hold off Tampa Bay.",
     "Projected around 56 points, one of the week's highest."
    ],
    "stories": [
+    {
+     "t": "Final: Panthers 45, Bengals 20. Bryce Young threw for 340 yards and 4 TDs, Tetairoa McMillan had 171 receiving yards, and Carolina clinched its second straight NFC South title. Cincinnati (9-5) still leads the AFC North.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Cincinnati is coming off a 30-20 win over Kansas City in which it picked off Patrick Mahomes twice.",
      "pts": 8,
@@ -1682,6 +1720,11 @@
    ],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "Bengals vs. Panthers injury report: Joe Burrow will play amid rib issue; Samaje Perine questionable",
      "source": "Cincy Jungle",
      "url": "https://www.cincyjungle.com/cincinnati-bengals-injuries/208895/bengals-vs-panthers-injury-report-joe-burrow-darren-waller-samaje-perine"
@@ -1750,9 +1793,15 @@
      "title": "Know your foe: Cincinnati Bengals, Week 15",
      "source": "Panthers.com",
      "url": "https://www.panthers.com/news/know-your-foe-cincinnati-bengals-week-15"
+    },
+    {
+     "title": "NFL Week 15 winners and losers: Panthers and Bryce Young are coming alive",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/article/nfl-week-15-winners-and-losers-panthers-and-bryce-young-are-coming-alive-right-before-the-playoffs-212351677.html"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Panthers 45, Bengals 20"
   },
   {
    "id": "w15-mia-gb",
@@ -1769,11 +1818,18 @@
    "stakesWhy": "The Packers (7-6) are a game out of a wild-card spot after losing to Buffalo. The Dolphins (1-12) have the league's worst record.",
    "headline": "Green Bay must win, and Miami is playing for the No. 1 pick. Expect a blowout.",
    "three": [
-    "Green Bay (7-6) is a game out of the playoffs and needs this one.",
+    "Final: Packers 28, Dolphins 7.",
     "Miami (1-12) is in line for the No. 1 pick.",
     "The Packers are expected to win by about 13."
    ],
    "stories": [
+    {
+     "t": "Final: Packers 28, Dolphins 7. Green Bay (8-6) stays alive in the NFC wild-card race. Miami (1-13) is on track for the No. 1 pick in the 2027 draft.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Green Bay lost to Buffalo on Sunday night and is a game behind Seattle for a wild-card spot.",
      "pts": 9,
@@ -2001,9 +2057,15 @@
      "title": "Dolphins activate QB Malik Willis (groin) from injured reserve ahead of Packers game",
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/dolphins-activate-qb-malik-willis-injured-reserve-packers"
+    },
+    {
+     "title": "NFL Week 15 winners and losers: Panthers and Bryce Young are coming alive",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/article/nfl-week-15-winners-and-losers-panthers-and-bryce-young-are-coming-alive-right-before-the-playoffs-212351677.html"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Packers 28, Dolphins 7"
   },
   {
    "id": "w15-jax-hou",
@@ -2020,11 +2082,18 @@
    "stakesWhy": "The Jaguars (9-4) can clinch the AFC South with a win. The Texans (5-8) are close to elimination.",
    "headline": "Jacksonville can clinch the AFC South, but it will try without Trevor Lawrence, who was ruled out with a concussion. Quinn Ewers starts.",
    "three": [
-    "A Jaguars win clinches the AFC South and a playoff spot.",
+    "Final: Jaguars 16, Texans 10.",
     "Trevor Lawrence is out with a concussion, so Quinn Ewers starts at quarterback.",
     "Houston (5-8) is expected to win by about 3 with Lawrence out."
    ],
    "stories": [
+    {
+     "t": "Final: Jaguars 16, Texans 10. Jacksonville clinched the AFC South even with Trevor Lawrence out (concussion); backup Quinn Ewers threw for just 80 yards. C.J. Stroud had three turnovers and Houston (5-9) is eliminated.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Trevor Lawrence was ruled out Friday with a concussion, so Quinn Ewers makes the start with the division title on the line.",
      "pts": 10,
@@ -2236,6 +2305,11 @@
    ],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "Jaguars rule out QB Trevor Lawrence vs. Texans",
      "source": "ESPN",
      "url": "https://www.espn.com/nfl/story/_/id/50818733/jaguars-rule-qb-trevor-lawrence-vs-texans"
@@ -2336,7 +2410,8 @@
      "url": "https://www.nfl.com/news/trevor-lawrence-concussion-out-vs-texans-quinn-ewers-to-start-for-jaguars"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Jaguars 16, Texans 10"
   },
   {
    "id": "w15-cle-nyg",
@@ -2353,11 +2428,18 @@
    "stakesWhy": "The Browns (8-5) hold the AFC's last wild-card spot. The Giants (7-5-1) lead the NFC East by a game over Washington, which holds the tiebreaker.",
    "headline": "Shedeur Sanders keeps rolling for a Browns team in the playoff picture, against a Giants team trying to hold its division lead.",
    "three": [
-    "Cleveland (8-5) is in a wild-card spot behind QB Shedeur Sanders.",
+    "Final: Giants 21, Browns 13.",
     "The Giants lead the NFC East but lost 38-10 at Seattle and start J.J. McCarthy at quarterback.",
     "Close game: the Giants are expected to win by about 2 or 3."
    ],
    "stories": [
+    {
+     "t": "Final: Giants 21, Browns 13. New York scored 21 unanswered second-half points behind Cam Skattebo and Tyrone Tracy Jr. and now leads the NFC East by two games. Shedeur Sanders had three turnovers; Cleveland (8-6) slips to the last AFC wild-card spot.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Shedeur Sanders has led Cleveland to wins over Cincinnati and Atlanta since taking over.",
      "pts": 12,
@@ -2563,6 +2645,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "6 Giants-Browns storylines: A big game? Absolutely",
      "source": "Big Blue View",
      "url": "https://www.bigblueview.com/new-york-giants-analysis/184115/6-giants-browns-storylines-a-big-game-absolutely-shedeur-sanders-john-harbaugh-todd-monken"
@@ -2638,7 +2725,8 @@
      "url": "https://www.amny.com/sports/giants-browns-pre-w15-12-16-26/"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Giants 21, Browns 13"
   },
   {
    "id": "w15-ind-ten",
@@ -2655,11 +2743,18 @@
    "stakesWhy": "The Titans (2-11) are eliminated and in line for a top pick. The Colts (4-9) are eliminated with a loss or tie.",
    "headline": "Nothing at stake in the standings, but the Titans' rookie Carnell Tate is chasing Rookie of the Year.",
    "three": [
-    "Both teams are all but out: Tennessee is eliminated and a loss eliminates the Colts.",
+    "Final: Titans 20, Colts 14.",
     "Carnell Tate is in the Offensive Rookie of the Year race.",
     "The Titans are trying to avoid a franchise-record 15 losses."
    ],
    "stories": [
+    {
+     "t": "Final: Titans 20, Colts 14. Cam Ward threw for 249 yards and 2 TDs without a turnover, and Tony Pollard ran for 143 yards. Rookie Carnell Tate left in the first quarter with an ankle injury.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Titans rookie receiver Carnell Tate is in the Offensive Rookie of the Year race.",
      "pts": 10,
@@ -2780,6 +2875,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "Week 15 Injury Report: Sauce Gardner Out for the Year",
      "source": "Sports Illustrated (Colts)",
      "url": "https://www.si.com/nfl/colts/onsi/week-15-injury-report-sauce-gardner-out-for-the-year-as-cluster-of-colts-veterans-miss-practice"
@@ -2820,7 +2920,8 @@
      "url": "https://www.tennesseetitans.com/news/week-15-injury-report-titans-vs-colts"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Titans 20, Colts 14"
   },
   {
    "id": "w15-bal-pit",
@@ -2837,11 +2938,18 @@
    "stakesWhy": "The Steelers (8-5) are a game behind Cincinnati in the AFC North and hold the AFC's No. 7 seed, a game ahead of New England. The Ravens (4-9), with Lamar Jackson on injured reserve, have lost eight straight and are close to elimination.",
    "headline": "An AFC North rivalry game, and Pittsburgh's quarterback situation is under a microscope after a 27-9 loss.",
    "three": [
-    "Pittsburgh lost 27-9 Monday night and is a game behind Cincinnati in the AFC North.",
+    "Final: Ravens 13, Steelers 13 after a scoreless overtime, the NFL's second tie this season.",
     "Mason Rudolph and Mike McCarthy are under fire after the offense failed to score a touchdown.",
     "Steelers-Ravens: one of the league's nastiest rivalries."
    ],
    "stories": [
+    {
+     "t": "Final: Ravens 13, Steelers 13 after a scoreless overtime, the NFL's second tie this season. The teams combined for 18 punts. Pittsburgh (8-5-1) holds an AFC wild-card spot; Baltimore ended an eight-game losing streak.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "The Steelers failed to score a touchdown for the first time in Mason Rudolph's three starts, and fans are questioning Mike McCarthy's play-calling.",
      "pts": 12,
@@ -3075,6 +3183,11 @@
    ],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "Steelers HC Mike McCarthy weighs in on DK Metcalf barking at Mason Rudolph",
      "source": "NFL.com",
      "url": "https://www.nfl.com/news/steelers-hc-mike-mccarthy-downplays-sideline-spat-between-dk-metcalf-mason-rudolph"
@@ -3163,9 +3276,15 @@
      "title": "Steelers call up two for Week 15, including K Michael Badgley",
      "source": "NFL Trade Rumors",
      "url": "https://nfltraderumors.co/steelers-call-up-two-for-week-15-including-k-michael-badgley/"
+    },
+    {
+     "title": "NFL playoff picture: What Steelers-Ravens tie means",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-steelers-ravens-214426519.html"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Ravens 13, Steelers 13 (tie after overtime)"
   },
   {
    "id": "w15-no-tb",
@@ -3182,11 +3301,18 @@
    "stakesWhy": "The Buccaneers (5-8) are two games behind Carolina in the NFC South with two games left against the Panthers. A Tampa Bay loss plus a Carolina win eliminates the Bucs and clinches the division for Carolina. The Saints (3-10) are eliminated.",
    "headline": "Tampa Bay's last real chance to stay in the NFC South race, with star running back Bucky Irving's future suddenly in question.",
    "three": [
-    "Tampa Bay (5-8) is two games behind Carolina in the NFC South.",
+    "Final: Saints 32, Buccaneers 20.",
     "The Saints (3-10) are out of the race.",
     "Bucky Irving, the NFL's fourth-leading rusher, is away from the team and says he is \"not a football player no more\"; Sean Tucker is expected to start."
    ],
    "stories": [
+    {
+     "t": "Final: Saints 32, Buccaneers 20. New Orleans scored 22 points in the third quarter after trailing 17-3 and forced five turnovers; Chase Young had an interception, a strip-sack and a fumble recovery. Tampa Bay (5-9) is eliminated.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bucky Irving, fourth in the NFL with 1,491 rushing yards, posted that he was \"closing a chapter\" after a sideline argument with his offensive coordinator, then said in a video that he is \"not a football player no more.\" Bowles says he never said Irving retired; Sean Tucker is on track to start.",
      "pts": 10,
@@ -3346,6 +3472,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Saints spoil Buccaneers' playoff hopes behind dominant third quarter, five takeaways",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/saints/onsi/saints-spoil-buccaneers-playoff-hopes-behind-dominant-third-quarter-five-takeaways"
+    },
+    {
      "title": "Buccaneers' Bucky Irving seems to confirm he's 'not a football player' after Todd Bowles declines to say RB is retired",
      "source": "Yardbarker",
      "url": "https://www.yardbarker.com/nfl/articles/buccaneers_bucky_irving_seems_to_confirm_hes_not_a_football_player_after_todd_bowles_declines_to_say_rb_is_retired/s1_13132_44726317"
@@ -3406,7 +3537,8 @@
      "url": "https://thepewterplank.com/buccaneers-final-injury-report-alex-anzalone-returns-good-news-on-tykee-smith"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Saints 32, Buccaneers 20"
   },
   {
    "id": "w15-atl-was",
@@ -3423,11 +3555,18 @@
    "stakesWhy": "The Commanders (6-6-1) are a game behind the Giants in the NFC East and hold the tiebreaker. The Falcons (3-10) are eliminated.",
    "headline": "Washington needs a win to stay on the edge of the wild-card race.",
    "three": [
-    "Washington (6-6-1) is hanging on at the edge of the wild-card race.",
+    "Final: Falcons 22, Commanders 21.",
     "Atlanta has been eliminated.",
     "Not much else on the line."
    ],
    "stories": [
+    {
+     "t": "Final: Falcons 22, Commanders 21. Andy Dalton hit Zachariah Branch for a 29-yard TD in the last minute and Atlanta converted the two-point try. Jayden Daniels threw 2 TDs and 2 interceptions; Washington (6-7-1) is all but out of the NFC East race.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Washington is clinging to wild-card hopes after beating Houston.",
      "pts": 6,
@@ -3598,6 +3737,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "NFL Week 15 Sunday winners and losers",
+     "source": "NBC New York",
+     "url": "https://www.nbcnewyork.com/news/sports/nfl/nfl-week-15-sunday-winners-losers-commanders-giants-panthers-texans-cowboys-rams/6586869/"
+    },
+    {
      "title": "Commanders vs. Falcons injury report: Key receiver, star guard deemed questionable",
      "source": "Hogs Haven",
      "url": "https://hogshaven.com/washington-commanders-injuries/463012/commanders-falcons-friday-injury-report-antonio-williams-sam-cosmi-brandon-aiyuk"
@@ -3663,7 +3807,8 @@
      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-confirms-brandon-aiyuk-wont-play-in-week-15-the-guy-is-working-his-ass-off"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Falcons 22, Commanders 21"
   },
   {
    "id": "w15-nyj-ari",
@@ -3867,7 +4012,7 @@
    "qAdj": 0,
    "stakes": 62,
    "draft": 0,
-   "stakesWhy": "The Broncos (10-3) lead the AFC West by a game over Kansas City and are a half-game behind Buffalo for the AFC's top seed. Denver clinches a playoff spot with a win and a Patriots loss or tie. The Raiders (5-8) can be eliminated.",
+   "stakesWhy": "The Broncos (10-3) lead the AFC West by a game over Kansas City and trail Buffalo (12-2), which won Saturday, by a game and a half for the AFC's top seed. Denver clinches a playoff spot with a win and a Patriots loss or tie. The Raiders (5-8) can be eliminated.",
    "headline": "Denver needs to keep its one-game lead in the AFC West, on the road against a division rival.",
    "three": [
     "Denver (10-3) leads Kansas City by one game in the AFC West.",
@@ -4013,6 +4158,12 @@
      "team": "DEN",
      "status": "Expected to play",
      "note": "Left tackle; missed Friday practice with an illness"
+    },
+    {
+     "name": "Brock Bowers",
+     "team": "LV",
+     "status": "Active",
+     "note": "Ankle; limited in practice, but Klint Kubiak said he would play more snaps than last week"
     }
    ],
    "coaches": [
@@ -4074,6 +4225,11 @@
      "title": "Broncos injury report: Jonathon Cooper's status in doubt for Raiders game",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/broncos-injury-report-jonathon-coopers-211746761.html"
+    },
+    {
+     "title": "Inactives watch: Gibbs, Burrow good to go, Lawrence out, Hockenson questionable",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
     }
    ],
    "film": false
@@ -4090,7 +4246,7 @@
    "qAdj": 0,
    "stakes": 64,
    "draft": 15,
-   "stakesWhy": "The Rams (7-6) are a game behind Seattle for the NFC's last wild-card spot. The Cowboys (5-8) are eliminated with a loss and a Giants win.",
+   "stakesWhy": "The Rams (7-6) are a game behind Seattle for the NFC's last wild-card spot. The Giants won Sunday, so the Cowboys (5-8) are eliminated with a loss. Weekend results raised the stakes for the Rams: Seattle and Sunday results raised the stakes for the Rams: Seattle (9-5) holds the NFC's last wild-card spot, and Green Bay won to reach 8-6.",
    "headline": "The Rams need it, and the Cowboys' defense has been leaking points. One of the higher projected totals of the week.",
    "three": [
     "The Rams (7-6) are a game out of the playoffs after losing to the 49ers.",
@@ -4252,7 +4408,7 @@
      "name": "Jake Ferguson",
      "team": "DAL",
      "status": "Questionable",
-     "note": "Knee/ankle; has missed four straight games"
+     "note": "Knee and ankle; limited all week in his first game back, so his snaps may be cut"
     },
     {
      "name": "Myles Garrett",
@@ -4352,6 +4508,11 @@
      "title": "Big picture: 10 Cowboys-Rams storylines",
      "source": "DallasCowboys.com",
      "url": "https://www.dallascowboys.com/news/big-picture-10-cowboys-rams-storylines"
+    },
+    {
+     "title": "Inactives watch: Gibbs, Burrow good to go, Lawrence out, Hockenson questionable",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
     }
    ],
    "film": false
@@ -4366,25 +4527,38 @@
    "line": 4.5,
    "total": 44.5,
    "qAdj": 0,
-   "stakes": 88,
+   "stakes": 92,
    "draft": 0,
-   "stakesWhy": "Both teams are 10-3, tied for second behind Chicago (11-2) in the NFC North. Minnesota clinches a playoff spot with a win; Detroit clinches with a win plus a Packers loss or tie.",
-   "headline": "The game of the week: two 10-3 division rivals on Sunday night, with the NFC North on the line and Jahmyr Gibbs back from his ankle injury.",
+   "stakesWhy": "Chicago lost at Buffalo, so the NFC North is wide open: the Bears are 11-3, and both of these teams are 10-3. A Minnesota win puts the Vikings in first place (they hold the tiebreaker over Chicago) and clinches a playoff spot. A Detroit win ties the Lions with Chicago; Detroit can't clinch tonight because Green Bay won.",
+   "headline": "The game of the week just got bigger: Chicago lost Saturday, so the winner tonight takes over or ties for first in the NFC North.",
    "three": [
-    "Both teams are 10-3 and a game behind Chicago in the NFC North.",
-    "Jahmyr Gibbs is cleared to return from the ankle sprain that cost him Week 14.",
-    "Minnesota is now expected to win by about 4 or 5, after Detroit was the early pick."
+    "Chicago lost Saturday, so the winner here grabs a share of first in the NFC North.",
+    "A Minnesota win clinches a playoff spot and puts the Vikings on top of the division.",
+    "Jahmyr Gibbs is active and back from his ankle sprain."
    ],
    "stories": [
     {
-     "t": "Two 10-3 rivals, both chasing Chicago in the NFC North. The loser is almost certainly a wild card.",
-     "pts": 14,
+     "t": "The Bears lost 34-28 at Buffalo, so a Vikings win puts Minnesota in first place in the NFC North (it beat Chicago in Week 2), and a Lions win ties Detroit with Chicago at 11-3. The loser is almost certainly a wild card.",
+     "pts": 16,
      "tags": [
       "race"
      ],
      "pos": [],
      "players": [
       "Justin Jefferson"
+     ]
+    },
+    {
+     "t": "Jahmyr Gibbs is good to go and says his ankle is at 90 to 95 percent. He leads the NFL with 1,879 yards from scrimmage and 19 total TDs despite missing last week.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jahmyr Gibbs"
      ]
     },
     {
@@ -4479,12 +4653,26 @@
      "players": [
       "Jahmyr Gibbs"
      ]
+    },
+    {
+     "t": "Justin Jefferson needs 79 receiving yards to pass Torry Holt for the most by any player in his first seven seasons.",
+     "pts": 4,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Justin Jefferson"
+     ]
     }
    ],
    "watch": [
     "How much Gibbs plays in his first game back from the ankle sprain.",
     "Justin Jefferson against Detroit's secondary.",
-    "The NFC North race: Chicago plays in Buffalo on Saturday, so both teams will know the stakes."
+    "The NFC North race: Chicago's loss means first place is on the table tonight."
    ],
    "players": [
     {
@@ -4497,7 +4685,7 @@
      "name": "Jahmyr Gibbs",
      "team": "DET",
      "pos": "RB",
-     "note": "Cleared to return from his ankle injury after missing Week 14"
+     "note": "Back from his ankle sprain; NFL-best 1,879 scrimmage yards"
     },
     {
      "name": "Amon-Ra St. Brown",
@@ -4521,7 +4709,7 @@
      "name": "Justin Jefferson",
      "team": "MIN",
      "pos": "WR",
-     "note": "929 receiving yards"
+     "note": "79 yards from passing Torry Holt for most in a player's first 7 seasons"
     },
     {
      "name": "Jordan Mason",
@@ -4534,14 +4722,20 @@
      "team": "MIN",
      "pos": "CB",
      "note": "Practicing again after missing four games"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "pos": "TE",
+     "note": "Questionable but expected to play; Detroit has allowed the most TD catches to tight ends"
     }
    ],
    "injuries": [
     {
      "name": "Jahmyr Gibbs",
      "team": "DET",
-     "status": "No designation",
-     "note": "Ankle; limited all week but cleared, and Dan Campbell expects him to play"
+     "status": "Active",
+     "note": "Ankle; cleared and good to go, says he feels 90 to 95 percent"
     },
     {
      "name": "Penei Sewell",
@@ -4583,7 +4777,7 @@
      "name": "T.J. Hockenson",
      "team": "MIN",
      "status": "Questionable",
-     "note": "Chest and illness; the only Viking with a game status"
+     "note": "Chest and illness; practiced Thursday and Friday, and Minnesota is optimistic he plays"
     },
     {
      "name": "Isaiah Rodgers",
@@ -4615,6 +4809,11 @@
     "Jefferson is a must-start in a likely close game."
    ],
    "reading": [
+    {
+     "title": "Bears' loss to Bills raises stakes for Lions vs. Vikings in NFC North title race",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/nfl/detroit-lions/bears-loss-to-bills-raises-stakes-for-lions-vs-vikings-in-nfc-north-title-race"
+    },
     {
      "title": "Lions, Vikings injury designations: Jahmyr Gibbs back, 2 RBs ruled out",
      "source": "Pride of Detroit",
@@ -4704,6 +4903,31 @@
      "title": "Lions sign veteran offensive lineman, elevate 2 players",
      "source": "Detroit Sports Nation",
      "url": "https://detroitsportsnation.com/detroit-lions-4-roster-moves-minnesota-vikings-week-15/ddrysdale/detroit-lions/12/19/2026/516500/"
+    },
+    {
+     "title": "Vikings can take NFC North lead with win over Lions after Bears lose to Bills",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/vikings-nfc-north-lead-win-110000381.html"
+    },
+    {
+     "title": "Lions RB Gibbs says ankle feels '90-95%,' trending toward return vs. Vikings",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50812796/lions-rb-jahmyr-gibbs-trending-return-vs-vikings"
+    },
+    {
+     "title": "Lions-Vikings clash kicks off a thrilling final stretch for the loaded NFC North",
+     "source": "WXYZ Detroit (AP)",
+     "url": "https://www.wxyz.com/sports/lions-vikings-clash-kicks-off-a-thrilling-final-stretch-for-the-loaded-nfc-north"
+    },
+    {
+     "title": "NFL expert picks: opinions divided on Week 15 Lions matchup",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/nfl-expert-picks-opinions-divided-week-15-lions-matchup"
+    },
+    {
+     "title": "Vikings can clinch an NFC playoff spot Sunday: here's how",
+     "source": "FOX 9 Minneapolis",
+     "url": "https://www.fox9.com/sports/vikings-can-clinch-nfc-playoff-spot-sunday-heres-how"
     }
    ],
    "film": true
@@ -4720,14 +4944,23 @@
    "qAdj": 5,
    "stakes": 72,
    "draft": 0,
-   "stakesWhy": "The Chiefs (9-4) are a game behind Denver in the AFC West. The Patriots (7-6) are a game out of the AFC's last wild-card spot, and a New England loss clinches the AFC East for Buffalo.",
+   "stakesWhy": "Buffalo clinched the AFC East Saturday, so New England is playing only for a wild card. After Sunday, Cleveland is 8-6 in the last wild-card spot and Pittsburgh is 8-5-1, so a Patriots win pulls them even with the Browns. Kansas City (9-4) is a game behind Denver in the AFC West, and a win would nearly lock up a playoff spot.",
    "headline": "A must-win for both: Tommy DeVito plans to play through a rib injury for New England, and Patrick Mahomes practiced fully on his sore hamstring.",
    "three": [
-    "New England (7-6) is clinging to the last AFC wild-card spot.",
+    "New England (7-6) can pull even with Cleveland (8-6) for the last AFC wild-card spot with a win.",
     "Drake Maye is out with a fractured fibula; backup Tommy DeVito plans to start despite a rib injury.",
     "Kansas City (9-4) needs it to keep pace with Denver."
    ],
    "stories": [
+    {
+     "t": "Sunday helped New England: Cleveland lost to the Giants and Pittsburgh tied Baltimore, so a Patriots win puts them level with the 8-6 Browns for the AFC's last wild-card spot. Buffalo's win Saturday ended New England's AFC East hopes. ESPN Analytics had the Patriots at 80% to make the playoffs with a win and 46% with a loss.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Drake Maye is out with a fractured right fibula and will watch from the sideline. Backup Tommy DeVito hurt his ribs against Minnesota but plans to start; rookie Behren Morton is next.",
      "pts": 14,
@@ -4826,6 +5059,19 @@
       "A.J. Brown",
       "TreVeyon Henderson"
      ]
+    },
+    {
+     "t": "Kenneth Walker III needs nine rushing yards for 1,000 this season, which would make him Kansas City's first 1,000-yard rusher since 2017.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Kenneth Walker III"
+     ]
     }
    ],
    "watch": [
@@ -4850,13 +5096,13 @@
      "name": "Kenneth Walker III",
      "team": "KC",
      "pos": "RB",
-     "note": "Chiefs' lead back"
+     "note": "9 rushing yards from 1,000 this season"
     },
     {
      "name": "George Karlaftis",
      "team": "KC",
      "pos": "DE",
-     "note": "10 sacks"
+     "note": "Leads the NFL in pressures; DeVito has been sacked 11 times since Week 12"
     },
     {
      "name": "Tommy DeVito",
@@ -4899,20 +5145,20 @@
     {
      "name": "Tommy DeVito",
      "team": "NE",
-     "status": "Expected to start",
-     "note": "Ribs; limited in practice this week and not seen throwing in the open part of Thursday practice"
+     "status": "Questionable",
+     "note": "Ribs/chest; limited all week but on track to start"
     },
     {
      "name": "Patrick Mahomes",
      "team": "KC",
-     "status": "Expected to play",
-     "note": "Left hamstring; says he expects no limitations Monday"
+     "status": "No designation",
+     "note": "Left hamstring; full practice and off the final injury report"
     },
     {
      "name": "TreVeyon Henderson",
      "team": "NE",
-     "status": "Returning",
-     "note": "Running back; got New England's final injured-reserve return spot, out since Week 7"
+     "status": "Questionable",
+     "note": "Illness; limited in practice after his return window opened"
     },
     {
      "name": "Harold Landry",
@@ -4931,6 +5177,18 @@
      "team": "NE",
      "status": "Out for regular season",
      "note": "The Patriots used their last injured-reserve return on TreVeyon Henderson, so Brown can't come back until the playoffs"
+    },
+    {
+     "name": "DeMario Douglas",
+     "team": "NE",
+     "status": "Questionable",
+     "note": "Ankle and hip"
+    },
+    {
+     "name": "L'Jarius Sneed",
+     "team": "KC",
+     "status": "Questionable",
+     "note": "Cornerback"
     }
    ],
    "coaches": [
@@ -4949,6 +5207,11 @@
     "Kelce is back to being a weekly start."
    ],
    "reading": [
+    {
+     "title": "Five things to watch on Monday: Patriots vs. Chiefs",
+     "source": "Chiefs.com",
+     "url": "https://www.chiefs.com/news/five-things-to-watch-on-monday-patriots-vs-chiefs"
+    },
     {
      "title": "With Drake Maye watching from the Patriots sideline, Tommy DeVito set to start against Chiefs",
      "source": "Boston Globe",
@@ -5043,6 +5306,21 @@
      "title": "Tommy DeVito practices, limitedly, while prepping to start again vs. Chiefs",
      "source": "Boston Globe",
      "url": "https://www.bostonglobe.com/2026/12/17/sports/patriots-practice-tommy-devito/"
+    },
+    {
+     "title": "Patriots' Chiefs matchup could dramatically shift playoff odds",
+     "source": "Yahoo Sports (NESN)",
+     "url": "https://sports.yahoo.com/nfl/articles/patriots-chiefs-matchup-could-dramatically-185737241.html"
+    },
+    {
+     "title": "Chiefs are facing a must-win game against the Patriots on Monday Night Football",
+     "source": "Arrowhead Addict",
+     "url": "https://arrowheadaddict.com/chiefs-are-facing-must-win-game-against-patriots-monday-night-football"
+    },
+    {
+     "title": "Inactives watch: Gibbs, Burrow good to go, Lawrence out, Hockenson questionable",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
     }
    ],
    "film": true

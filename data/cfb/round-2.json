@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Saturday, Dec 19, 2026, 5:10 PM",
+ "updated": "Sunday, Dec 20, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -851,6 +851,16 @@
    "draft": 0,
    "stories": [
     {
+     "t": "Final: Texas 44, Boise State 18. Arch Manning threw for 248 yards and three touchdowns, all to Ryan Wingo. Boise State lost starting QB Maddux Madsen to an injury in the second quarter. Texas plays No. 4 Wake Forest in the Rose Bowl on Jan. 1.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Arch Manning",
+      "Ryan Wingo"
+     ]
+    },
+    {
      "t": "Texas is about a 21-point favorite, the biggest first-round line in the 12-team playoff era.",
      "pts": 6,
      "tags": [],
@@ -897,7 +907,7 @@
      ]
     }
    ],
-   "headline": "Arch Manning and Texas are heavy favorites, but Boise State has made a habit of ruining big programs' plans.",
+   "headline": "Texas rolled, 44-18: Arch Manning threw three touchdown passes to Ryan Wingo, and the Longhorns head to the Rose Bowl.",
    "stakesWhy": "Win or go home. The winner plays No. 4 Wake Forest in the Rose Bowl quarterfinal on New Year's Day.",
    "watch": [
     "Whether Boise State can run the ball and keep it close into the second half.",
@@ -971,6 +981,11 @@
    ],
    "reading": [
     {
+     "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/manning-wingo-power-5-texas-12-boise-state-139067296"
+    },
+    {
      "title": "Game Day Guide: Boise State faces No. 5 Texas in College Football Playoff",
      "source": "KTVB",
      "url": "https://sports.yahoo.com/college-football/articles/game-day-guide-boise-state-014815501.html"
@@ -1024,6 +1039,16 @@
      "title": "3 reasons Boise State could cover against Texas in the first round of the CFP",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/college-football/articles/3-reasons-boise-state-could-213043930.html"
+    },
+    {
+     "title": "Texas football grades: How Longhorns fared in CFP win over Boise State",
+     "source": "Austin American-Statesman",
+     "url": "https://www.statesman.com/sports/longhorns/mens-basketball/article/texas-football-cfp-arch-manning-22580057.php"
+    },
+    {
+     "title": "Texas Longhorns roll to big win over Boise State in first round of CFP",
+     "source": "Houston Chronicle",
+     "url": "https://www.houstonchronicle.com/sports/college/longhorns/article/texas-boise-state-playoff-game-updates-recap-22539835.php"
     }
    ],
    "injuries": [
@@ -1057,7 +1082,8 @@
      "status": "Available",
      "note": "Running back; no injury designation"
     }
-   ]
+   ],
+   "final": "Texas 44, Boise State 18"
   },
   {
    "id": "c2-ttu-mia",
@@ -1071,6 +1097,16 @@
    "stakes": 88,
    "draft": 0,
    "stories": [
+    {
+     "t": "Final: Miami 35, Texas Tech 33 in double overtime. Tommy Castellanos played under the court order, but his late interception to JJ Dunnigan set up Miami's tying field goal at the end of regulation. Darian Mensah won it in the second overtime with a 3-yard TD pass to Cooper Barkate and a two-point pass to Malachi Toney; Texas Tech's tying two-point try failed. Miami plays No. 2 Utah in the Fiesta Bowl on Dec. 30.",
+     "pts": 0,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Darian Mensah",
+      "Tommy Castellanos"
+     ]
+    },
     {
      "t": "Eligibility fight: a Lubbock judge granted Tommy Castellanos a temporary restraining order Thursday night, blocking the NCAA from declaring him ineligible. The CFP says he can play without a forfeit while the order stands. On Friday the NCAA asked a Texas appeals court in Amarillo to freeze the order before kickoff, by 1 p.m. ET Saturday.",
      "pts": 12,
@@ -1156,7 +1192,7 @@
      "players": []
     }
    ],
-   "headline": "A Heisman finalist at quarterback for Miami, and a Texas Tech quarterback who won a court order to play, with the NCAA racing to overturn it before kickoff.",
+   "headline": "An instant classic: Miami survived Texas Tech 35-33 in double overtime after Tommy Castellanos played under a court order.",
    "stakesWhy": "Win or go home. The winner plays No. 2 Utah in the Fiesta Bowl quarterfinal on Dec. 30.",
    "watch": [
     "Mensah's big-play passing.",
@@ -1253,6 +1289,11 @@
    ],
    "reading": [
     {
+     "title": "Miami 35-33 Texas Tech (Dec 19, 2026) Game Recap",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/recap?gameId=401874298"
+    },
+    {
      "title": "NCAA files emergency appeal to keep QB Thomas Castellanos off field vs. Miami",
      "source": "ESPN",
      "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
@@ -1331,6 +1372,21 @@
      "title": "Texas Tech QB Castellanos files lawsuit asking court to restore eligibility",
      "source": "AP (via ABC News)",
      "url": "https://abcnews.com/Sports/wireStory/texas-tech-qb-castellanos-files-lawsuit-court-restore-139014078"
+    },
+    {
+     "title": "Miami outlasts Texas Tech in double overtime, advancing to face Utah in the Fiesta Bowl",
+     "source": "The Salt Lake Tribune (AP)",
+     "url": "https://www.sltrib.com/sports/2026/12/19/miami-outlasts-texas-tech-double/"
+    },
+    {
+     "title": "Miami outlasts Texas Tech 35-33 in wild 2OT win",
+     "source": "The Miami Hurricane",
+     "url": "https://themiamihurricane.com/2026/12/20/miami-outlasts-texas-tech-35-33-in-wild-2ot-win/"
+    },
+    {
+     "title": "No. 10 Red Raiders fall to No. 7 Miami in 2OT classic",
+     "source": "Texas Tech Athletics",
+     "url": "https://texastech.com/news/2026/12/19/football-no-10-red-raiders-fall-to-no-7-miami-in-2ot-classic"
     }
    ],
    "total": 64.5,
@@ -1347,7 +1403,8 @@
      "status": "Available",
      "note": "Tight end; full go after missing the regular season"
     }
-   ]
+   ],
+   "final": "Miami 35, Texas Tech 33 (2OT)"
   },
   {
    "id": "c2-myrtlebeac",
@@ -1382,7 +1439,13 @@
    "line": 4.5,
    "fav": "APPALACHIA",
    "total": 52.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "App State heading to the Myrtle Beach Bowl on December 21st",
+     "source": "WBTV",
+     "url": "https://www.wbtv.com/2026/12/07/app-state-heading-myrtle-beach-bowl-december-21st/"
+    }
+   ]
   },
   {
    "id": "c2-famousidah",
@@ -1417,7 +1480,13 @@
    "line": 7.5,
    "fav": "TEXASSTATE",
    "total": 55.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Texas State faces Western Michigan Dec. 21 in Boise's 30th Famous Idaho Potato Bowl",
+     "source": "Idaho News 6",
+     "url": "https://idahonews.com/sports/college-sports/texas-state-faces-western-michigan-dec-21-in-boises-30th-famous-idaho-potato-bowl"
+    }
+   ]
   },
   {
    "id": "c2-puertorico",

@@ -3,7 +3,7 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Saturday, Dec 19, 2026, 5:10 PM",
+ "updated": "Sunday, Dec 20, 2026, 5:10 PM",
  "status": "projected",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -98,7 +98,7 @@
   },
   {
    "id": "c4-fiesta",
-   "away": "W-TTUMIA",
+   "away": "MIA",
    "home": "UTAH",
    "kickoff": "2026-12-30T19:30:00-05:00",
    "tv": "TNT/truTV",
@@ -122,14 +122,21 @@
      ]
     },
     {
-     "t": "Utah's opponent is the winner of Texas Tech vs. Miami.",
-     "pts": 4,
-     "tags": [],
-     "pos": [],
-     "players": []
+     "t": "Miami (12-2) arrives after a 35-33 double-overtime win over Texas Tech, with Heisman finalist Darian Mensah, the nation's passing leader, at quarterback.",
+     "pts": 10,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Darian Mensah"
+     ]
     }
    ],
-   "headline": "Unbeaten Utah and Heisman finalist Devon Dampier enter the playoff.",
+   "headline": "Unbeaten Utah and Devon Dampier against Miami and Darian Mensah: two Heisman finalists at quarterback.",
    "stakesWhy": "Win and you're in the semifinals. Utah is 13-0.",
    "watch": [],
    "qAdj": 0,
@@ -140,7 +147,14 @@
     "lat": 33.5276,
     "lon": -112.2626
    },
-   "film": true
+   "film": true,
+   "reading": [
+    {
+     "title": "Miami outlasts Texas Tech in double overtime, advancing to face Utah in the Fiesta Bowl",
+     "source": "The Salt Lake Tribune (AP)",
+     "url": "https://www.sltrib.com/sports/2026/12/19/miami-outlasts-texas-tech-double/"
+    }
+   ]
   },
   {
    "id": "c4-reliaquest",
@@ -331,7 +345,7 @@
      "players": []
     },
     {
-     "t": "Iowa (11-2) arrives after a 25-24 upset at Tennessee, won on Hank Brown's fumble recovery in the end zone.",
+     "t": "Iowa (12-2) arrives after a 25-24 upset at Tennessee, won on Hank Brown's fumble recovery in the end zone.",
      "pts": 8,
      "tags": [
       "drama"
@@ -406,7 +420,7 @@
   },
   {
    "id": "c4-rose",
-   "away": "W-BSUTEX",
+   "away": "TEX",
    "home": "WAKE",
    "kickoff": "2027-01-01T20:00:00-05:00",
    "tv": "ESPN",
@@ -440,9 +454,24 @@
      "players": [
       "Gio Lopez"
      ]
+    },
+    {
+     "t": "Texas (11-3) arrives after a 44-18 rout of Boise State in which Arch Manning threw three touchdown passes to Ryan Wingo.",
+     "pts": 10,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Arch Manning",
+      "Ryan Wingo"
+     ]
     }
    ],
-   "headline": "The Cinderella story of the season, Wake Forest, in the Rose Bowl.",
+   "headline": "Cinderella Wake Forest meets Arch Manning and Texas in the Rose Bowl.",
    "stakesWhy": "Win and you're in the semifinals.",
    "watch": [],
    "qAdj": 0,
@@ -453,7 +482,14 @@
     "lat": 34.1613,
     "lon": -118.1676
    },
-   "film": true
+   "film": true,
+   "reading": [
+    {
+     "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/manning-wingo-power-5-texas-12-boise-state-139067296"
+    }
+   ]
   },
   {
    "id": "c4-citrusbowl",
