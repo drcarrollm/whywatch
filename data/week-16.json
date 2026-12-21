@@ -38,7 +38,7 @@
     }
    ],
    "headline": "Two struggling teams. The loser moves up the draft order.",
-   "stakesWhy": "Texans (5-9) at Eagles (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Texans (5-9) at Eagles (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -97,7 +97,7 @@
     }
    ],
    "headline": "The NFL's oldest rivalry on Christmas Day.",
-   "stakesWhy": "Packers (8-6) at Bears (11-3). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Packers (8-6) at Bears (11-3). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -146,7 +146,7 @@
     }
    ],
    "headline": "The last leg of Buffalo's brutal three-game stretch, against a Denver team fighting for the AFC West.",
-   "stakesWhy": "Bills (12-2) at Broncos (10-3). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Bills (12-2) at Broncos (11-3). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -155,10 +155,10 @@
    "home": "SEA",
    "kickoff": "2026-12-25T20:15:00-05:00",
    "tv": "",
-   "stakes": 65,
+   "stakes": 69,
    "draft": 0,
    "fav": "SEA",
-   "line": 3.0,
+   "line": 2.5,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
@@ -186,6 +186,15 @@
      "players": []
     },
     {
+     "t": "Both teams are in the playoff race.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
      "t": "A Christmas Day game.",
      "pts": 8,
      "tags": [
@@ -195,8 +204,8 @@
      "players": []
     }
    ],
-   "headline": "A Christmas Day game.",
-   "stakesWhy": "Rams (7-6) at Seahawks (9-5). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "headline": "Both teams are in the playoff race.",
+   "stakesWhy": "Rams (8-6) at Seahawks (9-5). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -234,7 +243,7 @@
     }
    ],
    "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Buccaneers (5-9) at Falcons (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Buccaneers (5-9) at Falcons (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -262,7 +271,7 @@
     }
    ],
    "headline": "A must-win for the contender against a team that's out of it.",
-   "stakesWhy": "Bengals (9-5) at Colts (4-10). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Bengals (9-5) at Colts (4-10). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -290,7 +299,7 @@
     }
    ],
    "headline": "Two struggling teams. The loser moves up the draft order.",
-   "stakesWhy": "Chargers (2-12) at Dolphins (1-13). Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Chargers (2-12) at Dolphins (1-13). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -302,13 +311,13 @@
    "stakes": 51,
    "draft": 0,
    "fav": "MIN",
-   "line": 6.0,
+   "line": 5.0,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
    "stories": [],
    "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Commanders (6-7-1) at Vikings (10-3). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Commanders (6-7-1) at Vikings (10-4). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -320,7 +329,7 @@
    "stakes": 19,
    "draft": 50,
    "fav": "NO",
-   "line": 1.0,
+   "line": 1.5,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
@@ -336,7 +345,7 @@
     }
    ],
    "headline": "Two struggling teams. The loser moves up the draft order.",
-   "stakesWhy": "Cardinals (4-9) at Saints (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Cardinals (4-10) at Saints (4-10). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -348,7 +357,7 @@
    "stakes": 38,
    "draft": 30,
    "fav": "NE",
-   "line": 2.0,
+   "line": 1.0,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
@@ -365,7 +374,7 @@
     }
    ],
    "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Patriots (7-6) at Jets (4-9). Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Patriots (7-6) at Jets (5-9). Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -393,7 +402,7 @@
     }
    ],
    "headline": "Both teams are in the playoff race.",
-   "stakesWhy": "Panthers (8-6) at Steelers (8-5-1). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Panthers (8-6) at Steelers (8-5-1). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -431,7 +440,7 @@
     }
    ],
    "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Browns (8-6) at Ravens (4-9-1). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Browns (8-6) at Ravens (4-9-1). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -443,13 +452,23 @@
    "stakes": 19,
    "draft": 50,
    "fav": "LV",
-   "line": 4.0,
+   "line": 3.5,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Titans (3-11) at Raiders (5-8). Draft position is at stake for the team with the worse record. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stories": [
+    {
+     "t": "Two struggling teams. The loser moves up the draft order.",
+     "pts": 6,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Two struggling teams. The loser moves up the draft order.",
+   "stakesWhy": "Titans (3-11) at Raiders (5-9). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -477,7 +496,7 @@
     }
    ],
    "headline": "Both teams are in the playoff race.",
-   "stakesWhy": "49ers (13-1) at Chiefs (9-4). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "49ers (13-1) at Chiefs (9-4). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -486,10 +505,10 @@
    "home": "DAL",
    "kickoff": "2026-12-27T20:20:00-05:00",
    "tv": "NBC / Peacock",
-   "stakes": 41,
-   "draft": 0,
+   "stakes": 40,
+   "draft": 30,
    "fav": "JAX",
-   "line": 3.5,
+   "line": 4.0,
    "total": 44,
    "qAdj": 0,
    "lineEst": true,
@@ -512,7 +531,7 @@
     }
    ],
    "headline": "A must-win for the contender against a team that's out of it.",
-   "stakesWhy": "Jaguars (10-4) at Cowboys (5-8). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Jaguars (10-4) at Cowboys (5-9). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   },
   {
@@ -547,10 +566,10 @@
     }
    ],
    "headline": "Both teams are in the playoff race.",
-   "stakesWhy": "Giants (8-5-1) at Lions (10-3). At least one team is in the playoff race right now. Estimated from the standings as of Sunday, Dec 20, 2026, 5:10 PM; this will change as the season plays out.",
+   "stakesWhy": "Giants (8-5-1) at Lions (11-3). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 21, 2026, 5:10 PM; this will change as the season plays out.",
    "watch": []
   }
  ],
- "asof": "Sunday, Dec 20, 2026, 5:10 PM",
+ "asof": "Monday, Dec 21, 2026, 5:10 PM",
  "teamsFrom": 15
 }

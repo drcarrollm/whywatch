@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Sunday, Dec 20, 2026, 5:10 PM",
+ "updated": "Monday, Dec 21, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -1419,6 +1419,18 @@
    "draft": 0,
    "stories": [
     {
+     "t": "Final: App State 45, Middle Tennessee 10. Jaquari Lewis ran for 3 TDs, Chris Lofton caught a 52-yard TD, and the Mountaineers' 504 yards were a program bowl record. App State finishes 8-5.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": [
+      "Jaquari Lewis",
+      "Chris Lofton"
+     ]
+    },
+    {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
      "tags": [
@@ -1441,11 +1453,22 @@
    "total": 52.5,
    "reading": [
     {
+     "title": "Appalachian State uses two 52-yard touchdowns to beat Middle Tennessee 45-10 in Myrtle Beach Bowl",
+     "source": "AP (via Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/appalachian-state-uses-2-52-194818489.html"
+    },
+    {
+     "title": "Middle Tennessee falls to App State in Myrtle Beach Bowl",
+     "source": "GoBlueRaiders.com",
+     "url": "https://goblueraiders.com/news/2026/12/21/football-middle-tennessee-falls-to-app-state-in-myrtle-beach-bowl"
+    },
+    {
      "title": "App State heading to the Myrtle Beach Bowl on December 21st",
      "source": "WBTV",
      "url": "https://www.wbtv.com/2026/12/07/app-state-heading-myrtle-beach-bowl-december-21st/"
     }
-   ]
+   ],
+   "final": "App State 45, Middle Tennessee 10"
   },
   {
    "id": "c2-famousidah",
@@ -1530,7 +1553,18 @@
    "line": 2.5,
    "fav": "MIAMIOHIO",
    "total": 55.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Delaware football heads to the Puerto Rico Bowl",
+     "source": "UDaily (University of Delaware)",
+     "url": "https://udel.edu/udaily/2026/december/delaware-football-puerto-rico-bowl/"
+    },
+    {
+     "title": "Miami to face Delaware in Puerto Rico Bowl",
+     "source": "Local 12 (Cincinnati)",
+     "url": "https://local12.com/sports/college-sports/miami-to-face-delaware-in-puerto-rico-bowl"
+    }
+   ]
   },
   {
    "id": "c2-curebowl",
@@ -1565,7 +1599,18 @@
    "line": 6.5,
    "fav": "GEORGIASOU",
    "total": 52.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Georgia Southern head to Orlando for the StaffDNA Cure Bowl",
+     "source": "WTOC (Savannah)",
+     "url": "https://www.wtoc.com/2026/12/06/georgia-southern-head-orlando-staffdna-cure-bowl/"
+    },
+    {
+     "title": "Sun Belt champion Georgia Southern selected for Cure Bowl",
+     "source": "WSB-TV (Atlanta)",
+     "url": "https://www.wsbtv.com/news/local/sun-belt-champion-georgia-southern-selected-cure-bowl/JBF5TBREEZGIZB6RLIXBVIZZHQ/"
+    }
+   ]
   },
   {
    "id": "c2-independen",
@@ -1589,6 +1634,32 @@
      "players": []
     },
     {
+     "t": "Washington's Demond Williams Jr. faces Arizona State true freshman Jake Fette, who started the final five games. Arizona State is without its top two receivers: Reed Harris (1,300-plus yards) declared for the NFL draft and Omarion Miller won't play. Washington expects no opt-outs.",
+     "pts": 5,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Demond Williams Jr.",
+      "Jake Fette"
+     ]
+    },
+    {
+     "t": "Arizona State fired offensive coordinator Marcus Arroyo and hired Sean Brophy from Oklahoma State; Kenny Dillingham says play-calling will be shared for the bowl.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
      "tags": [
@@ -1601,7 +1672,7 @@
    "headline": "No. 22 Washington closes its season.",
    "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
+    "Arizona State's offense without its top two receivers and with a new coordinator.",
     "Young players getting a head start on next season.",
     "Coaches using the extra practices to try new things."
    ],
@@ -1619,6 +1690,16 @@
      "title": "UW to face former Pac-12 rival Arizona State in the Independence Bowl",
      "source": "FOX 13 Seattle",
      "url": "https://www.fox13seattle.com/sports/uw-arizona-state-independence-bowl"
+    },
+    {
+     "title": "Independence Bowl preview: Washington and Arizona State",
+     "source": "Last Word on Sports",
+     "url": "https://lastwordonsports.com/collegefootball/2026/12/19/independence-bowl-preview-2/"
+    },
+    {
+     "title": "Arizona State vs. Washington prediction: Independence Bowl",
+     "source": "College Football News",
+     "url": "https://collegefootballnews.com/college-football/arizona-state-vs-washington-prediction-independence-bowl-2026"
     }
    ]
   },

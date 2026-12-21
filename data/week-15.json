@@ -2,7 +2,7 @@
  "week": "Week 15",
  "n": 15,
  "dates": "Dec 17 to Dec 21, 2026",
- "updated": "Sunday, Dec 20, 2026, 5:10 PM",
+ "updated": "Monday, Dec 21, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "teams": {
@@ -29,7 +29,7 @@
    "short": "Jets",
    "conf": "AFC",
    "div": "AFC East",
-   "w": 4,
+   "w": 5,
    "l": 9,
    "t": 0
   },
@@ -119,7 +119,7 @@
    "short": "Broncos",
    "conf": "AFC",
    "div": "AFC West",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "t": 0
   },
@@ -138,7 +138,7 @@
    "conf": "AFC",
    "div": "AFC West",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "LAC": {
@@ -174,7 +174,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 5,
-   "l": 8,
+   "l": 9,
    "t": 0
   },
   "PHI": {
@@ -200,7 +200,7 @@
    "short": "Lions",
    "conf": "NFC",
    "div": "NFC North",
-   "w": 10,
+   "w": 11,
    "l": 3,
    "t": 0
   },
@@ -210,7 +210,7 @@
    "conf": "NFC",
    "div": "NFC North",
    "w": 10,
-   "l": 3,
+   "l": 4,
    "t": 0
   },
   "GB": {
@@ -272,7 +272,7 @@
    "short": "Rams",
    "conf": "NFC",
    "div": "NFC West",
-   "w": 7,
+   "w": 8,
    "l": 6,
    "t": 0
   },
@@ -291,7 +291,7 @@
    "conf": "NFC",
    "div": "NFC West",
    "w": 4,
-   "l": 9,
+   "l": 10,
    "t": 0
   }
  },
@@ -3827,9 +3827,40 @@
    "three": [
     "Arizona is eliminated and the Jets are one loss from it.",
     "Kedon Slovis starts again for Arizona; rookie Carson Beck is the backup.",
-    "Easy to skip unless you follow either team."
+    "Final: Jets 35, Cardinals 14, the Jets' highest-scoring game of the season. Geno Smith threw 2 TDs and David Bailey reached 13 sacks."
    ],
    "stories": [
+    {
+     "t": "Final: Jets 35, Cardinals 14. Geno Smith threw for 261 yards and 2 TDs, rookie Cade Klubnik threw his first NFL TD pass, and Jason Sanders set the Jets' single-season field-goal record. Kedon Slovis left early in the third quarter after a hard hit; Carson Beck threw 2 TDs in relief.",
+     "pts": 10,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Geno Smith",
+      "Kedon Slovis",
+      "Carson Beck"
+     ]
+    },
+    {
+     "t": "David Bailey's half-sack gave him 13, joining Julius Peppers and Reggie White as the only players with 13 sacks in their first 13 NFL games. Trey McBride reached 102 catches, the first tight end with 100 in three straight seasons.",
+     "pts": 7,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "LB",
+      "TE"
+     ],
+     "players": [
+      "David Bailey",
+      "Trey McBride"
+     ]
+    },
     {
      "t": "A draft-order game between two 4-9 teams.",
      "pts": 6,
@@ -3902,13 +3933,13 @@
      "name": "Carson Beck",
      "team": "ARI",
      "pos": "QB",
-     "note": "Backup this week (back)"
+     "note": "2 TD passes in relief"
     },
     {
      "name": "Kedon Slovis",
      "team": "ARI",
      "pos": "QB",
-     "note": "Named the starter for a second straight game"
+     "note": "Knocked out early in the third quarter"
     },
     {
      "name": "Tyler Allgeier",
@@ -3926,7 +3957,7 @@
      "name": "David Bailey",
      "team": "NYJ",
      "pos": "LB",
-     "note": "Rookie; 12.5 sacks, nearing the rookie record"
+     "note": "Rookie; 13 sacks in his first 13 games"
     }
    ],
    "injuries": [
@@ -3947,6 +3978,16 @@
    "matchups": [],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Geno Smith throws 2 TDs and Jets top Cardinals 35-14 in their highest-scoring game of the season",
+     "source": "CBS New York (AP)",
+     "url": "https://www.cbsnews.com/newyork/news/geno-smith-throws-2-tds-jets-top-cardinals-35-14-in-their-highest-scoring-game-of-the-season/"
+    },
+    {
+     "title": "Jets vs Cardinals: Jets destroy Cardinals in most dominant performance of the season",
+     "source": "Gang Green Nation",
+     "url": "https://www.ganggreennation.com/new-york-jets-scores-results/99653/jets-vs-cardinals-jets-destroy-cardinals-in-most-dominant-performance-of-the-season"
+    },
     {
      "title": "Cardinals to again start Kedon Slovis at QB, with Carson Beck as his backup",
      "source": "ESPN",
@@ -3998,7 +4039,8 @@
      "url": "https://raisingzona.com/cardinals-jets-week-15-watch-injury-news-storylines-prediction"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Jets 35, Cardinals 14"
   },
   {
    "id": "w15-den-lv",
@@ -4017,9 +4059,38 @@
    "three": [
     "Denver (10-3) leads Kansas City by one game in the AFC West.",
     "Division road games are tricky, even against a 5-8 team; Denver is expected to win by about 6 or 7.",
-    "Buffalo comes to Denver on Christmas next week."
+    "Final: Broncos 31, Raiders 30. Bo Nix hit Troy Franklin for the winning TD with 40 seconds left; Buffalo comes to Denver on Christmas."
    ],
    "stories": [
+    {
+     "t": "Final: Broncos 31, Raiders 30. Down 30-24, Bo Nix threw a 14-yard TD to Troy Franklin with 40 seconds left, and Riley Moss intercepted Fernando Mendoza to seal it. Nix: 30 of 42, 326 yards, 2 TDs, 2 INTs. It was his 15th career fourth-quarter comeback, and Denver extended its NFL record to 18 straight one-score regular-season games.",
+     "pts": 10,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Bo Nix",
+      "Troy Franklin",
+      "Riley Moss"
+     ]
+    },
+    {
+     "t": "Rookie Fernando Mendoza went 17 of 24 for 224 yards and 2 TDs and ran 56 yards for a TD that put Las Vegas ahead 27-24 in the third quarter.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Fernando Mendoza"
+     ]
+    },
     {
      "t": "Denver leads the AFC West by a game with Kansas City chasing.",
      "pts": 9,
@@ -4095,7 +4166,7 @@
      "name": "Bo Nix",
      "team": "DEN",
      "pos": "QB",
-     "note": "First 300-yard game of the season at the Jets"
+     "note": "Winning TD pass with 40 seconds left at Las Vegas"
     },
     {
      "name": "Jonah Coleman",
@@ -4113,7 +4184,7 @@
      "name": "Fernando Mendoza",
      "team": "LV",
      "pos": "QB",
-     "note": "Rookie, No. 1 overall pick"
+     "note": "Rookie; 2 TD passes and a 56-yard TD run vs. Denver"
     },
     {
      "name": "Ashton Jeanty",
@@ -4177,6 +4248,21 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Bo Nix does it again, leads Broncos to 31-30 comeback win over Raiders",
+     "source": "Denver Gazette",
+     "url": "https://www.denvergazette.com/2026/12/20/bo-nix-does-it-again-leads-broncos-to-31-30-comeback-win-over-raiders/"
+    },
+    {
+     "title": "Nix, Broncos beat Raiders on late TD: box score, stats, highlights",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25547649-nix-broncos-beat-raiders-late-td-box-score-stats-highlights-mendoza-jeanty-top-players"
+    },
+    {
+     "title": "Mendoza flashes promise, mistakes in Broncos' win",
+     "source": "Denver Gazette",
+     "url": "https://denvergazette.com/2026/12/20/mendoza-broncos-raiders-moss"
+    },
+    {
      "title": "Raiders injury news: 2 key offensive players out of practice",
      "source": "Silver and Black Pride",
      "url": "https://www.silverandblackpride.com/las-vegas-raiders-news/149118/raiders-injury-news-jack-bech-spencer-burford-conciussion-protocol"
@@ -4232,7 +4318,8 @@
      "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Broncos 31, Raiders 30"
   },
   {
    "id": "w15-dal-lar",
@@ -4251,9 +4338,40 @@
    "three": [
     "The Rams (7-6) are a game out of the playoffs after losing to the 49ers.",
     "Dallas (5-8) is nearly eliminated.",
-    "Stafford's elbow is the story; the Rams are expected to win by about 3 or 4."
+    "Final: Rams 30, Cowboys 23. Blake Corum ran for 149 yards, the Rams moved to 8-6, and Dallas is eliminated."
    ],
    "stories": [
+    {
+     "t": "Final: Rams 30, Cowboys 23. Blake Corum ran 27 times for 149 yards and a TD, and Matthew Stafford, playing through his elbow sprain, went 24 of 28 for 180 yards and 2 TDs. The Rams (8-6) stay a game behind Seattle (9-5) for the NFC's last wild-card spot.",
+     "pts": 10,
+     "tags": [
+      "stars",
+      "race"
+     ],
+     "pos": [
+      "RB",
+      "QB"
+     ],
+     "players": [
+      "Blake Corum",
+      "Matthew Stafford"
+     ]
+    },
+    {
+     "t": "Dallas (5-9) is eliminated, missing the playoffs for a third straight season. Dak Prescott ran for 3 TDs, tying his career high, but threw for only 181 yards. Brian Schottenheimer's future is now a question.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Dak Prescott",
+      "Brian Schottenheimer"
+     ]
+    },
     {
      "t": "The Rams lost to the 49ers and are a game behind Seattle for the last wild-card spot.",
      "pts": 10,
@@ -4352,7 +4470,7 @@
      "name": "Blake Corum",
      "team": "LAR",
      "pos": "RB",
-     "note": "5.6 yards a carry"
+     "note": "149 rushing yards and a TD vs. Dallas"
     },
     {
      "name": "Kyren Williams",
@@ -4364,7 +4482,7 @@
      "name": "Dak Prescott",
      "team": "DAL",
      "pos": "QB",
-     "note": "28 TD, 9 INT"
+     "note": "3 rushing TDs in the loss"
     },
     {
      "name": "CeeDee Lamb",
@@ -4439,6 +4557,26 @@
    "matchups": [],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Rams move to 8-6 and eliminate Cowboys with 30-23 win",
+     "source": "NBC Sports (ProFootballTalk)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-move-to-8-6-and-eliminate-cowboys-with-30-23-win"
+    },
+    {
+     "title": "Game Recap: Playoff hopes end with 30-23 loss",
+     "source": "DallasCowboys.com",
+     "url": "https://www.dallascowboys.com/news/game-recap-playoff-hopes-end-with-30-23-loss"
+    },
+    {
+     "title": "Full coverage: Cowboys see playoff hopes fade with loss to Rams",
+     "source": "Dallas Morning News",
+     "url": "https://www.dallasnews.com/sports/cowboys/article/full-coverage-dallas-cowboys-travel-los-angeles-22587861.php"
+    },
+    {
+     "title": "Rams eliminate Cowboys from playoff race with 30-23 victory",
+     "source": "CBS Los Angeles (AP)",
+     "url": "https://www.cbsnews.com/losangeles/news/rams-eliminate-cowboys-playoff-race-30-23/"
+    },
     {
      "title": "Cowboys Injuries: Only one Dallas player does not practice on Wednesday",
      "source": "Blogging The Boys",
@@ -4515,7 +4653,8 @@
      "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Rams 30, Cowboys 23"
   },
   {
    "id": "w15-det-min",
@@ -4530,13 +4669,45 @@
    "stakes": 92,
    "draft": 0,
    "stakesWhy": "Chicago lost at Buffalo, so the NFC North is wide open: the Bears are 11-3, and both of these teams are 10-3. A Minnesota win puts the Vikings in first place (they hold the tiebreaker over Chicago) and clinches a playoff spot. A Detroit win ties the Lions with Chicago; Detroit can't clinch tonight because Green Bay won.",
-   "headline": "The game of the week just got bigger: Chicago lost Saturday, so the winner tonight takes over or ties for first in the NFC North.",
+   "headline": "Final: Lions 27, Vikings 24. Detroit's defense sacked Kirk Cousins seven times and the Lions pulled even with Chicago at 11-3.",
    "three": [
     "Chicago lost Saturday, so the winner here grabs a share of first in the NFC North.",
     "A Minnesota win clinches a playoff spot and puts the Vikings on top of the division.",
-    "Jahmyr Gibbs is active and back from his ankle sprain."
+    "Final: Lions 27, Vikings 24. Jahmyr Gibbs ran for 133 yards and 2 TDs, and Detroit sacked Kirk Cousins seven times."
    ],
    "stories": [
+    {
+     "t": "Final: Lions 27, Vikings 24. Jahmyr Gibbs, back from his ankle sprain, ran 26 times for 133 yards, including a 57-yard TD. D.J. Reed returned an interception 32 yards for a TD, and Andre Cisco picked off Cousins to end it. Detroit (11-3) ties Chicago, which holds the head-to-head tiebreaker for now; Minnesota falls to 10-4.",
+     "pts": 10,
+     "tags": [
+      "race",
+      "stars"
+     ],
+     "pos": [
+      "RB",
+      "QB"
+     ],
+     "players": [
+      "Jahmyr Gibbs",
+      "Kirk Cousins"
+     ]
+    },
+    {
+     "t": "Detroit sacked Cousins seven times and leads the NFL with 52 sacks. Cousins threw 3 TDs but 2 interceptions. Amon-Ra St. Brown left with a rib injury in the second quarter and did not return.",
+     "pts": 8,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Kirk Cousins",
+      "Amon-Ra St. Brown"
+     ]
+    },
     {
      "t": "The Bears lost 34-28 at Buffalo, so a Vikings win puts Minnesota in first place in the NFC North (it beat Chicago in Week 2), and a Lions win ties Detroit with Chicago at 11-3. The loser is almost certainly a wild card.",
      "pts": 16,
@@ -4685,13 +4856,13 @@
      "name": "Jahmyr Gibbs",
      "team": "DET",
      "pos": "RB",
-     "note": "Back from his ankle sprain; NFL-best 1,879 scrimmage yards"
+     "note": "133 rushing yards and 2 TDs in his return"
     },
     {
      "name": "Amon-Ra St. Brown",
      "team": "DET",
      "pos": "WR",
-     "note": "1,091 receiving yards"
+     "note": "Left with a rib injury"
     },
     {
      "name": "Jameson Williams",
@@ -4703,7 +4874,7 @@
      "name": "Kirk Cousins",
      "team": "MIN",
      "pos": "QB",
-     "note": "3 turnovers in last week's 10-9 win"
+     "note": "Sacked 7 times; 3 TDs, 2 INTs"
     },
     {
      "name": "Justin Jefferson",
@@ -4731,6 +4902,12 @@
     }
    ],
    "injuries": [
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "status": "Left game",
+     "note": "Ribs; hurt in the second quarter, did not return"
+    },
     {
      "name": "Jahmyr Gibbs",
      "team": "DET",
@@ -4809,6 +4986,31 @@
     "Jefferson is a must-start in a likely close game."
    ],
    "reading": [
+    {
+     "title": "Takeaways as Lions outlast Vikings 27-24 on Sunday Night Football",
+     "source": "NBC Sports",
+     "url": "https://www.nbcbayarea.com/news/sports/nfl/lions-vikings-score-cousins-goff/4193808/"
+    },
+    {
+     "title": "Vikings see NFC North chances evaporate in loss to Lions",
+     "source": "Daily Norseman",
+     "url": "https://www.dailynorseman.com/minnesota-vikings-scores-results/103153/detroit-lions-minnesota-vikings-final-score-game-recap-sunday-night-football"
+    },
+    {
+     "title": "Lions, Vikings recap and highlights: Detroit's defense comes up huge",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/186002/detroit-lions-minnesota-vikings-live-score-updates-highlights-injury-news"
+    },
+    {
+     "title": "Vikings squander another chance to seize control of NFC North with loss to Lions",
+     "source": "Star Tribune",
+     "url": "https://www.startribune.com/minnesota-vikings-detroit-lions-score-week-15-nfl-playoff-picture-nfc-north-standings-kirk-cousins/601942834"
+    },
+    {
+     "title": "Week 15 recap: Lions at Vikings",
+     "source": "DetroitLions.com",
+     "url": "https://www.detroitlions.com/news/recap-lions-at-vikings-goff-gibbs-reed"
+    },
     {
      "title": "Bears' loss to Bills raises stakes for Lions vs. Vikings in NFC North title race",
      "source": "Athlon Sports",
@@ -4930,7 +5132,8 @@
      "url": "https://www.fox9.com/sports/vikings-can-clinch-nfc-playoff-spot-sunday-heres-how"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Lions 27, Vikings 24"
   },
   {
    "id": "w15-ne-kc",
@@ -4940,16 +5143,16 @@
    "tv": "ESPN / ABC",
    "fav": "KC",
    "line": 10.5,
-   "total": 38.5,
+   "total": 37,
    "qAdj": 5,
-   "stakes": 72,
+   "stakes": 74,
    "draft": 0,
-   "stakesWhy": "Buffalo clinched the AFC East Saturday, so New England is playing only for a wild card. After Sunday, Cleveland is 8-6 in the last wild-card spot and Pittsburgh is 8-5-1, so a Patriots win pulls them even with the Browns. Kansas City (9-4) is a game behind Denver in the AFC West, and a win would nearly lock up a playoff spot.",
+   "stakesWhy": "Buffalo clinched the AFC East, so New England (7-6) is playing for a wild card: Cleveland is 8-6 in the last spot and Pittsburgh is 8-5-1, so a Patriots win pulls them even with the Browns. Denver won Sunday, so a Patriots loss or tie also clinches a playoff spot for the Broncos. Kansas City (9-4) is now a game and a half behind Denver (11-3) in the AFC West; a win gets the Chiefs back within one.",
    "headline": "A must-win for both: Tommy DeVito plans to play through a rib injury for New England, and Patrick Mahomes practiced fully on his sore hamstring.",
    "three": [
     "New England (7-6) can pull even with Cleveland (8-6) for the last AFC wild-card spot with a win.",
     "Drake Maye is out with a fractured fibula; backup Tommy DeVito plans to start despite a rib injury.",
-    "Kansas City (9-4) needs it to keep pace with Denver."
+    "Kansas City (9-4) needs it: Denver won Sunday and leads the AFC West by a game and a half."
    ],
    "stories": [
     {
@@ -4977,8 +5180,17 @@
      ]
     },
     {
-     "t": "Kansas City lost 30-20 at Cincinnati and is a game behind Denver in the AFC West.",
-     "pts": 9,
+     "t": "Denver won 31-30 at Las Vegas Sunday, so the Broncos (11-3) lead Kansas City by a game and a half and clinch a playoff spot tonight if the Patriots lose or tie.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Kansas City lost 30-20 at Cincinnati, its second loss in three games.",
+     "pts": 6,
      "tags": [
       "race"
      ],
@@ -5072,6 +5284,13 @@
      "players": [
       "Kenneth Walker III"
      ]
+    },
+    {
+     "t": "Points are expected to be scarce: the projected total has dropped from about 39 to 37 during the week, among the lowest of the season.",
+     "pts": 3,
+     "tags": [],
+     "pos": [],
+     "players": []
     }
    ],
    "watch": [
@@ -5200,13 +5419,24 @@
    ],
    "matchups": [
     "Chiefs pass rush vs. a Patriots offensive line protecting a backup or third-string QB.",
-    "Kelce vs. New England's linebackers."
+    "Kelce vs. New England's linebackers.",
+    "Chiefs cornerbacks in more man coverage under Steve Spagnuolo against DeVito, who has seen more man and single-high looks in recent weeks."
    ],
    "fantasy": [
     "Avoid New England passing-game players.",
     "Kelce is back to being a weekly start."
    ],
    "reading": [
+    {
+     "title": "Patriots QB Tommy DeVito (ribs) questionable for MNF",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50828840/patriots-qb-tommy-devito-ribs-questionable-mnf"
+    },
+    {
+     "title": "Kingdom Keys: 3 keys to a Chiefs victory against the Patriots",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-analysis/219803/kingdom-keys-3-keys-chiefs-victory-against-patriots"
+    },
     {
      "title": "Five things to watch on Monday: Patriots vs. Chiefs",
      "source": "Chiefs.com",
@@ -5321,6 +5551,21 @@
      "title": "Inactives watch: Gibbs, Burrow good to go, Lawrence out, Hockenson questionable",
      "source": "ESPN",
      "url": "https://www.espn.co.uk/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active"
+    },
+    {
+     "title": "Patriots and Chiefs understand the playoff stakes when they meet Monday night at Arrowhead",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/patriots-and-chiefs-understand-the-playoff-stakes-when-they-meet-monday-night-at-arrowhead-stadium,750582"
+    },
+    {
+     "title": "Patriots gameplan: the formula for an upset in Kansas City",
+     "source": "Patriots.com",
+     "url": "https://www.patriots.com/news/patriots-gameplan-what-s-the-formula-for-a-patriots-upset-vs-the-chiefs-in-kansas-city-on-monday-night-football"
+    },
+    {
+     "title": "NFL standings, playoff picture and bracket scenarios after Week 15",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25547661-nfl-standings-2026-results-playoff-picture-and-bracket-scenarios-after-week-15"
     }
    ],
    "film": true
