@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Monday, Dec 21, 2026, 5:10 PM",
+ "updated": "Tuesday, Dec 22, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -464,7 +464,7 @@
      "url": "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/"
     },
     {
-     "title": "Will BYU’s offense be back to full strength Friday against Indiana in CFP first-round game?",
+     "title": "Will BYU\u2019s offense be back to full strength Friday against Indiana in CFP first-round game?",
      "source": "Deseret News",
      "url": "https://www.deseret.com/sports/2026/12/16/byu-cougars-coordinators-indiana-cfp-season-success-offense-defense-keys-game/"
     },
@@ -1509,7 +1509,8 @@
      "source": "Idaho News 6",
      "url": "https://idahonews.com/sports/college-sports/texas-state-faces-western-michigan-dec-21-in-boises-30th-famous-idaho-potato-bowl"
     }
-   ]
+   ],
+   "final": "Texas State 65, Western Michigan 17"
   },
   {
    "id": "c2-puertorico",
@@ -1564,7 +1565,8 @@
      "source": "Local 12 (Cincinnati)",
      "url": "https://local12.com/sports/college-sports/miami-to-face-delaware-in-puerto-rico-bowl"
     }
-   ]
+   ],
+   "final": "Miami (Ohio) 28, Delaware 9"
   },
   {
    "id": "c2-curebowl",

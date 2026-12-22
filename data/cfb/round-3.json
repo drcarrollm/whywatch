@@ -3,8 +3,8 @@
  "week": "Holiday bowls",
  "n": 3,
  "dates": "Dec 26 to 29",
- "updated": "Saturday, Dec 12, 2026",
- "status": "projected",
+ "updated": "Tuesday, Dec 22, 2026, 5:10 PM",
+ "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
  "games": [
@@ -17,9 +17,39 @@
    "site": "",
    "title": "Pinstripe Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 14,
    "draft": 0,
    "stories": [
+    {
+     "t": "Virginia has won three straight, capped by a 37-13 rout of Virginia Tech, with four defensive touchdowns in that stretch. A win would set a program record for wins over two seasons.",
+     "pts": 5,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Northwestern quarterback Aidan Chiles hasn't played since Oct. 31; Nicco Marchiol starts. Offensive coordinator Chip Kelly left for Oregon, so QB coach Jerry Neuheisel calls plays for the first time.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Nicco Marchiol"
+     ]
+    },
+    {
+     "t": "Both teams have only six giveaways all season, the fewest in FBS.",
+     "pts": 3,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -30,18 +60,129 @@
      "players": []
     }
    ],
-   "headline": "Pinstripe Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "Two 7-5 teams in Yankee Stadium. Virginia is chasing a program record; Northwestern is on its backup quarterback and a first-time play-caller.",
+   "stakesWhy": "A bowl game: Virginia (7-5) vs. Northwestern (7-5). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Virginia's run game behind an offensive line with five All-ACC players.",
+    "Marchiol and a first-time play-caller.",
+    "Yankee Stadium in late December: watch the weather."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 2.5,
    "fav": "NORTHWESTE",
-   "total": 50,
-   "lineEst": true
+   "total": 43.5,
+   "three": [
+    "Virginia and Northwestern, both 7-5, meet for the first time, at Yankee Stadium.",
+    "Northwestern starts backup QB Nicco Marchiol, and its play-caller is new after Chip Kelly left for Oregon.",
+    "Northwestern is expected to win by about 2 or 3 in a low-scoring game."
+   ],
+   "venue": {
+    "name": "Yankee Stadium",
+    "city": "Bronx, NY",
+    "roof": "open",
+    "lat": 40.8296,
+    "lon": -73.9262
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Beau Pribula",
+     "team": "VIRGINIA",
+     "pos": "QB",
+     "note": "Veteran QB behind an OL with five All-ACC players, two AP second-team All-Americans."
+    },
+    {
+     "name": "Griffin Wilde",
+     "team": "NORTHWESTE",
+     "pos": "WR",
+     "note": "59 catches, 956 yds, 6 TD; second-team All-Big Ten."
+    },
+    {
+     "name": "Caleb Komolafe",
+     "team": "NORTHWESTE",
+     "pos": "RB",
+     "note": "933 rushing yds, 6 TD."
+    },
+    {
+     "name": "Nicco Marchiol",
+     "team": "NORTHWESTE",
+     "pos": "QB",
+     "note": "Expected starter in place of injured Aidan Chiles."
+    },
+    {
+     "name": "Justin Ross",
+     "team": "VIRGINIA",
+     "pos": "CB",
+     "note": "6-2 corner who became a starter after Omillio Agard's injury; likely draws Wilde."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Aidan Chiles",
+     "team": "NORTHWESTE",
+     "status": "Out (expected)",
+     "note": "Undisclosed upper-body injury since Oct. 31."
+    },
+    {
+     "name": "Keke Adams",
+     "team": "VIRGINIA",
+     "status": "Out",
+     "note": "Safety entering transfer portal; won't play."
+    },
+    {
+     "name": "Noah Vaughn",
+     "team": "VIRGINIA",
+     "status": "Out",
+     "note": "RB in transfer portal (Action Network/Yahoo tracker, Dec 14)."
+    },
+    {
+     "name": "Omillio Agard",
+     "team": "VIRGINIA",
+     "status": "Out",
+     "note": "CB, torn ACL (Week 5)."
+    },
+    {
+     "name": "Maddox Marcellus",
+     "team": "VIRGINIA",
+     "status": "Out",
+     "note": "LB, out for year."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tony Elliott",
+     "team": "VIRGINIA",
+     "note": "Chasing an eighth win and a two-year program wins record."
+    },
+    {
+     "name": "David Braun",
+     "team": "NORTHWESTE",
+     "note": "Seven-plus wins in three of his first four seasons; OC Jerry Neuheisel calling plays for first time after Chip Kelly left for Oregon."
+    }
+   ],
+   "matchups": [
+    "Virginia's OL and run game (200+ rush ypg in win streak) vs a Northwestern run defense allowing 151.9 ypg.",
+    "Virginia CB Justin Ross vs Northwestern WR Griffin Wilde.",
+    "UVA DC John Rudzinski vs first-time play-caller Jerry Neuheisel and backup QB Marchiol."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Inside Virginia and Northwestern's Cordial Warfare Ahead of the Pinstripe Bowl",
+     "source": "Virginia Cavaliers On SI",
+     "url": "https://www.si.com/college/virginia/inside-virginia-and-northwestern-s-cordial-warfare-ahead-of-the-pinstripe-bowl-01m9x3vthzpt"
+    },
+    {
+     "title": "Five matchups Virginia needs to win against Northwestern in the Pinstripe Bowl",
+     "source": "Virginia Cavaliers On SI (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/five-matchups-virginia-needs-win-212333912.html"
+    },
+    {
+     "title": "Notebook: Virginia's approach to opt-outs, roster retention, chasing history and preparing for Northwestern",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/virginia/longformarticle/pinstripe-bowl-notebook-virginias-approach-to-opt-outs-roster-retention-chasing-history-and-preparing-for-northwestern-294117284/"
+    }
+   ]
   },
   {
    "id": "c3-fenwaybowl",
@@ -52,9 +193,53 @@
    "site": "",
    "title": "Fenway Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 14,
    "draft": 0,
    "stories": [
+    {
+     "t": "Pitt started 5-0, then went 1-6 after quarterback Mason Heintschel tore his ACL. Coach Pat Narduzzi says 'anyone could start' between Holden Geriner and freshman Corey Dailey.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Holden Geriner"
+     ]
+    },
+    {
+     "t": "Billy Napier's first James Madison team started 7-0 and scores 41.2 points a game; it beat Coastal Carolina 66-10 in its finale.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "JC Evans"
+     ]
+    },
+    {
+     "t": "Pitt is missing seven transfer-portal entrants plus players preparing for the draft.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "A football game at Fenway Park.",
+     "pts": 3,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -65,18 +250,133 @@
      "players": []
     }
    ],
-   "headline": "Fenway Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "Football at Fenway Park: high-scoring James Madison against a Pitt team so short-handed it hasn't named a quarterback.",
+   "stakesWhy": "A bowl game: James Madison (9-3) vs. Pitt (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Who plays quarterback for Pitt.",
+    "James Madison's offense against a reshuffled defense.",
+    "The novelty of football at Fenway."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "PITT",
-   "total": 50,
-   "lineEst": true
+   "line": 3.5,
+   "fav": "JAMESMADIS",
+   "total": 51.5,
+   "three": [
+    "James Madison (9-3) averages 41 points a game.",
+    "Pitt (6-6) has lost seven players to the transfer portal and hasn't named a starting quarterback.",
+    "James Madison is expected to win by about 3 or 4."
+   ],
+   "venue": {
+    "name": "Fenway Park",
+    "city": "Boston, MA",
+    "roof": "open",
+    "lat": 42.3467,
+    "lon": -71.0972
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "JC Evans",
+     "team": "JAMESMADIS",
+     "pos": "QB",
+     "note": "4 TD passes in the 66-10 finale over Coastal Carolina."
+    },
+    {
+     "name": "George Pettaway",
+     "team": "JAMESMADIS",
+     "pos": "RB",
+     "note": "824 rush yds, 8 TD; missed time after Week 8."
+    },
+    {
+     "name": "Cataurus Hicks",
+     "team": "PITT",
+     "pos": "WR",
+     "note": "39 catches, 760 yds, 6 TD; now a starter after Yates' portal exit."
+    },
+    {
+     "name": "Damon Ferguson Jr.",
+     "team": "PITT",
+     "pos": "RB",
+     "note": "Freshman All-American, listed starter."
+    },
+    {
+     "name": "Holden Geriner",
+     "team": "PITT",
+     "pos": "QB",
+     "note": "Fifth-year, top of depth chart."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Mason Heintschel",
+     "team": "PITT",
+     "status": "Out",
+     "note": "Torn ACL Oct. 2."
+    },
+    {
+     "name": "Ryan Baer",
+     "team": "PITT",
+     "status": "Out",
+     "note": "RT, preparing for Senior Bowl."
+    },
+    {
+     "name": "Bryce Yates",
+     "team": "PITT",
+     "status": "Out",
+     "note": "WR, transfer portal."
+    },
+    {
+     "name": "DJ Fox",
+     "team": "JAMESMADIS",
+     "status": "Out",
+     "note": "LT, season-ending injury Week 11."
+    },
+    {
+     "name": "Michael Scott",
+     "team": "JAMESMADIS",
+     "status": "Out",
+     "note": "WR, transfer portal."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Billy Napier",
+     "team": "JAMESMADIS",
+     "note": "First season; ex-Florida and Louisiana coach."
+    },
+    {
+     "name": "Pat Narduzzi",
+     "team": "PITT",
+     "note": "Promoted LB coach Joe Bowen to DC after Cory Sanders left for Arkansas."
+    }
+   ],
+   "matchups": [
+    "JMU's 41 ppg offense vs a depleted, reshuffled Pitt defense.",
+    "Pitt's QB carousel (Geriner/Dailey) vs JMU defense; JMU +3 turnover margin vs Pitt -2."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Fenway Park to host Fenway Bowl between Pittsburgh and James Madison",
+     "source": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/06/sports/fenway-bowl-pittsburgh-james-madison/"
+    },
+    {
+     "title": "Pitt Makes Numerous Depth Chart Changes Before Fenway Bowl",
+     "source": "Pittsburgh Panthers On SI",
+     "url": "https://www.si.com/college/pittsburgh/football/pitt-panthers-make-numerous-depth-chart-changes-fenway-bowl"
+    },
+    {
+     "title": "JMU football looks to regain rhythm ahead of Fenway Bowl",
+     "source": "Daily News-Record",
+     "url": "https://www.dnronline.com/sports/level/college/james_madison_university/jmu-football-looks-to-regain-rhythm-ahead-of-fenway-bowl/article_18854d47-a660-5df2-b511-6751002f2c20.html"
+    },
+    {
+     "title": "Mutual respect between Billy Napier, Pat Narduzzi ahead of Fenway Bowl matchup",
+     "source": "Northern Virginia Daily",
+     "url": "https://www.nvdaily.com/nvdaily/mutual-respect-between-billy-napier-pat-narduzzi-ahead-of-fenway-bowl-matchup/article_ac64bd60-12f5-5b15-9775-628f82f72503.html"
+    }
+   ]
   },
   {
    "id": "c3-dukesmayob",
@@ -87,9 +387,58 @@
    "site": "",
    "title": "Duke's Mayo Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 16,
    "draft": 0,
    "stories": [
+    {
+     "t": "Bill Belichick's first bowl as a college coach. North Carolina has lost five straight bowls, and offensive coordinator Bobby Petrino just left to coach UTEP.",
+     "pts": 8,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Bill Belichick"
+     ]
+    },
+    {
+     "t": "Illinois' quarterback Katin Houser re-fractured his hand and the backup is transferring; Bret Bielema has hinted at 'guest quarterbacks.' Top receiver Collin Dixon (14 TDs) opted out.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Dane Eisenmenger"
+     ]
+    },
+    {
+     "t": "North Carolina freshman Travis Burgess has thrown for 300-plus yards in each of his last two starts.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Travis Burgess"
+     ]
+    },
+    {
+     "t": "And the winning coach gets a mayonnaise bath.",
+     "pts": 3,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -100,18 +449,134 @@
      "players": []
     }
    ],
-   "headline": "Duke's Mayo Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "Bill Belichick's first college bowl game, against an Illinois team that may not know its quarterback until kickoff.",
+   "stakesWhy": "A bowl game: Illinois (6-6) vs. North Carolina (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Belichick on a college bowl sideline.",
+    "Who plays quarterback for Illinois.",
+    "The postgame mayo bath."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 6.5,
    "fav": "NORTHCAROL",
-   "total": 50,
-   "lineEst": true
+   "total": 47.5,
+   "three": [
+    "Bill Belichick coaches his first college bowl game.",
+    "Illinois is missing its starting quarterback and its best receiver.",
+    "North Carolina is expected to win by about 6 or 7."
+   ],
+   "venue": {
+    "name": "Bank of America Stadium",
+    "city": "Charlotte, NC",
+    "roof": "open",
+    "lat": 35.2258,
+    "lon": -80.8528
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Travis Burgess",
+     "team": "NORTHCAROL",
+     "pos": "QB",
+     "note": "Freshman; 300+ passing yds in each of his last two starts, took job from Billy Edwards Jr."
+    },
+    {
+     "name": "Jordan Shipp",
+     "team": "NORTHCAROL",
+     "pos": "WR",
+     "note": "74 catches, 1,010 yds; says he will play."
+    },
+    {
+     "name": "Derek McDonald",
+     "team": "NORTHCAROL",
+     "pos": "LB",
+     "note": "113 tackles; says he will play."
+    },
+    {
+     "name": "Aidan Laughery",
+     "team": "ILLINOIS",
+     "pos": "RB",
+     "note": "Team-high 769 rush yds."
+    },
+    {
+     "name": "Dane Eisenmenger",
+     "team": "ILLINOIS",
+     "pos": "QB",
+     "note": "Possible starter after playing well in relief vs Northwestern."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Katin Houser",
+     "team": "ILLINOIS",
+     "status": "Out",
+     "note": "QB, small hand fracture (2,449 yds, 20 TD)."
+    },
+    {
+     "name": "Collin Dixon",
+     "team": "ILLINOIS",
+     "status": "Opt-out",
+     "note": "WR, NFL Draft."
+    },
+    {
+     "name": "Matthew Bailey",
+     "team": "ILLINOIS",
+     "status": "Opt-out",
+     "note": "S, NFL Draft."
+    },
+    {
+     "name": "Xavier Scott",
+     "team": "ILLINOIS",
+     "status": "Opt-out",
+     "note": "CB, NFL Draft / foot."
+    },
+    {
+     "name": "Jelani Thurman",
+     "team": "NORTHCAROL",
+     "status": "Questionable",
+     "note": "TE, late-season injury; possible opt-out (51-610-8)."
+    },
+    {
+     "name": "Melkart Abou Jaoude",
+     "team": "NORTHCAROL",
+     "status": "Questionable",
+     "note": "DE, injury, possible opt-out."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Bill Belichick",
+     "team": "NORTHCAROL",
+     "note": "First bowl as a college head coach; lost OC Bobby Petrino to UTEP."
+    },
+    {
+     "name": "Bret Bielema",
+     "team": "ILLINOIS",
+     "note": "Sixth season; won bowls the last two years."
+    }
+   ],
+   "matchups": [
+    "Illinois' patchwork QB room vs UNC's defense led by McDonald and DT Xavier Lewis.",
+    "Burgess-to-Shipp vs an Illinois secondary missing Scott and Bailey."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "North Carolina vs. Illinois: Duke's Mayo Bowl Time, TV, Matchup Details",
+     "source": "NCFootballNews",
+     "url": "https://ncfootballnews.com/north-carolina-football-vs-illinois-dukes-mayo-bowl-charlotte-2026/"
+    },
+    {
+     "title": "UNC To Play in Duke's Mayo Bowl vs. Illinois: Quick Preview",
+     "source": "North Carolina Tar Heels On SI",
+     "url": "https://www.si.com/college/unc/tar-heels-play-duke-mayo-bowl-illinois-quick-preview"
+    },
+    {
+     "title": "Bret Bielema needs to work magic, as Illinois football enters North Carolina game without key players",
+     "source": "Illini Now / Writing Illini",
+     "url": "https://writingillini.com/bret-bielema-needs-to-work-magic-as-illinois-football-enters-north-carolina-game-without-key-players"
+    }
+   ]
   },
   {
    "id": "c3-68ventures",
@@ -122,9 +587,42 @@
    "site": "",
    "title": "68 Ventures Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 10,
    "draft": 0,
    "stories": [
+    {
+     "t": "Central Michigan's starting quarterback entered the transfer portal and its backup is hurt, so Marcus Beamon likely starts. The Chippewas are 6-0 when they run for 200 yards.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Marcus Beamon"
+     ]
+    },
+    {
+     "t": "Marshall fired its offensive coordinator midseason; it's Tony Gibson's first bowl as head coach.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "First meeting since 2002.",
+     "pts": 2,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -135,18 +633,128 @@
      "players": []
     }
    ],
-   "headline": "68 Ventures Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "Marshall's first bowl in three years against a Central Michigan team down to a quarterback with 17 career passes.",
+   "stakesWhy": "A bowl game: Marshall (7-5) vs. Central Michigan (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Central Michigan's run game with an inexperienced quarterback.",
+    "Marshall QB Carlos Del Rio-Wilson's legs.",
+    "A good one to have on in the background."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "CENTRALMIC",
-   "total": 50,
-   "lineEst": true
+   "line": 3.5,
+   "fav": "MARSHALL",
+   "total": 46.5,
+   "three": [
+    "Marshall (7-5) plays its first bowl since 2023.",
+    "Central Michigan (6-6) is likely starting Marcus Beamon, who has 17 career passes.",
+    "Marshall is expected to win by about 3 or 4."
+   ],
+   "venue": {
+    "name": "Hancock Whitney Stadium",
+    "city": "Mobile, AL",
+    "roof": "open",
+    "lat": 30.6966,
+    "lon": -88.1746
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Carlos Del Rio-Wilson",
+     "team": "MARSHALL",
+     "pos": "QB",
+     "note": "1,495 pass yds, 9 TD, 5 INT; also runs."
+    },
+    {
+     "name": "Xayvion Turner-Bradshaw",
+     "team": "MARSHALL",
+     "pos": "WR",
+     "note": "36 catches, 483 yds, 5 TD."
+    },
+    {
+     "name": "Caleb Clark-Glover",
+     "team": "MARSHALL",
+     "pos": "S",
+     "note": "Team-high 93 tackles."
+    },
+    {
+     "name": "Marcus Beamon",
+     "team": "CENTRALMIC",
+     "pos": "QB",
+     "note": "Expected starter with 75 pass yds this season."
+    },
+    {
+     "name": "Mayson Hitchens",
+     "team": "CENTRALMIC",
+     "pos": "LB",
+     "note": "Team-high 87 tackles."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Jadyn Glasser",
+     "team": "CENTRALMIC",
+     "status": "Out",
+     "note": "Starting QB, transfer portal."
+    },
+    {
+     "name": "Angel Flores",
+     "team": "CENTRALMIC",
+     "status": "Out",
+     "note": "QB, season-ending injury Week 7."
+    },
+    {
+     "name": "Langston Lewis",
+     "team": "CENTRALMIC",
+     "status": "Out",
+     "note": "WR, season-ending injury."
+    },
+    {
+     "name": "Nasir Williams",
+     "team": "CENTRALMIC",
+     "status": "Out",
+     "note": "WR, transfer portal."
+    },
+    {
+     "name": "Adrian Norton",
+     "team": "MARSHALL",
+     "status": "Out",
+     "note": "WR, injured Week 12."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tony Gibson",
+     "team": "MARSHALL",
+     "note": "First bowl as Marshall head coach; fired OC midseason, Gunter Brewer ran offense late."
+    },
+    {
+     "name": "Matt Drinkall",
+     "team": "CENTRALMIC",
+     "note": "Second season; back-to-back bowls."
+    }
+   ],
+   "matchups": [
+    "CMU's ground game (27th in rushing) vs a Marshall run D allowing ~5 ypc.",
+    "Beamon's inexperience vs Marshall pass rush led by Kenyatta Hardge."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Marshall football: Herd expects core to participate in 68 Ventures Bowl",
+     "source": "Charleston Gazette-Mail",
+     "url": "https://www.wvgazettemail.com/sports/marshall_university/marshall-football-herd-expects-core-to-participate-in-68-ventures-bowl/article_18b7e7f5-b6f7-4259-a433-772070cfcc6b.html"
+    },
+    {
+     "title": "Central Michigan football bowl bound for Mobile",
+     "source": "Central Michigan Life",
+     "url": "https://www.cm-life.com/article/2026/12/d_cmubowlgame26-sports_120626"
+    },
+    {
+     "title": "Herd ramping up for 68 Ventures Bowl",
+     "source": "The Herald-Dispatch",
+     "url": "https://www.herald-dispatch.com/sports/marshall_sports/marshall-football-herd-to-ramp-back-up-for-68-ventures-bowl/article_aa1f42d8-1597-4eb2-9421-68e6aa9496df.html"
+    }
+   ]
   },
   {
    "id": "c3-cactusbowl",
@@ -161,6 +769,45 @@
    "draft": 0,
    "stories": [
     {
+     "t": "P.J. Fleck is unbeaten in bowl games at Minnesota, but quarterback Drake Lindsey entered the portal and senior Max Shikenjanski likely starts. Fleck fired his offensive coordinator in November.",
+     "pts": 6,
+     "tags": [
+      "drama",
+      "history"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Scott Frost's first bowl in his second stint at UCF. He and Fleck met four times when Frost coached Nebraska.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Alonza Barnett III starts for UCF; receiver Josh Derry has 947 yards and 9 TDs.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Alonza Barnett III",
+      "Josh Derry"
+     ]
+    },
+    {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
      "tags": [
@@ -170,18 +817,133 @@
      "players": []
     }
    ],
-   "headline": "Cactus Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "P.J. Fleck's perfect bowl record at Minnesota is on the line with a backup quarterback, against Scott Frost's UCF.",
+   "stakesWhy": "A bowl game: Minnesota (6-6) vs. UCF (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Minnesota's backup quarterback.",
+    "Josh Derry against Minnesota's secondary.",
+    "Whether Fleck's bowl streak survives."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 3.5,
    "fav": "UCF",
-   "total": 50,
-   "lineEst": true
+   "total": 41.5,
+   "three": [
+    "P.J. Fleck has never lost a bowl game at Minnesota.",
+    "Minnesota's starting quarterback entered the transfer portal.",
+    "UCF is expected to win by about 3 or 4 in a low-scoring game."
+   ],
+   "venue": {
+    "name": "Mountain America Stadium",
+    "city": "Tempe, AZ",
+    "roof": "open",
+    "lat": 33.4264,
+    "lon": -111.9325
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Alonza Barnett III",
+     "team": "UCF",
+     "pos": "QB",
+     "note": "Named starter; team-high 1,354 pass yds."
+    },
+    {
+     "name": "Josh Derry",
+     "team": "UCF",
+     "pos": "WR",
+     "note": "947 yds, 9 TD; potential portal entrant."
+    },
+    {
+     "name": "Duke Watson",
+     "team": "UCF",
+     "pos": "RB",
+     "note": "717 rush yds."
+    },
+    {
+     "name": "Javon Tracy",
+     "team": "MINNESOTA",
+     "pos": "WR",
+     "note": "62 catches, 593 yds."
+    },
+    {
+     "name": "TJ Bush Jr.",
+     "team": "MINNESOTA",
+     "pos": "DL",
+     "note": "Team-high 6 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Drake Lindsey",
+     "team": "MINNESOTA",
+     "status": "Out",
+     "note": "QB, transfer portal."
+    },
+    {
+     "name": "John Nestor",
+     "team": "MINNESOTA",
+     "status": "Possible opt-out",
+     "note": "CB, declared for NFL Draft."
+    },
+    {
+     "name": "Greg Johnson",
+     "team": "MINNESOTA",
+     "status": "Possible opt-out",
+     "note": "C/G, declared for NFL Draft."
+    },
+    {
+     "name": "Antione Jackson",
+     "team": "UCF",
+     "status": "Out",
+     "note": "CB, transfer portal."
+    },
+    {
+     "name": "Tackett Curtis",
+     "team": "UCF",
+     "status": "Questionable",
+     "note": "LB, team tackles leader, missed finale."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "P.J. Fleck",
+     "team": "MINNESOTA",
+     "note": "Unbeaten in bowls at Minnesota; searching for new OC."
+    },
+    {
+     "name": "Scott Frost",
+     "team": "UCF",
+     "note": "Back at UCF (won 2017 'national title' there); first bowl of second stint."
+    }
+   ],
+   "matchups": [
+    "Minnesota's backup QB vs UCF defense.",
+    "Barnett/Derry vs Minnesota secondary possibly missing CB John Nestor."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "P.J. Fleck's perfect bowl record to be tested in Cactus Bowl with roster in flux",
+     "source": "Star Tribune",
+     "url": "https://www.startribune.com/minnesota-gophers-ucf-football-cactus-bowl-prediction-odds-tv-channel-pj-fleck-drake-lindsey/601939309"
+    },
+    {
+     "title": "Alonza Barnett III to start for UCF in Cactus Bowl, other quarterbacks could see action",
+     "source": "On3 (UCF)",
+     "url": "https://www.on3.com/sites/ucf-sports/news/alonza-barnett-ucf-cactus-bowl-starting-quarterback/"
+    },
+    {
+     "title": "Video: Scott Frost, P.J. Fleck preview UCF-Minnesota Cactus Bowl matchup",
+     "source": "On3 (UCF)",
+     "url": "https://www.on3.com/sites/ucf-sports/news/ucf-minnesota-cactus-bowl-frost-fleck-press-conferences/"
+    },
+    {
+     "title": "Trip to Cactus Bowl a homecoming, of sorts, for UCF's Scott Frost",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/trip-cactus-bowl-homecoming-sorts-164700860.html"
+    }
+   ]
   },
   {
    "id": "c3-militarybo",
@@ -192,9 +954,49 @@
    "site": "",
    "title": "Military Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 14,
    "draft": 0,
    "stories": [
+    {
+     "t": "Army quarterback Cale Hellums has 1,107 rushing yards and 20 rushing TDs running the triple option, which ate up 33 minutes a game.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Cale Hellums"
+     ]
+    },
+    {
+     "t": "Virginia Tech has lost four straight and dismissed defensive coordinator Brent Pry, its former head coach; a safeties coach calls the defense.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "James Franklin"
+     ]
+    },
+    {
+     "t": "Hokies tight end Luke Reynolds won the Mackey Award, and running back Jeffrey Overton Jr. is 65 yards from 1,000.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "TE",
+      "RB"
+     ],
+     "players": [
+      "Luke Reynolds"
+     ]
+    },
     {
      "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
      "pts": 3,
@@ -205,18 +1007,133 @@
      "players": []
     }
    ],
-   "headline": "Military Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "Army plays in Navy's stadium two weeks after beating Navy, against James Franklin's first Virginia Tech team.",
+   "stakesWhy": "A bowl game: Army (7-5) vs. Virginia Tech (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Army's triple option against a reshuffled Hokies defense.",
+    "Whether Overton reaches 1,000 yards.",
+    "Army playing in Navy's stadium."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 2.5,
    "fav": "VIRGINIATE",
-   "total": 50,
-   "lineEst": true
+   "total": 50.5,
+   "three": [
+    "Army (7-5) plays in Annapolis, Navy's home, after beating Navy.",
+    "Virginia Tech (6-6) has lost four straight in James Franklin's first season.",
+    "Virginia Tech is expected to win by about 2 or 3."
+   ],
+   "venue": {
+    "name": "Navy-Marine Corps Memorial Stadium",
+    "city": "Annapolis, MD",
+    "roof": "open",
+    "lat": 38.9849,
+    "lon": -76.5065
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Cale Hellums",
+     "team": "ARMY",
+     "pos": "QB",
+     "note": "1,107 rush yds, 20 rush TD."
+    },
+    {
+     "name": "Godspower Nwawuihe",
+     "team": "ARMY",
+     "pos": "RB",
+     "note": "730 rush yds, 5 TD."
+    },
+    {
+     "name": "Luke Reynolds",
+     "team": "VIRGINIATE",
+     "pos": "TE",
+     "note": "Mackey Award winner; 75 catches, 718 yds, 7 TD."
+    },
+    {
+     "name": "Que'Sean Brown",
+     "team": "VIRGINIATE",
+     "pos": "WR",
+     "note": "78 catches, 939 yds, 6 TD."
+    },
+    {
+     "name": "Ethan Grunkemeyer",
+     "team": "VIRGINIATE",
+     "pos": "QB",
+     "note": "Starter; two years of eligibility left."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Kemari Copeland",
+     "team": "VIRGINIATE",
+     "status": "Opt-out",
+     "note": "DT, NFL Draft."
+    },
+    {
+     "name": "Ayden Greene",
+     "team": "VIRGINIATE",
+     "status": "Out",
+     "note": "WR, opted out/transfer portal."
+    },
+    {
+     "name": "Javion Hilson",
+     "team": "VIRGINIATE",
+     "status": "Out",
+     "note": "DE."
+    },
+    {
+     "name": "Carson Smith",
+     "team": "ARMY",
+     "status": "Out",
+     "note": "RB, missed last five games."
+    },
+    {
+     "name": "Kyle Kloska",
+     "team": "ARMY",
+     "status": "Out",
+     "note": "LG, season-ending injury."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jeff Monken",
+     "team": "ARMY",
+     "note": "13th season; 6 bowl wins."
+    },
+    {
+     "name": "James Franklin",
+     "team": "VIRGINIATE",
+     "note": "First season; dismissed DC Brent Pry, hired Scott Symons; Anthony Midget interim defensive play-caller."
+    }
+   ],
+   "matchups": [
+    "Army triple option (33 min TOP) vs a VT run D that allowed 210 ypg in November.",
+    "VT run game (Overton) vs Army D allowing 5.0 ypc."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Three Biggest Storylines for This Year's Military Bowl Between Virginia Tech and Army",
+     "source": "Virginia Tech Hokies On SI",
+     "url": "https://www.si.com/college/virginiatech/football/three-biggest-storylines-for-this-year-s-military-bowl-between-virginia-tech-and-army-01ma68gewvhx"
+    },
+    {
+     "title": "Game Preview: Virginia Tech Faces Army In The Military Bowl",
+     "source": "TechSideline",
+     "url": "https://techsideline.com/article/2026/12/22/game-preview-virginia-tech-faces-army-military-bowl"
+    },
+    {
+     "title": "After Pry exit, Scott Symons joins as DC and Midget takes interim defensive play-calls",
+     "source": "WSET",
+     "url": "https://wset.com/sports/college-sports/after-pry-exit-scott-symons-joins-as-dc-and-midget-takes-interim-defensive-play-calls"
+    },
+    {
+     "title": "Army To Play Virginia Tech in the Freedom Mortgage Military Bowl",
+     "source": "Army West Point Athletics",
+     "url": "https://goarmywestpoint.com/news/2026/12/6/football-army-to-play-virginia-tech-in-the-freedom-mortgage-military-bowl"
+    }
+   ]
   },
   {
    "id": "c3-holidaybow",
@@ -227,16 +1144,54 @@
    "site": "",
    "title": "Holiday Bowl",
    "neutral": true,
-   "stakes": 22,
+   "stakes": 20,
    "draft": 0,
    "stories": [
     {
-     "t": "No. 16 Arizona closes its season.",
+     "t": "Arizona just missed the 12-team playoff; its three losses all came to playoff teams. A win ties the school record of 33 wins over four seasons.",
+     "pts": 6,
+     "tags": [
+      "race",
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Duke's Nate Sheppard (1,508 rushing yards, 21 TDs) is a Doak Walker Award frontrunner and says he'll play.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Nate Sheppard"
+     ]
+    },
+    {
+     "t": "Noah Fifita (3,705 yards, 29 TDs) may be playing his final college game.",
      "pts": 5,
      "tags": [
       "stars"
      ],
-     "pos": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Noah Fifita"
+     ]
+    },
+    {
+     "t": "Brent Brennan cites 'unfinished business' after losing last year's Holiday Bowl.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
      "players": []
     },
     {
@@ -249,18 +1204,133 @@
      "players": []
     }
    ],
-   "headline": "No. 16 Arizona closes its season.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "No. 16 Arizona, which just missed the playoff, against Duke's Doak Walker contender Nate Sheppard.",
+   "stakesWhy": "A bowl game: Duke (7-5) vs. Arizona (9-3). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Sheppard against Arizona's red-zone defense, the best in FBS.",
+    "Fifita's possible farewell.",
+    "Late-afternoon kickoff in San Diego on The CW."
    ],
    "qAdj": 0,
-   "line": 3.5,
+   "line": 4.5,
    "fav": "ARIZONA",
-   "total": 50,
-   "lineEst": true
+   "total": 51.5,
+   "three": [
+    "Arizona (9-3) just missed the playoff; all three losses came to playoff teams.",
+    "Duke running back Nate Sheppard has 1,508 yards and 21 TDs.",
+    "Arizona is expected to win by about 4 or 5."
+   ],
+   "venue": {
+    "name": "Snapdragon Stadium",
+    "city": "San Diego, CA",
+    "roof": "open",
+    "lat": 32.7837,
+    "lon": -117.1227
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "Noah Fifita",
+     "team": "ARIZONA",
+     "pos": "QB",
+     "note": "3,705 yds, 29 TD, 71.5%."
+    },
+    {
+     "name": "Isaiah Mizell",
+     "team": "ARIZONA",
+     "pos": "WR",
+     "note": "56 catches, 1,033 yds, 10 TD."
+    },
+    {
+     "name": "Nate Sheppard",
+     "team": "DUKE",
+     "pos": "RB",
+     "note": "1,508 rush yds, 21 TD plus 477 receiving."
+    },
+    {
+     "name": "Walker Eget",
+     "team": "DUKE",
+     "pos": "QB",
+     "note": "San Jose State transfer; 2,243 yds, 11 TD."
+    },
+    {
+     "name": "Chase Kennedy",
+     "team": "ARIZONA",
+     "pos": "DL",
+     "note": "6.5 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Tyler Powell",
+     "team": "ARIZONA",
+     "status": "Out",
+     "note": "TE, transfer portal."
+    },
+    {
+     "name": "David Anderson",
+     "team": "DUKE",
+     "status": "Out",
+     "note": "DT, transfer portal."
+    },
+    {
+     "name": "Kyon Loud",
+     "team": "DUKE",
+     "status": "Questionable",
+     "note": "CB, missed final two games."
+    },
+    {
+     "name": "Tyshon Reed",
+     "team": "DUKE",
+     "status": "Questionable",
+     "note": "DE, hurt in finale."
+    },
+    {
+     "name": "Kedrick Reescano",
+     "team": "ARIZONA",
+     "status": "Possible opt-out",
+     "note": "RB, team rushing leader (433 yds, 9 TD)."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Brent Brennan",
+     "team": "ARIZONA",
+     "note": "Third season; back-to-back Holiday Bowls."
+    },
+    {
+     "name": "Manny Diaz",
+     "team": "DUKE",
+     "note": "1-1 in bowls at Duke (won 2025 Sun Bowl)."
+    }
+   ],
+   "matchups": [
+    "Arizona's No. 5 pass offense vs Duke's 17 ppg defense.",
+    "Sheppard vs Arizona's FBS-best red-zone defense."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Holiday Bowl invitation shows how far Arizona has come, how close it was",
+     "source": "SB Nation (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/holiday-bowl-invitation-shows-far-130000164.html"
+    },
+    {
+     "title": "No. 14 Arizona prepares for Duke in The Onion Holiday Bowl",
+     "source": "AZFamily",
+     "url": "https://www.azfamily.com/2026/12/07/no-14-arizona-prepares-duke-onion-holiday-bowl/"
+    },
+    {
+     "title": "Duke Lands in The Onion Holiday Bowl: Instant Preview, Info",
+     "source": "Duke Blue Devils On SI (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/duke-lands-onion-holiday-bowl-192855260.html"
+    },
+    {
+     "title": "What to know about Arizona Wildcats' Holiday Bowl opponent Duke",
+     "source": "Arizona Desert Swarm",
+     "url": "https://www.azdesertswarm.com/football/86897/arizona-wildcats-football-duke-blue-devils-holiday-bowl-preview-onion-nate-sheppard-manny-diaz-2026-acc"
+    }
+   ]
   },
   {
    "id": "c3-birmingham",
@@ -275,80 +1345,35 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "South Carolina pass rusher Dylan Stewart, a projected top-10 pick, opted out. Quarterback LaNorris Sellers will play and says he's returning in 2027.",
+     "pts": 5,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "LaNorris Sellers"
+     ]
+    },
+    {
+     "t": "East Carolina fired its offensive coordinator and lost its defensive coordinator to Georgia Tech; head coach Blake Harrell calls plays.",
+     "pts": 4,
      "tags": [
       "drama"
      ],
-     "pos": [],
+     "pos": [
+      "Coach"
+     ],
      "players": []
-    }
-   ],
-   "headline": "Birmingham Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
-   "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
-   ],
-   "qAdj": 0,
-   "line": 0.5,
-   "fav": "SOUTHCAROL",
-   "total": 50,
-   "lineEst": true
-  },
-  {
-   "id": "c3-poptartsbo",
-   "away": "OKLAHOMAST",
-   "home": "CLEMSON",
-   "kickoff": "2026-12-29T17:30:00-05:00",
-   "tv": "ESPN",
-   "site": "",
-   "title": "Pop-Tarts Bowl",
-   "neutral": true,
-   "stakes": 12,
-   "draft": 0,
-   "stories": [
+    },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "t": "East Carolina has won its last two bowls against Power Four teams.",
      "pts": 3,
      "tags": [
-      "drama"
-     ],
-     "pos": [],
-     "players": []
-    }
-   ],
-   "headline": "Pop-Tarts Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
-   "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
-   ],
-   "qAdj": 0,
-   "line": 0.5,
-   "fav": "CLEMSON",
-   "total": 50,
-   "lineEst": true
-  },
-  {
-   "id": "c3-alamobowl",
-   "away": "HOUSTON",
-   "home": "OREGON",
-   "kickoff": "2026-12-29T21:00:00-05:00",
-   "tv": "ESPN",
-   "site": "",
-   "title": "Alamo Bowl",
-   "neutral": true,
-   "stakes": 40,
-   "draft": 0,
-   "stories": [
-    {
-     "t": "Two ranked teams: No. 18 Houston and No. 17 Oregon.",
-     "pts": 8,
-     "tags": [
-      "stars"
+      "history"
      ],
      "pos": [],
      "players": []
@@ -363,18 +1388,578 @@
      "players": []
     }
    ],
-   "headline": "Two ranked teams: No. 18 Houston and No. 17 Oregon.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "headline": "South Carolina without its star pass rusher, against an East Carolina team calling its own plays after losing both coordinators.",
+   "stakesWhy": "A bowl game: East Carolina (7-5) vs. South Carolina (6-6). Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Sellers' running.",
+    "East Carolina's play-calling with no coordinators.",
+    "Expected to be lopsided."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 14.5,
+   "fav": "SOUTHCAROL",
+   "three": [
+    "South Carolina (6-6) lost its last three games.",
+    "Projected top-10 pick Dylan Stewart opted out; LaNorris Sellers says he'll play.",
+    "South Carolina is expected to win by about 14."
+   ],
+   "venue": {
+    "name": "Protective Stadium",
+    "city": "Birmingham, AL",
+    "roof": "open",
+    "lat": 33.5276,
+    "lon": -86.8196
+   },
+   "film": false,
+   "players": [
+    {
+     "name": "LaNorris Sellers",
+     "team": "SOUTHCAROL",
+     "pos": "QB",
+     "note": "2,312 pass yds, 18 TD; team-high 777 rush yds."
+    },
+    {
+     "name": "Mazeo Bennett",
+     "team": "SOUTHCAROL",
+     "pos": "WR",
+     "note": "47 catches, 604 yds, 5 TD."
+    },
+    {
+     "name": "TJ Engelman Jr.",
+     "team": "EASTCAROLI",
+     "pos": "RB",
+     "note": "855 rush yds, 5 TD."
+    },
+    {
+     "name": "Landon Sides",
+     "team": "EASTCAROLI",
+     "pos": "WR",
+     "note": "46 catches, 535 yds, 6 TD."
+    },
+    {
+     "name": "Emory Williams",
+     "team": "EASTCAROLI",
+     "pos": "QB",
+     "note": "Shares starts with Mitch Griffis."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Dylan Stewart",
+     "team": "SOUTHCAROL",
+     "status": "Opt-out",
+     "note": "EDGE, NFL Draft."
+    },
+    {
+     "name": "Fred Johnson",
+     "team": "SOUTHCAROL",
+     "status": "Opt-out",
+     "note": "LB."
+    },
+    {
+     "name": "Nyck Harbor",
+     "team": "SOUTHCAROL",
+     "status": "Out",
+     "note": "WR."
+    },
+    {
+     "name": "Matt Fuller",
+     "team": "SOUTHCAROL",
+     "status": "Out",
+     "note": "RB, season-ending."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Shane Beamer",
+     "team": "SOUTHCAROL",
+     "note": "Returning for seventh season despite disappointing finish; 1-2 in bowls."
+    },
+    {
+     "name": "Blake Harrell",
+     "team": "EASTCAROLI",
+     "note": "Will call plays after firing OC; lost DC to Georgia Tech."
+    }
+   ],
+   "matchups": [
+    "Sellers vs ECU's No. 27 pass defense (16 takeaways).",
+    "ECU's struggling offense (111th scoring) vs South Carolina defense without Stewart."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "South Carolina vs. East Carolina: examining Gamecocks' struggles as Birmingham Bowl approaches vs. Pirates",
+     "source": "South Carolina Gamecocks On SI",
+     "url": "https://www.si.com/college/southcarolina/south-carolina-vs-east-carolina-examining-gamecocks-struggles-as-birmingham-bowl-approaches-vs-pirates-01m9ns7jk2jc"
+    },
+    {
+     "title": "South Carolina bowl projections, where Gamecocks could land after CFP bracket reveal",
+     "source": "Greenville News (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/south-carolina-bowl-projections-where-100130707.html"
+    },
+    {
+     "title": "East Carolina coach Blake Harrell previews the meeting with South Carolina in the Birmingham Bowl (AUDIO)",
+     "source": "SportsTalkSC",
+     "url": "https://sportstalksc.com/usc/east-carolina-coach-blake-harrell-previews-the-meeting-with-south-carolina-in-the-birmingham-bowl-audio/"
+    }
+   ]
+  },
+  {
+   "id": "c3-poptartsbo",
+   "away": "OKLAHOMAST",
+   "home": "CLEMSON",
+   "kickoff": "2026-12-29T17:30:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Pop-Tarts Bowl",
+   "neutral": true,
+   "stakes": 20,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Drew Mestemaker (34 TDs, 327 yards a game) opted out, flipping the expected winner. True freshman Broderick Vehrs, who has thrown 16 passes, starts.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Broderick Vehrs"
+     ]
+    },
+    {
+     "t": "First-year Oklahoma State coach Eric Morris says he modeled his offense on Dabo Swinney's title teams and calls this a 'statement' game.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Oklahoma State scores 41.8 points a game, fourth in FBS, and beat No. 6 Oregon in Week 2. Clemson allows 19.4.",
+     "pts": 5,
+     "tags": [
+      "points"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Clemson is missing two All-American-level defenders to opt-outs and two defensive linemen for the first half after a fight with South Carolina.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": []
+    },
+    {
+     "t": "Clemson's 22nd straight postseason trip. The winner eats the edible mascot.",
+     "pts": 3,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "Oklahoma State lost its record-setting quarterback to the draft, so a true freshman makes his first start against Dabo Swinney's Clemson.",
+   "stakesWhy": "A bowl game: Oklahoma State (8-4) vs. Clemson (8-4). Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Vehrs' first college start.",
+    "Running back Caleb Hawkins (1,339 yards) against Clemson's front.",
+    "Clemson's defensive line without two starters in the first half."
+   ],
+   "qAdj": 0,
+   "line": 2.5,
+   "fav": "CLEMSON",
+   "total": 51.5,
+   "three": [
+    "Oklahoma State QB Drew Mestemaker, who led FBS in passing, opted out for the NFL draft.",
+    "True freshman Broderick Vehrs makes his first start against Clemson.",
+    "Clemson is expected to win by about 2 or 3."
+   ],
+   "venue": {
+    "name": "Camping World Stadium",
+    "city": "Orlando, FL",
+    "roof": "open",
+    "lat": 28.5392,
+    "lon": -81.4029
+   },
+   "film": true,
+   "players": [
+    {
+     "name": "Broderick Vehrs",
+     "team": "OKLAHOMAST",
+     "pos": "QB",
+     "note": "True freshman; 11-of-16, 105 yds, 1 TD this season."
+    },
+    {
+     "name": "Caleb Hawkins",
+     "team": "OKLAHOMAST",
+     "pos": "RB",
+     "note": "1,339 rush yds, 10 TD; hand injury but expected to play."
+    },
+    {
+     "name": "Justin Bowick",
+     "team": "OKLAHOMAST",
+     "pos": "WR",
+     "note": "1,002 yds, 10 TD."
+    },
+    {
+     "name": "Trent Pearman",
+     "team": "CLEMSON",
+     "pos": "QB",
+     "note": "Fifth-year, projected starter."
+    },
+    {
+     "name": "Sammy Brown",
+     "team": "CLEMSON",
+     "pos": "LB",
+     "note": "86 tackles."
+    },
+    {
+     "name": "Bryant Wesco Jr.",
+     "team": "CLEMSON",
+     "pos": "WR",
+     "note": "Team-high 573 receiving yds."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Drew Mestemaker",
+     "team": "OKLAHOMAST",
+     "status": "Opt-out",
+     "note": "QB, declared for 2027 NFL Draft."
+    },
+    {
+     "name": "Will Heldt",
+     "team": "CLEMSON",
+     "status": "Opt-out",
+     "note": "EDGE, team-high 7 sacks."
+    },
+    {
+     "name": "Ashton Hampton",
+     "team": "CLEMSON",
+     "status": "Opt-out",
+     "note": "CB, All-American."
+    },
+    {
+     "name": "Jarvis Green",
+     "team": "CLEMSON",
+     "status": "Out",
+     "note": "RB starter."
+    },
+    {
+     "name": "Brayden Jacobs",
+     "team": "CLEMSON",
+     "status": "Out",
+     "note": "LT starter."
+    },
+    {
+     "name": "T.J. Moore",
+     "team": "CLEMSON",
+     "status": "Questionable",
+     "note": "WR, concussion."
+    },
+    {
+     "name": "London Merritt / Kourtney Kelly",
+     "team": "CLEMSON",
+     "status": "Suspended (1st half)",
+     "note": "DL, fight vs South Carolina."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Eric Morris",
+     "team": "OKLAHOMAST",
+     "note": "First season; brought Vehrs and Hawkins from North Texas; calls plays."
+    },
+    {
+     "name": "Dabo Swinney",
+     "team": "CLEMSON",
+     "note": "Two national titles; 22 straight postseason trips."
+    }
+   ],
+   "matchups": [
+    "Freshman Vehrs vs Clemson pass defense (7th in completion % allowed).",
+    "OSU's leaky defense (120th) vs Clemson's low-scoring offense (20.9 ppg)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Oklahoma State vs. Clemson: Key Injuries, Projected Starting Lineups for Pop-Tarts Bowl",
+     "source": "Oklahoma State Cowboys On SI",
+     "url": "https://www.si.com/college/oklahomastate/football/oklahoma-state-vs-clemson-key-injuries-projected-starting-lineups-pop-tarts-bowl"
+    },
+    {
+     "title": "Drew Mestemaker declares for 2027 NFL Draft, opts out of Pop-Tarts Bowl",
+     "source": "On3",
+     "url": "https://www.on3.com/news/drew-mestemaker-declares-for-2027-nfl-draft-opts-out-of-pop-tarts-bowl/"
+    },
+    {
+     "title": "OSU coach believes Clemson can be statement win",
+     "source": "The Clemson Insider",
+     "url": "https://www.theclemsoninsider.com/2026/12/06/osu-coach-believes-clemson-can-be-statement-win/"
+    },
+    {
+     "title": "Oklahoma State Loses Its Star Passer Ahead of the Pop-Tarts Bowl, Leaving Clemson With 2 Huge Questions",
+     "source": "HEAVY (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-state-loses-star-passer-142358778.html"
+    },
+    {
+     "title": "Oklahoma State vs. Clemson: Eric Morris previews Pop-Tarts Bowl, discusses Drew Mestemaker's status",
+     "source": "News On 6",
+     "url": "https://www.newson6.com/oklahoma-state-university/eric-morris-previews-pop-tarts-bowl-addresses-drew-mestemakers-status"
+    }
+   ]
+  },
+  {
+   "id": "c3-alamobowl",
+   "away": "HOUSTON",
+   "home": "OREGON",
+   "kickoff": "2026-12-29T21:00:00-05:00",
+   "tv": "ESPN",
+   "site": "",
+   "title": "Alamo Bowl",
+   "neutral": true,
+   "stakes": 26,
+   "draft": 0,
+   "stories": [
+    {
+     "t": "Chip Kelly is back at Oregon as offensive coordinator. Dante Moore hasn't been cleared from a concussion, so Dylan Raiola (17 TDs, 2 INTs) starts.",
+     "pts": 7,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Dylan Raiola"
+     ]
+    },
+    {
+     "t": "Oregon's stars are playing, not opting out, including edge Matayo Uiagalelei, one sack from the school career record.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Matayo Uiagalelei"
+     ]
+    },
+    {
+     "t": "Houston quarterback Conner Weigman (25 TDs) hopes to play through a shoulder injury; freshman Keisean Henderson started the last two games.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Conner Weigman",
+      "Keisean Henderson"
+     ]
+    },
+    {
+     "t": "Former Duck Makhi Hughes (963 yards) leads Houston's run game against his old team, and his brother plays cornerback for Oregon.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Makhi Hughes"
+     ]
+    },
+    {
+     "t": "Oregon has won all three previous meetings.",
+     "pts": 2,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "headline": "The best non-playoff matchup of the week: No. 17 Oregon, with Chip Kelly back calling plays, against No. 18 Houston and a former Duck.",
+   "stakesWhy": "A bowl game: Houston (9-3) vs. Oregon (8-4). Nothing playoff-related is on the line; it's about finishing the season with a win.",
+   "watch": [
+    "Chip Kelly's play calls.",
+    "Uiagalelei chasing the sack record.",
+    "Who plays quarterback for Houston."
+   ],
+   "qAdj": 0,
+   "line": 4.0,
    "fav": "OREGON",
-   "total": 50,
-   "lineEst": true
+   "total": 55.5,
+   "three": [
+    "No. 17 Oregon (8-4) plays No. 18 Houston (9-3) indoors in San Antonio.",
+    "Oregon starts Dylan Raiola, and new offensive coordinator Chip Kelly calls plays.",
+    "Oregon is expected to win by about 4 in the highest-scoring projection of these bowls."
+   ],
+   "venue": {
+    "name": "Alamodome",
+    "city": "San Antonio, TX",
+    "roof": "dome",
+    "lat": 29.417,
+    "lon": -98.4789
+   },
+   "film": true,
+   "players": [
+    {
+     "name": "Dylan Raiola",
+     "team": "OREGON",
+     "pos": "QB",
+     "note": "Starting; 2,143 yds, 17 TD, 2 INT."
+    },
+    {
+     "name": "Matayo Uiagalelei",
+     "team": "OREGON",
+     "pos": "OLB",
+     "note": "10.5 sacks; one shy of Oregon career record."
+    },
+    {
+     "name": "Jamari Johnson",
+     "team": "OREGON",
+     "pos": "TE",
+     "note": "First-team All-Big Ten, possible first-rounder; playing."
+    },
+    {
+     "name": "Makhi Hughes",
+     "team": "HOUSTON",
+     "pos": "RB",
+     "note": "Ex-Duck; 963 rush yds, 9 TD."
+    },
+    {
+     "name": "Amare Thomas",
+     "team": "HOUSTON",
+     "pos": "WR",
+     "note": "66 catches, 932 yds, 10 TD."
+    },
+    {
+     "name": "Keisean Henderson",
+     "team": "HOUSTON",
+     "pos": "QB",
+     "note": "Freshman; started last two games."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Dante Moore",
+     "team": "OREGON",
+     "status": "Out",
+     "note": "QB, not cleared (concussion)."
+    },
+    {
+     "name": "Conner Weigman",
+     "team": "HOUSTON",
+     "status": "Questionable",
+     "note": "QB, right shoulder; missed final two games."
+    },
+    {
+     "name": "Carmycah Glass",
+     "team": "HOUSTON",
+     "status": "Out",
+     "note": "LB, season-ending."
+    },
+    {
+     "name": "Teitum Tuioti",
+     "team": "OREGON",
+     "status": "Out",
+     "note": "LB, season-ending."
+    },
+    {
+     "name": "Dave Iuli",
+     "team": "OREGON",
+     "status": "Out",
+     "note": "RG, season-ending."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Dan Lanning",
+     "team": "OREGON",
+     "note": "Fifth season; new OC Chip Kelly."
+    },
+    {
+     "name": "Willie Fritz",
+     "team": "HOUSTON",
+     "note": "Third season (23-14); coached Hughes at Tulane."
+    }
+   ],
+   "matchups": [
+    "Houston's No. 8 total offense (214 rush ypg) vs Oregon's run D (124.5 ypg).",
+    "Hughes vs his former team and brother Na'eem Offord.",
+    "Uiagalelei chasing sack record vs Houston OL."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Oregon Ducks on Upset Alert Against Houston for One Questionable Reason",
+     "source": "Oregon Ducks On SI",
+     "url": "https://www.si.com/college/oregon/football/oregon-ducks-upset-alert-houston-cougars-one-questionable-reason"
+    },
+    {
+     "title": "Houston will bring high-powered offense, familiar faces to Alamo Bowl",
+     "source": "The Register-Guard (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/houston-bring-high-powered-offense-001554693.html"
+    },
+    {
+     "title": "Alamo Bowl Know the Foe: No. 18 Houston Cougars",
+     "source": "247Sports",
+     "url": "https://247sports.com/college/oregon/article/alamo-bowl-know-the-foe-no-18-houston-cougars-294010485/"
+    },
+    {
+     "title": "Houston quarterback Conner Weigman gets treatment options for injury, hopes to play in Alamo Bowl",
+     "source": "Houston Chronicle (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/houston-quarterback-conner-weigman-gets-213354986.html"
+    },
+    {
+     "title": "Everything Dan Lanning said before Oregon plays Houston in Alamo Bowl",
+     "source": "Ducks Wire (Yahoo Sports)",
+     "url": "https://sports.yahoo.com/college-football/articles/everything-dan-lanning-said-oregon-215640193.html"
+    },
+    {
+     "title": "Oregon Reveals Status of Moore, Raiola Ahead of Bowl Game",
+     "source": "HEAVY",
+     "url": "https://heavy.com/sports/college-football/oregon-ducks/oregon-dante-moore-out-dylan-raiola-alamo-bowl-starter/"
+    }
+   ]
   }
  ]
 }
