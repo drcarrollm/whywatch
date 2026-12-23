@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Tuesday, Dec 22, 2026, 5:10 PM",
+ "updated": "Wednesday, Dec 23, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -1611,8 +1611,14 @@
      "title": "Sun Belt champion Georgia Southern selected for Cure Bowl",
      "source": "WSB-TV (Atlanta)",
      "url": "https://www.wsbtv.com/news/local/sun-belt-champion-georgia-southern-selected-cure-bowl/JBF5TBREEZGIZB6RLIXBVIZZHQ/"
+    },
+    {
+     "title": "Georgia Southern prepares for Cure Bowl matchup with Toledo",
+     "source": "WTOC (Savannah)",
+     "url": "https://www.wtoc.com/2026/12/21/georgia-southern-prepares-cure-bowl-matchup-with-toledo/"
     }
-   ]
+   ],
+   "final": "Georgia Southern 21, Toledo 13"
   },
   {
    "id": "c2-independen",
@@ -1702,8 +1708,14 @@
      "title": "Arizona State vs. Washington prediction: Independence Bowl",
      "source": "College Football News",
      "url": "https://collegefootballnews.com/college-football/arizona-state-vs-washington-prediction-independence-bowl-2026"
+    },
+    {
+     "title": "Independence Bowl: No. 19 UW Huskies roll past ASU 41-23",
+     "source": "Seattle Sports (MyNorthwest)",
+     "url": "https://sports.mynorthwest.com/ncaa/uw/no-19-uw-huskies-roll-to-41-23-win-over-asu-in-independence-bowl"
     }
-   ]
+   ],
+   "final": "Washington 41, Arizona State 23"
   },
   {
    "id": "c2-neworleans",
@@ -1738,7 +1750,18 @@
    "line": 3,
    "fav": "LOUISIANA",
    "total": 50,
-   "reading": []
+   "reading": [
+    {
+     "title": "Louisiana seeks tenth win in New Orleans Bowl rematch vs. Jacksonville State",
+     "source": "KLFY (Lafayette)",
+     "url": "https://www.klfy.com/sports/cajun-nation/louisiana-ragin-cajuns-new-orleans-bowl/"
+    },
+    {
+     "title": "Jax State returns to New Orleans Bowl for rematch with Louisiana",
+     "source": "ABC 33/40 (Birmingham)",
+     "url": "https://abc3340.com/sports/college/jax-state-returns-to-new-orleans-bowl-for-rematch-with-louisiana"
+    }
+   ]
   },
   {
    "id": "c2-armedforce",
@@ -1773,7 +1796,18 @@
    "line": 6.5,
    "fav": "AIRFORCE",
    "total": 53.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Air Force football heads to the Armed Forces Bowl",
+     "source": "Axios Colorado Springs",
+     "url": "https://www.axios.com/local/colorado-springs/2026/12/07/air-force-football-armed-forces-bowl-2026"
+    },
+    {
+     "title": "Air Force takes on UTSA in the Armed Forces Bowl",
+     "source": "AP (via Your Valley)",
+     "url": "https://www.yourvalley.net/stories/air-force-takes-on-utsa-in-the-armed-forces-bowl,747421"
+    }
+   ]
   },
   {
    "id": "c2-poinsettia",
@@ -1808,7 +1842,18 @@
    "line": 2,
    "fav": "OREGONSTAT",
    "total": 65.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Poinsettia Bowl to showcase the rise of Stanford football",
+     "source": "The Stanford Daily",
+     "url": "https://stanforddaily.com/2026/12/19/stanford-football-in-poinsettia-bowl/"
+    },
+    {
+     "title": "Ducks to Alamo, Beavs get Poinsettia bid",
+     "source": "KPTV (Portland)",
+     "url": "https://www.kptv.com/2026/12/06/ducks-alamo-beavs-get-poinsettia-bid-hopes-head-to-head-bowl-matchup-dashed/"
+    }
+   ]
   },
   {
    "id": "c2-friscobowl",
@@ -1843,7 +1888,18 @@
    "line": 3,
    "fav": "LIBERTY",
    "total": 42,
-   "reading": []
+   "reading": [
+    {
+     "title": "Everything you need to know about New Mexico's Frisco Bowl matchup against Liberty",
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371"
+    },
+    {
+     "title": "Flames seek redemption in Frisco",
+     "source": "Liberty Champion",
+     "url": "https://www.liberty.edu/champion/2026/12/19/flames-seek-redemption-in-frisco/"
+    }
+   ]
   },
   {
    "id": "c2-newmexicob",
@@ -1878,7 +1934,18 @@
    "line": 3.5,
    "fav": "WYOMING",
    "total": 45.5,
-   "reading": []
+   "reading": [
+    {
+     "title": "Portal activity seems to favor Tulane",
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/portal-activity-seems-to-favor-tulane/3184155"
+    },
+    {
+     "title": "Wyoming, Tulane set for New Mexico Bowl",
+     "source": "Albuquerque Journal",
+     "url": "https://www.abqjournal.com/sports/wyoming-tulane-set-for-new-mexico-bowl/3175757"
+    }
+   ]
   },
   {
    "id": "c2-hawaiibowl",
@@ -1913,7 +1980,18 @@
    "line": 2.5,
    "fav": "UNLV",
    "total": 51,
-   "reading": []
+   "reading": [
+    {
+     "title": "SDSU to play UNLV in Hawaii Bowl on Christmas Eve",
+     "source": "10News San Diego",
+     "url": "https://www.10news.com/sports/sdsu-to-play-unlv-in-hawaii-bowl-on-christmas-eve"
+    },
+    {
+     "title": "UNLV to take on San Diego State in Hawaii Bowl on Christmas Eve",
+     "source": "KTNV (Las Vegas)",
+     "url": "https://www.ktnv.com/sports/unlv-to-take-on-san-diego-state-in-hawaii-bowl-on-christmas-eve"
+    }
+   ]
   }
  ]
 }
