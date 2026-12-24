@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Wednesday, Dec 23, 2026, 5:10 PM",
+ "updated": "Thursday, Dec 24, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -464,7 +464,7 @@
      "url": "https://thegamehaus.com/college-football/cfp-first-round-preview-indiana-at-byu/2026/12/10/"
     },
     {
-     "title": "Will BYU\u2019s offense be back to full strength Friday against Indiana in CFP first-round game?",
+     "title": "Will BYU’s offense be back to full strength Friday against Indiana in CFP first-round game?",
      "source": "Deseret News",
      "url": "https://www.deseret.com/sports/2026/12/16/byu-cougars-coordinators-indiana-cfp-season-success-offense-defense-keys-game/"
     },
@@ -1752,6 +1752,11 @@
    "total": 50,
    "reading": [
     {
+     "title": "Louisiana 31-25 Jacksonville State: game recap",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401874412"
+    },
+    {
      "title": "Louisiana seeks tenth win in New Orleans Bowl rematch vs. Jacksonville State",
      "source": "KLFY (Lafayette)",
      "url": "https://www.klfy.com/sports/cajun-nation/louisiana-ragin-cajuns-new-orleans-bowl/"
@@ -1761,7 +1766,8 @@
      "source": "ABC 33/40 (Birmingham)",
      "url": "https://abc3340.com/sports/college/jax-state-returns-to-new-orleans-bowl-for-rematch-with-louisiana"
     }
-   ]
+   ],
+   "final": "Louisiana 31, Jacksonville State 25"
   },
   {
    "id": "c2-armedforce",
@@ -1798,6 +1804,11 @@
    "total": 53.5,
    "reading": [
     {
+     "title": "Air Force steamrolls UTSA 31-7 to claim Armed Forces Bowl title",
+     "source": "The Gazette (Colorado Springs)",
+     "url": "https://gazette.com/2026/12/23/air-force-steamrolls-utsa-31-7-to-claim-armed-forces-bowl-title/"
+    },
+    {
      "title": "Air Force football heads to the Armed Forces Bowl",
      "source": "Axios Colorado Springs",
      "url": "https://www.axios.com/local/colorado-springs/2026/12/07/air-force-football-armed-forces-bowl-2026"
@@ -1807,7 +1818,8 @@
      "source": "AP (via Your Valley)",
      "url": "https://www.yourvalley.net/stories/air-force-takes-on-utsa-in-the-armed-forces-bowl,747421"
     }
-   ]
+   ],
+   "final": "Air Force 31, UTSA 7"
   },
   {
    "id": "c2-poinsettia",
@@ -1844,6 +1856,11 @@
    "total": 65.5,
    "reading": [
     {
+     "title": "Oregon State falls to Stanford 50-35 in the 2026 SDCCU Poinsettia Bowl",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oregon-state/football/oregon-state-falls-to-stanford-50-35-in-the-2026-sdccu-poinsettia-bowl-01maj2r61e9c"
+    },
+    {
      "title": "Poinsettia Bowl to showcase the rise of Stanford football",
      "source": "The Stanford Daily",
      "url": "https://stanforddaily.com/2026/12/19/stanford-football-in-poinsettia-bowl/"
@@ -1853,7 +1870,8 @@
      "source": "KPTV (Portland)",
      "url": "https://www.kptv.com/2026/12/06/ducks-alamo-beavs-get-poinsettia-bid-hopes-head-to-head-bowl-matchup-dashed/"
     }
-   ]
+   ],
+   "final": "Stanford 50, Oregon State 35"
   },
   {
    "id": "c2-friscobowl",
@@ -1877,7 +1895,7 @@
      "players": []
     }
    ],
-   "headline": "Frisco Bowl: a bowl game to have on in the background.",
+   "headline": "No. 25 New Mexico won 34-20 for a school-record 12th victory.",
    "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
     "Who's actually playing. Opt-outs can change a bowl game completely.",
@@ -1890,6 +1908,11 @@
    "total": 42,
    "reading": [
     {
+     "title": "No. 25 New Mexico beats Liberty 34-20 in Frisco Bowl for school-record 12th victory",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/25-new-mexico-beats-liberty-34-20-frisco-139162859"
+    },
+    {
      "title": "Everything you need to know about New Mexico's Frisco Bowl matchup against Liberty",
      "source": "Albuquerque Journal",
      "url": "https://www.abqjournal.com/sports/everything-you-need-to-know-about-new-mexicos-frisco-bowl-matchup-against-liberty/3184371"
@@ -1899,7 +1922,8 @@
      "source": "Liberty Champion",
      "url": "https://www.liberty.edu/champion/2026/12/19/flames-seek-redemption-in-frisco/"
     }
-   ]
+   ],
+   "final": "New Mexico 34, Liberty 20"
   },
   {
    "id": "c2-newmexicob",
