@@ -2,7 +2,7 @@
  "week": "Week 16",
  "n": 16,
  "dates": "Dec 24 to Dec 28, 2026",
- "updated": "Thursday, Dec 24, 2026, 5:10 PM",
+ "updated": "Friday, Dec 25, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "note": "Thursday on Christmas Eve, three games on Christmas Day, two on Saturday.",
@@ -93,7 +93,7 @@
    "short": "Texans",
    "conf": "AFC",
    "div": "AFC South",
-   "w": 5,
+   "w": 6,
    "l": 9,
    "t": 0
   },
@@ -184,7 +184,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 4,
-   "l": 10,
+   "l": 11,
    "t": 0
   },
   "CHI": {
@@ -192,7 +192,7 @@
    "short": "Bears",
    "conf": "NFC",
    "div": "NFC North",
-   "w": 11,
+   "w": 12,
    "l": 3,
    "t": 0
   },
@@ -220,7 +220,7 @@
    "conf": "NFC",
    "div": "NFC North",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0
   },
   "CAR": {
@@ -621,6 +621,16 @@
    ],
    "reading": [
     {
+     "title": "Stroud connects with Harrison to rally Texans past Eagles 17-13 in rainy Philly",
+     "source": "AP via KSAT",
+     "url": "https://www.ksat.com/sports/2026/12/25/stroud-connects-with-harrison-to-rally-texans-past-eagles-17-13-in-rainy-philly/"
+    },
+    {
+     "title": "Eagles grades: Tanner McKee and the offense struggle all night in the rain",
+     "source": "The Philadelphia Inquirer",
+     "url": "https://www.inquirer.com/eagles/eagles-texans-grades-tanner-mckee-jalen-carter-nick-sirianni-20261224.html"
+    },
+    {
      "title": "Eagles-Texans final injury report: Saquon Barkley among 6 players ruled out",
      "source": "Bleeding Green Nation",
      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-injuries/194869/eagles-texans-final-injury-report-saquon-barkley-among-6-players-ruled-out"
@@ -661,7 +671,8 @@
      "url": "https://www.bleedinggreennation.com/philadelphia-eagles-game-information/195104/eagles-texans-week-16-prediction"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Texans 17, Eagles 13"
   },
   {
    "id": "w16-gb-chi",
@@ -987,6 +998,16 @@
    ],
    "reading": [
     {
+     "title": "Bears clinch playoff berth with wild win over Packers",
+     "source": "ESPN",
+     "url": "https://www.espn.com.au/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
+    },
+    {
+     "title": "Bears vs. Packers live updates: Chicago clinches playoff berth with late defensive stand",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-live-updates-score-highlights-christmas/live/"
+    },
+    {
      "title": "Bears final injury report vs. Packers: Loveland clears; 4 ruled out",
      "source": "Bleacher Nation",
      "url": "https://www.bleachernation.com/bears/2026/12/24/bears-injury-report-122426/"
@@ -1042,7 +1063,8 @@
      "url": "https://www.packers.com/news/packers-rule-out-three-list-one-questionable-vs-bears-week-16-injury-report"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Bears 21, Packers 19"
   },
   {
    "id": "w16-buf-den",
@@ -1368,14 +1390,14 @@
    "tv": "FOX",
    "fav": "SEA",
    "line": 3.5,
-   "total": 40.5,
+   "total": 39.5,
    "qAdj": 0,
    "stakes": 86,
    "draft": 0,
-   "stakesWhy": "A wild-card showdown. Seattle (9-5) holds the NFC's No. 7 seed, a game ahead of the Rams and Packers (both 8-6). San Francisco has already won the NFC West. SI's Rams site says a win would lift the Rams' playoff chances to near 50%, and a loss would drop them below 1%. The teams meet again in Week 18.",
+   "stakesWhy": "A wild-card showdown. Seattle (9-5) holds the NFC's No. 7 seed, a game ahead of the Rams (8-6). Green Bay fell to 8-7 with its Christmas loss in Chicago and now needs to win out and have both of these teams lose twice. San Francisco has already won the NFC West. SI's Rams site says a win would lift the Rams' playoff chances to near 50%, and a loss would drop them below 1%. The teams meet again in Week 18.",
    "headline": "A rematch of last season's NFC Championship Game on Christmas night, with a wild-card spot riding on it.",
    "three": [
-    "Seattle (9-5) and the Rams (8-6) are fighting for the NFC's last wild-card spots.",
+    "Seattle (9-5) and the Rams (8-6) are fighting for the NFC's last wild-card spots, and Green Bay's loss today raised the stakes.",
     "Seattle beat the Rams 31-27 in last season's NFC title game.",
     "Seattle is expected to win by about 3 or 4."
    ],
@@ -1397,6 +1419,15 @@
      "pts": 12,
      "tags": [
       "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Green Bay lost 21-19 in Chicago earlier today, so the Packers (8-7) can no longer catch these teams on their own. The winner tonight takes control of the last NFC wild-card spots.",
+     "pts": 7,
+     "tags": [
+      "stakes"
      ],
      "pos": [],
      "players": []
@@ -1567,14 +1598,14 @@
     {
      "name": "DeMarcus Lawrence",
      "team": "SEA",
-     "status": "Questionable",
-     "note": "Shoulder; missed Week 15"
+     "status": "Expected to play",
+     "note": "Shoulder; practiced fully and has no game status"
     },
     {
      "name": "Nehemiah Pritchett",
      "team": "SEA",
-     "status": "Questionable",
-     "note": "Hamstring"
+     "status": "Expected to play",
+     "note": "Hamstring; practiced fully and has no game status"
     },
     {
      "name": "Davante Adams",
@@ -1603,8 +1634,8 @@
     {
      "name": "Quenton Nelson",
      "team": "SEA",
-     "status": "Questionable",
-     "note": "Knee; did not practice Tuesday"
+     "status": "Expected to play",
+     "note": "Knee; practiced fully and has no game status"
     },
     {
      "name": "Myles Garrett",
@@ -1617,6 +1648,12 @@
      "team": "SEA",
      "status": "Out",
      "note": "Cornerback"
+    },
+    {
+     "name": "Irvin Charles",
+     "team": "SEA",
+     "status": "Questionable",
+     "note": "Ribs; limited in practice"
     }
    ],
    "coaches": [
@@ -1691,6 +1728,16 @@
      "title": "Seahawks-Rams injury designations: Zach Charbonnet, Josh Jobe ruled out for Seattle",
      "source": "Field Gulls",
      "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/24480983/seahawks-rams-injury-designations-zach-charbonnet-josh-jobe-ruled-out"
+    },
+    {
+     "title": "5 Key Things to Know About Rams vs. Seahawks in Week 16",
+     "source": "Sports Illustrated (Seahawks On SI)",
+     "url": "https://www.si.com/nfl/seahawks/onsi/5-key-things-to-know-about-rams-vs-seahawks-in-week-16"
+    },
+    {
+     "title": "Seahawks embrace playing on Christmas: 'We're in the entertainment business'",
+     "source": "Seahawks.com",
+     "url": "https://www.seahawks.com/news/seahawks-embrace-playing-on-christmas-we-re-in-the-entertainment-business"
     }
    ],
    "film": true
@@ -1702,7 +1749,7 @@
    "kickoff": "2026-12-26T16:30:00-05:00",
    "tv": "NFL Network",
    "fav": "CIN",
-   "line": 7,
+   "line": 7.5,
    "total": 53.5,
    "qAdj": 0,
    "stakes": 68,
@@ -1712,7 +1759,7 @@
    "three": [
     "Cincinnati leads the AFC North by half a game and needs this one.",
     "The Bengals were routed 45-20 at Carolina and haven't won on the road since October.",
-    "Cincinnati is expected to win by about 7."
+    "Cincinnati is expected to win by about 7 or 8."
    ],
    "stories": [
     {
@@ -1747,6 +1794,18 @@
       "drama"
      ],
      "pos": [],
+     "players": []
+    },
+    {
+     "t": "Indianapolis put defensive tackle Grover Stewart and linebacker CJ Allen on injured reserve, ending their seasons, and released Carl Lawson. That thins a front that already has to deal with Joe Burrow, Ja'Marr Chase and Tee Higgins.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "DT",
+      "LB"
+     ],
      "players": []
     },
     {
@@ -1867,7 +1926,7 @@
      "name": "Chase Brown",
      "team": "CIN",
      "status": "Questionable",
-     "note": "Ankle; full practice Thursday, Zac Taylor feels good about him"
+     "note": "High ankle sprain per NFL Network; Samaje Perine starts if he sits"
     },
     {
      "name": "Sauce Gardner",
@@ -1878,14 +1937,14 @@
     {
      "name": "Grover Stewart",
      "team": "IND",
-     "status": "Questionable",
-     "note": "Calf"
+     "status": "Out (IR)",
+     "note": "Calf; season over"
     },
     {
      "name": "CJ Allen",
      "team": "IND",
-     "status": "Questionable",
-     "note": "Hamstring"
+     "status": "Out (IR)",
+     "note": "Hamstring; season over"
     },
     {
      "name": "Justin Walley",
@@ -1928,6 +1987,12 @@
      "team": "IND",
      "status": "Questionable",
      "note": "Knee"
+    },
+    {
+     "name": "Will Mallory",
+     "team": "IND",
+     "status": "Out (IR)",
+     "note": "Tight end"
     }
    ],
    "coaches": [
@@ -1987,6 +2052,21 @@
      "title": "Week 16 injury report: Colts vs. Bengals",
      "source": "Bengals.com",
      "url": "https://www.bengals.com/news/week-16-2026-injury-report-colts-bengals"
+    },
+    {
+     "title": "Joe Burrow insists he feels 'great,' ready to lead Bengals in must-win game against Colts",
+     "source": "FOX19 Cincinnati",
+     "url": "https://www.fox19.com/2026/12/23/joe-burrow-insists-he-feels-great-ready-lead-bengals-must-win-game-against-colts/"
+    },
+    {
+     "title": "2 Storylines I'm Watching Most in Colts' Week 16 Matchup Against Bengals",
+     "source": "Sports Illustrated (Colts On SI)",
+     "url": "https://si.com/nfl/colts/onsi/2-storylines-i-m-watching-most-in-colts-week-16-matchup-against-bengals"
+    },
+    {
+     "title": "Colts release unofficial depth chart for Week 16 v Bengals",
+     "source": "Colts.com",
+     "url": "https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals"
     }
    ],
    "film": false
@@ -2003,16 +2083,16 @@
    "qAdj": 0,
    "stakes": 72,
    "draft": 0,
-   "stakesWhy": "Minnesota (10-4) clinches a playoff spot with a win, or with a tie plus a Packers loss or tie; a Packers loss on Christmas clinches it outright. The Vikings are the NFC's No. 6 seed. Washington (6-7-1) is two games behind the Giants in the NFC East: if Minnesota wins and the Giants win Monday, the Commanders are eliminated.",
+   "stakesWhy": "Minnesota (10-4) clinches a playoff spot with a win or a tie, now that Green Bay lost on Christmas. The Vikings are the NFC's No. 6 seed. Washington (6-7-1) is two games behind the Giants in the NFC East: if Minnesota wins and the Giants win Monday, the Commanders are eliminated.",
    "headline": "Saturday night, Kirk Cousins against the team that drafted him. Minnesota can clinch, and Washington is close to elimination with Dan Quinn's job in question.",
    "three": [
-    "A Vikings win clinches a playoff spot.",
+    "A Vikings win or tie clinches a playoff spot.",
     "Washington (6-7-1) could be eliminated this weekend.",
     "Minnesota is expected to win by about 7."
    ],
    "stories": [
     {
-     "t": "Minnesota clinches a playoff spot with a win. Washington can be eliminated if it loses and the Giants beat Detroit on Monday.",
+     "t": "Minnesota clinches a playoff spot with a win or a tie, after Green Bay lost in Chicago on Christmas. Washington can be eliminated if it loses and the Giants win Monday.",
      "pts": 11,
      "tags": [
       "race"
@@ -2235,6 +2315,12 @@
      "team": "WAS",
      "status": "Out",
      "note": "Calf; defensive end"
+    },
+    {
+     "name": "Stefon Diggs",
+     "team": "WAS",
+     "status": "Expected to play",
+     "note": "Knee/foot; limited in practice, no game status"
     }
    ],
    "coaches": [
@@ -2314,6 +2400,21 @@
      "title": "Game status: Burks, Omenihu, Martin ruled out vs. Vikings",
      "source": "Commanders.com",
      "url": "https://www.commanders.com/news/game-status-burks-omenihu-martin-ruled-out-vs-vikings"
+    },
+    {
+     "title": "Commanders Lose More Than a Receiver With Treylon Burks Out vs. Vikings",
+     "source": "Sports Illustrated (Commanders On SI)",
+     "url": "https://www.si.com/nfl/commanders/onsi/commanders-vikings-final-injury-report-week-16"
+    },
+    {
+     "title": "Commanders Christmas wishes: run the ball; score early; force turnovers",
+     "source": "Hogs Haven",
+     "url": "https://www.hogshaven.com/washington-commanders-news/464542/christmas-wishes-run-the-ball-score-early-force-turnovers-daronte-jones-brian-flores-sonny-styles-dan-quinn"
+    },
+    {
+     "title": "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up",
+     "source": "Athlon Sports",
+     "url": "https://athlonsports.com/nfl/commanders-vikings-line-read-week-16-injuries"
     }
    ],
    "film": false
@@ -2378,6 +2479,17 @@
      ]
     },
     {
+     "t": "Pittsburgh has scored touchdowns on just 2 of 15 red-zone trips since releasing Aaron Rodgers, the league's worst rate, per Sharp Football Analysis. Carolina games average 55.7 combined points; Steelers games average 38.",
+     "pts": 5,
+     "tags": [
+      "matchup"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": []
+    },
+    {
      "t": "Aaron Rodgers was released in late November after criticizing McCarthy on The Pat McAfee Show following his benching.",
      "pts": 5,
      "tags": [
@@ -2429,7 +2541,8 @@
    "watch": [
     "Will Howard's first series.",
     "Whether Pittsburgh's defense can slow Young and McMillan.",
-    "The AFC North: Cincinnati plays Saturday, so the Steelers will know the stakes."
+    "The AFC North: Cincinnati plays Saturday, so the Steelers will know the stakes.",
+    "Kicker Chris Boswell (back) and tight end Pat Freiermuth are both questionable."
    ],
    "players": [
     {
@@ -2485,56 +2598,68 @@
     {
      "name": "Devin Lloyd",
      "team": "CAR",
-     "status": "Questionable",
-     "note": "Groin; back at practice (limited) Wednesday"
+     "status": "Expected to play",
+     "note": "Groin; no game status"
     },
     {
      "name": "Jaycee Horn",
      "team": "CAR",
-     "status": "Possible return",
-     "note": "Cornerback on IR (quadriceps); limited practice"
+     "status": "Questionable",
+     "note": "Quad; still on IR"
     },
     {
      "name": "Ikem Ekwonu",
      "team": "CAR",
-     "status": "Possible return",
-     "note": "Left tackle on PUP (knee); limited practice"
+     "status": "Questionable",
+     "note": "Knee; still on PUP, \"a really solid week\" per Canales"
     },
     {
      "name": "Mason McCormick",
      "team": "PIT",
-     "status": "Possible return",
-     "note": "Guard; hoping to practice"
+     "status": "Out",
+     "note": "Ankle; designated to return from IR but ruled out"
     },
     {
      "name": "Darren Waller",
      "team": "CAR",
-     "status": "Questionable",
-     "note": "Knee; did not practice Wednesday"
+     "status": "Doubtful",
+     "note": "Knee; no practice all week"
     },
     {
      "name": "Damien Lewis",
      "team": "CAR",
-     "status": "Questionable",
-     "note": "Ankle; did not practice Wednesday"
+     "status": "Expected to play",
+     "note": "Ankle; no game status"
     },
     {
      "name": "Pat Freiermuth",
      "team": "PIT",
-     "status": "Did not practice",
-     "note": "Knee and hamstring; missed Thursday"
+     "status": "Questionable",
+     "note": "Hamstring/knee; did not practice Friday"
     },
     {
      "name": "Nick Herbig",
      "team": "PIT",
-     "status": "Did not practice",
-     "note": "Ribs; missed Thursday"
+     "status": "Questionable",
+     "note": "Ribs"
     },
     {
      "name": "Sean Murphy-Bunting",
      "team": "PIT",
-     "status": "Out (likely)",
-     "note": "Quadriceps; would be a second straight missed game"
+     "status": "Out",
+     "note": "Quad"
+    },
+    {
+     "name": "Chris Boswell",
+     "team": "PIT",
+     "status": "Questionable",
+     "note": "Back"
+    },
+    {
+     "name": "Jalen Coker",
+     "team": "CAR",
+     "status": "Questionable",
+     "note": "Quad; Dave Canales expects him to be available"
     }
    ],
    "coaches": [
@@ -2566,9 +2691,19 @@
    ],
    "reading": [
     {
+     "title": "Mason McCormick OUT for Steelers-Panthers",
+     "source": "Behind the Steel Curtain",
+     "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-injuries/180117/mason-mccormick-out-for-steelers-panthers-injury-report-chris-boswell-pat-freiermuth-nick-herbig-jalen-coker-jaycee-horn"
+    },
+    {
      "title": "Panthers vs. Steelers storylines: The Panthers march to Pittsburgh!",
      "source": "Cat Scratch Reader",
      "url": "https://www.catscratchreader.com/carolina-panthers-analysis/63268/storylines-the-panthers-march-to-pittsburgh"
+    },
+    {
+     "title": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller",
+     "source": "Panthers.com",
+     "url": "https://www.panthers.com/news/three-takeaways-from-friday-including-hope-for-jalen-coker-and-darren-waller-jaycee-horn-ikem-ekwonu"
     },
     {
      "title": "Will Howard will start for the Steelers",
@@ -2604,6 +2739,16 @@
      "title": "Steelers' Week 16 Thursday injury report: positive news on Boswell, negative news on others",
      "source": "Steelers Depot",
      "url": "https://steelersdepot.com/2026/12/steelers-week-16-thursday-injury-report-team-gets-positive-news-on-boswell-negative-news-on-others/"
+    },
+    {
+     "title": "Steelers' Week 16 Friday Injury Report: Four Ruled Out, Three Others Questionable",
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/steelers-week-16-friday-injury-report-four-ruled-out-three-others-questionable/"
+    },
+    {
+     "title": "Panthers-Steelers Week 16 fantasy preview worksheet",
+     "source": "Sharp Football Analysis",
+     "url": "https://www.sharpfootballanalysis.com/fantasy/panthers-steelers-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
     }
    ],
    "film": true
@@ -2641,6 +2786,36 @@
      "players": [
       "Tommy DeVito",
       "Hunter Henry"
+     ]
+    },
+    {
+     "t": "David Bailey has 13 sacks, a Jets rookie record and second in the NFL. Two more breaks Jevon Kearse's NFL rookie record of 15, set in 1999. He also leads the league with six forced fumbles, and Tommy DeVito has been sacked 19 times in five starts.",
+     "pts": 7,
+     "tags": [
+      "history",
+      "stars"
+     ],
+     "pos": [
+      "DE",
+      "QB"
+     ],
+     "players": [
+      "David Bailey",
+      "Tommy DeVito"
+     ]
+    },
+    {
+     "t": "New England's only backup quarterback is rookie Behren Morton, who has played three kneel-downs this season. TreVeyon Henderson is out with an illness, and Rhamondre Stevenson is questionable.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "RB"
+     ],
+     "players": [
+      "Rhamondre Stevenson"
      ]
     },
     {
@@ -2771,7 +2946,7 @@
      "name": "David Bailey",
      "team": "NYJ",
      "pos": "LB",
-     "note": "Rookie; 13 sacks. Limited Wednesday with a hamstring issue"
+     "note": "13 sacks, two shy of the NFL rookie record; questionable (hamstring)"
     }
    ],
    "injuries": [
@@ -2784,8 +2959,8 @@
     {
      "name": "Tommy DeVito",
      "team": "NE",
-     "status": "Expected to play",
-     "note": "Chest/ribs; limited Wednesday but says he feels better"
+     "status": "Questionable",
+     "note": "Chest/ribs; limited all week, expected to start. Named AFC Offensive Player of the Week"
     },
     {
      "name": "A.J. Brown",
@@ -2796,8 +2971,8 @@
     {
      "name": "DeMario Douglas",
      "team": "NE",
-     "status": "Questionable",
-     "note": "Ankle and hip; limited Wednesday"
+     "status": "Expected to play",
+     "note": "Full practice Thursday; no game status"
     },
     {
      "name": "Geno Smith",
@@ -2820,26 +2995,32 @@
     {
      "name": "Rhamondre Stevenson",
      "team": "NE",
-     "status": "Limited practice",
+     "status": "Questionable",
      "note": "Knee"
     },
     {
      "name": "David Bailey",
      "team": "NYJ",
-     "status": "Limited practice",
-     "note": "Hamstring; rookie chasing the sack record"
+     "status": "Questionable",
+     "note": "Hamstring; Aaron Glenn expects him to play"
     },
     {
      "name": "Harrison Phillips",
      "team": "NYJ",
-     "status": "Limited practice",
-     "note": "Ankle"
+     "status": "Expected to play",
+     "note": "No game status"
     },
     {
      "name": "TreVeyon Henderson",
      "team": "NE",
-     "status": "Did not practice",
-     "note": "Illness; missed Wednesday and Thursday"
+     "status": "Out",
+     "note": "Illness"
+    },
+    {
+     "name": "Jeremy Ruckert",
+     "team": "NYJ",
+     "status": "Questionable",
+     "note": "Elbow"
     }
    ],
    "coaches": [
@@ -2865,6 +3046,21 @@
     "Jets defense is a good play against a line that allows a lot of sacks."
    ],
    "reading": [
+    {
+     "title": "Jets rookie sacks leader David Bailey limited by hamstring, but still appears on track to play Pats",
+     "source": "AP via ABC News",
+     "url": "https://abcnews.com/Sports/wireStory/jets-rookie-sacks-leader-david-bailey-limited-hamstring-139170028"
+    },
+    {
+     "title": "DeVito, Stevenson questionable vs. Jets; Henderson ruled out",
+     "source": "NBC Sports Boston via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/devito-stevenson-questionable-vs-jets-163141271.html"
+    },
+    {
+     "title": "Patriots News: Week 16 no gimme game vs. sack-hungry Jets",
+     "source": "Pats Pulpit",
+     "url": "https://www.patspulpit.com/new-england-patriots-news/148264/patriots-news-week-16-gimme-game-sack-hungry-jets"
+    },
     {
      "title": "DeVito steers Patriots through 'street fight' in MNF upset",
      "source": "ESPN",
@@ -2909,6 +3105,11 @@
      "title": "Patriots vs. Jets Thursday injury report: TreVeyon Henderson misses second practice",
      "source": "Pats' Pulpit",
      "url": "https://www.patspulpit.com/new-england-patriots-news/148406/patriots-vs-jets-thursday-injury-report-treveyon-henderson-misses-second-practice"
+    },
+    {
+     "title": "Patriots-Jets Week 16 preview: Keys to victory, prediction and more",
+     "source": "NBC Sports Boston via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/patriots-jets-week-16-preview-115635768.html"
     }
    ],
    "film": true
@@ -2930,7 +3131,7 @@
    "three": [
     "Cleveland (8-6) is fighting New England for the last AFC wild-card spot.",
     "Shedeur Sanders is 2-0 at home but 0-2 on the road this season.",
-    "Baltimore (4-9-1) is out of it; the Ravens are expected to win by about 3."
+    "Baltimore (4-9-1) is out of it and missing key defenders; the Ravens are expected to win by about 3."
    ],
    "stories": [
     {
@@ -2941,6 +3142,23 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Quinshon Judkins returns from a two-game concussion absence for Cleveland. Baltimore ruled out sack leader Mike Green (10 sacks), and Kyle Hamilton, Marlon Humphrey and Nate Wiggins are all questionable or doubtful, so Shedeur Sanders may face a thin Ravens defense.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "LB",
+      "QB"
+     ],
+     "players": [
+      "Quinshon Judkins",
+      "Kyle Hamilton",
+      "Shedeur Sanders"
+     ]
     },
     {
      "t": "Shedeur Sanders took over after Deshaun Watson's season-ending injury. He's been sharp at home and shaky on the road: 60.7% completions, 2 INTs and 7 sacks in two road starts, then three turnovers at the Giants.",
@@ -3100,20 +3318,26 @@
      "team": "BAL",
      "pos": "S",
      "note": ""
+    },
+    {
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "pos": "RB",
+     "note": "Back after two games out with a concussion"
     }
    ],
    "injuries": [
     {
      "name": "Tyson Campbell",
      "team": "CLE",
-     "status": "Out (likely)",
-     "note": "Ankle, week-to-week"
+     "status": "Out",
+     "note": "Knee; Mekhi Blackmon starts"
     },
     {
      "name": "Tytus Howard",
      "team": "CLE",
      "status": "Questionable",
-     "note": "Knee"
+     "note": "Knee; Dawand Jones starts if he sits (one report lists him out)"
     },
     {
      "name": "Quincy Williams",
@@ -3124,8 +3348,8 @@
     {
      "name": "Quinshon Judkins",
      "team": "CLE",
-     "status": "Possible return",
-     "note": "Missed two games in concussion protocol"
+     "status": "Playing",
+     "note": "Cleared the concussion protocol after missing two games"
     },
     {
      "name": "Deshaun Watson",
@@ -3142,20 +3366,32 @@
     {
      "name": "Kyle Hamilton",
      "team": "BAL",
-     "status": "Did not practice",
-     "note": "Groin; missed Wednesday and Thursday"
+     "status": "Questionable",
+     "note": "Groin/foot"
     },
     {
      "name": "Nate Wiggins",
      "team": "BAL",
-     "status": "Did not practice",
-     "note": "Concussion; cornerback"
+     "status": "Doubtful",
+     "note": "Concussion"
     },
     {
      "name": "Marlon Humphrey",
      "team": "BAL",
-     "status": "Limited practice",
-     "note": "Concussion; limited Thursday"
+     "status": "Questionable",
+     "note": "Concussion"
+    },
+    {
+     "name": "Mike Green",
+     "team": "BAL",
+     "status": "Out",
+     "note": "Foot/groin; team sack leader with 10"
+    },
+    {
+     "name": "Mike Hall Jr.",
+     "team": "CLE",
+     "status": "Out",
+     "note": "Concussion"
     }
    ],
    "coaches": [
@@ -3181,6 +3417,16 @@
     "Brissett is a low-end option in superflex leagues."
    ],
    "reading": [
+    {
+     "title": "Ravens' Mike Green ruled out vs. Browns; other starters questionable",
+     "source": "The Baltimore Banner",
+     "url": "https://www.thebanner.com/sports/ravens-nfl/ravens-browns-injury-report-mike-green-nate-wiggins-kyle-hamilton-QSUFZN5UQ5C6RLZ6TK7U7TDR7Q/"
+    },
+    {
+     "title": "Browns rule out 2 defenders; Ravens rule out top sacker, with lots of defenders questionable",
+     "source": "Dawgs By Nature",
+     "url": "https://www.dawgsbynature.com/cleveland-browns-injuries/141882/browns-ravens-injury-week-16-kyle-hamilton-mike-green"
+    },
     {
      "title": "Jared Verse is coming alive for the Browns defense",
      "source": "Dawgs By Nature",
@@ -3220,6 +3466,11 @@
      "title": "Roles are reversed as the playoff-chasing Browns try to complete a sweep of the eliminated Ravens",
      "source": "theScore (AP)",
      "url": "https://www.thescore.com/nfl/news/3692534/roles-are-reversed-as-the-playoff-chasing-browns-try-to-complete-a-sweep-of-the-eliminated-ravens"
+    },
+    {
+     "title": "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries",
+     "source": "Akron Beacon Journal via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/browns-tyson-campbell-ravens-mike-202414292.html"
     }
    ],
    "film": false
@@ -3240,10 +3491,27 @@
    "headline": "Two eliminated division rivals, and a surprise: Daniel Jones makes his first Falcons start after Andy Dalton won last week. Tampa Bay ran for a team-record 324 yards in the first meeting.",
    "three": [
     "Both teams are out of the playoffs.",
-    "Atlanta benched Andy Dalton for Daniel Jones despite Dalton's three-touchdown win.",
+    "Daniel Jones makes his first Falcons start, without Bijan Robinson or Drake London.",
     "Tampa Bay is expected to win by about 3."
    ],
    "stories": [
+    {
+     "t": "Atlanta ruled out Bijan Robinson (knee), fourth in the NFL with 1,219 rushing yards, and Drake London (concussion), who leads the team with 1,123 receiving yards. Tampa Bay safety Antoine Winfield Jr. is out too. Jones's start opens a three-game evaluation.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "WR",
+      "QB"
+     ],
+     "players": [
+      "Bijan Robinson",
+      "Drake London",
+      "Daniel Jones"
+     ]
+    },
     {
      "t": "Atlanta will start Daniel Jones, who joined the practice squad on Dec. 1 after the Colts released him, over Andy Dalton, who threw for 309 yards and 3 TDs in last week's win. Kevin Stefanski called it a 'unique' situation; it doubles as an audition for 2027. Jones had 7 TDs and 13 INTs in 11 Colts starts.",
      "pts": 8,
@@ -3323,7 +3591,7 @@
    ],
    "watch": [
     "Daniel Jones in his Falcons debut.",
-    "Bijan Robinson's status.",
+    "Daniel Jones without Bijan Robinson and Drake London, who are both out.",
     "Whether Tampa Bay runs it down Atlanta's throat again."
    ],
    "players": [
@@ -3352,22 +3620,16 @@
      "note": "First Falcons start; 7 TD, 13 INT in 11 Colts starts"
     },
     {
-     "name": "Bijan Robinson",
-     "team": "ATL",
-     "pos": "RB",
-     "note": "1,641 scrimmage yards; knee"
-    },
-    {
-     "name": "Drake London",
-     "team": "ATL",
-     "pos": "WR",
-     "note": "Concussion"
-    },
-    {
      "name": "Zachariah Branch",
      "team": "ATL",
      "pos": "WR",
      "note": "Rookie; game-winning TD"
+    },
+    {
+     "name": "Kyle Pitts",
+     "team": "ATL",
+     "pos": "TE",
+     "note": "Top healthy target with London out"
     }
    ],
    "injuries": [
@@ -3380,14 +3642,14 @@
     {
      "name": "Drake London",
      "team": "ATL",
-     "status": "Questionable",
-     "note": "Concussion; limited practice Wednesday"
+     "status": "Out",
+     "note": "Concussion"
     },
     {
      "name": "Bijan Robinson",
      "team": "ATL",
-     "status": "Questionable",
-     "note": "Knee; missed Wednesday and Thursday"
+     "status": "Out",
+     "note": "Knee"
     },
     {
      "name": "Bucky Irving",
@@ -3398,14 +3660,20 @@
     {
      "name": "Antoine Winfield Jr.",
      "team": "TB",
-     "status": "Questionable",
-     "note": "Ankle"
+     "status": "Out",
+     "note": "Ankle; downgraded after missing Friday practice"
     },
     {
      "name": "Alex Anzalone",
      "team": "TB",
      "status": "Questionable",
-     "note": "Ankle; missed Wednesday and Thursday"
+     "note": "Ankle; full practice Friday"
+    },
+    {
+     "name": "Billy Bowman Jr.",
+     "team": "ATL",
+     "status": "Out",
+     "note": "Hamstring"
     }
    ],
    "coaches": [
@@ -3430,6 +3698,11 @@
     "Daniel Jones is a risky start in his first game with a new team."
    ],
    "reading": [
+    {
+     "title": "Atlanta Falcons rule out RB Bijan Robinson, WR Drake London against Buccaneers",
+     "source": "Atlanta Journal-Constitution",
+     "url": "https://www.ajc.com/sports/2026/12/atlanta-falcons-rule-out-rb-bijan-robinson-wr-drake-london-against-buccaneers/"
+    },
     {
      "title": "Falcons make QB change for Buccaneers game",
      "source": "Athlon Sports",
@@ -3479,6 +3752,16 @@
      "title": "Falcons RB Bijan Robinson misses 2nd practice ahead of Bucs game",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/falcons-rb-bijan-robinson-misses-181638323.html"
+    },
+    {
+     "title": "The Falcons made their priorities clear with Daniel Jones decision",
+     "source": "The Falcoholic",
+     "url": "https://www.thefalcoholic.com/atlanta-falcons-analysis/99736/the-falcons-made-their-priorities-clear-with-daniel-jones-decision"
+    },
+    {
+     "title": "Buccaneers vs. Falcons: Friday injury report for Week 16",
+     "source": "Bucs Wire (USA Today) via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/buccaneers-vs-falcons-friday-injury-220517083.html"
     }
    ],
    "film": false
@@ -3506,6 +3789,15 @@
     {
      "t": "The two worst teams in the league. The loser is the likely owner of the No. 1 pick.",
      "pts": 10,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "If Miami wins, both teams finish the week 2-13 and the Chargers would hold the No. 1 pick on strength of schedule. Dolphins coach Jeff Hafley asked reporters not to question players about losing for draft position.",
+     "pts": 5,
      "tags": [
       "draft"
      ],
@@ -3626,6 +3918,36 @@
      "team": "LAC",
      "status": "Playing",
      "note": "Returned last week after missing 10 games"
+    },
+    {
+     "name": "Tre' Harris",
+     "team": "LAC",
+     "status": "Out",
+     "note": "Back"
+    },
+    {
+     "name": "David Njoku",
+     "team": "LAC",
+     "status": "Questionable",
+     "note": "Foot"
+    },
+    {
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "status": "Questionable",
+     "note": "Knee"
+    },
+    {
+     "name": "Malik Willis",
+     "team": "MIA",
+     "status": "Playing",
+     "note": "Full practice; off the injury report"
+    },
+    {
+     "name": "Jonah Savaiinaea",
+     "team": "MIA",
+     "status": "Out",
+     "note": "Knee/ankle"
     }
    ],
    "coaches": [
@@ -3668,6 +3990,16 @@
      "title": "Dolphins now alone in last place, on track for No. 1 pick",
      "source": "AP (via TSN)",
      "url": "https://www.tsn.ca/nfl/article/dolphins-now-alone-in-last-place-in-the-nfl-on-track-for-no-1-pick/"
+    },
+    {
+     "title": "Chargers, Dolphins meet with No. 1 pick implications",
+     "source": "KTIK (wire)",
+     "url": "https://www.ktik.com/2026/12/23/chargers-dolphins-meet-with-no-1-pick-implications/"
+    },
+    {
+     "title": "Dolphins final injury report: Who won't or may not play vs. Chargers?",
+     "source": "Dolphins Wire (USA Today) via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-final-injury-report-wont-213918289.html"
     }
    ],
    "film": false
@@ -3703,6 +4035,19 @@
      ],
      "players": [
       "Chase Young"
+     ]
+    },
+    {
+     "t": "Rookie running back Jeremiyah Love was activated from injured reserve on Thursday's deadline and should play on a snap count, per NFL Network. Kellen Moore wouldn't commit to Tyler Shough returning this season.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jeremiyah Love"
      ]
     },
     {
@@ -3806,6 +4151,12 @@
      "team": "ARI",
      "pos": "LB",
      "note": "3 INTs in two games"
+    },
+    {
+     "name": "Jeremiyah Love",
+     "team": "ARI",
+     "pos": "RB",
+     "note": "Rookie back from IR; limited snaps expected"
     }
    ],
    "injuries": [
@@ -3818,20 +4169,32 @@
     {
      "name": "Kaden Elliss",
      "team": "NO",
-     "status": "Questionable",
-     "note": "Knee; limited Wednesday"
+     "status": "Expected to play",
+     "note": "Full practice; no game status"
     },
     {
      "name": "Jeremiyah Love",
      "team": "ARI",
-     "status": "Out",
-     "note": "High ankle sprain; must be activated by Dec. 24 to return this season"
+     "status": "Questionable",
+     "note": "Ankle; activated from IR Thursday, expected on a snap count"
     },
     {
      "name": "Kedon Slovis",
      "team": "ARI",
      "status": "Questionable",
      "note": "Abdominal; day to day, Beck starts"
+    },
+    {
+     "name": "Barion Brown",
+     "team": "NO",
+     "status": "Out",
+     "note": "Knee"
+    },
+    {
+     "name": "Martin Emerson Jr.",
+     "team": "NO",
+     "status": "Out",
+     "note": "Shin"
     }
    ],
    "coaches": [
@@ -3884,6 +4247,21 @@
      "title": "Saints Wednesday injury report: Week 16 vs. Cardinals",
      "source": "NewOrleansSaints.com",
      "url": "https://www.neworleanssaints.com/news/injury-report-arizona-cardinals-vs-new-orleans-saints-2026-nfl-week-16-wednesday"
+    },
+    {
+     "title": "Cardinals-Saints injury report: Jeremiyah Love remains limited following IR decision",
+     "source": "Arizona Sports",
+     "url": "https://arizonasports.com/arizona-cardinals-injury-report/cardinals-saints-week-16-injury-report-jeremiyah-love-limited"
+    },
+    {
+     "title": "Cardinals RB Love activated from IR. What now?",
+     "source": "Revenge of the Birds",
+     "url": "https://www.revengeofthebirds.com/arizona-cardinals-depth-chart/98598/cardinals-rb-love-activated-from-ir-what-now"
+    },
+    {
+     "title": "Everything Kellen Moore Said Ahead of Saints-Cardinals Matchup",
+     "source": "Saints On SI via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/everything-kellen-moore-said-ahead-001624688.html"
     }
    ],
    "film": false
@@ -3987,7 +4365,7 @@
    "watch": [
     "Mendoza's chase for a first home win.",
     "Ward's TD streak.",
-    "Whether Carnell Tate plays."
+    "Elic Ayomanor stepping in for the injured Carnell Tate."
    ],
    "players": [
     {
@@ -4001,12 +4379,6 @@
      "team": "TEN",
      "pos": "RB",
      "note": "143 yards last week"
-    },
-    {
-     "name": "Carnell Tate",
-     "team": "TEN",
-     "pos": "WR",
-     "note": "Rookie; ankle sprain"
     },
     {
      "name": "Fernando Mendoza",
@@ -4031,38 +4403,44 @@
      "team": "LV",
      "pos": "DE",
      "note": ""
+    },
+    {
+     "name": "Elic Ayomanor",
+     "team": "TEN",
+     "pos": "WR",
+     "note": "Likely starter with Carnell Tate out"
     }
    ],
    "injuries": [
     {
      "name": "Carnell Tate",
      "team": "TEN",
-     "status": "Questionable",
-     "note": "Ankle; did not practice Wednesday"
+     "status": "Out",
+     "note": "Low ankle sprain; Elic Ayomanor likely starts"
     },
     {
      "name": "John Franklin-Myers",
      "team": "TEN",
-     "status": "Questionable",
+     "status": "Out",
      "note": "Concussion"
     },
     {
      "name": "Brock Bowers",
      "team": "LV",
-     "status": "Limited practice",
-     "note": "Ankle"
+     "status": "Expected to play",
+     "note": "Ankle; full practice Thursday"
     },
     {
      "name": "Jack Bech",
      "team": "LV",
-     "status": "Questionable",
-     "note": "Concussion protocol"
+     "status": "Expected to play",
+     "note": "Neck; full practice"
     },
     {
      "name": "Maxx Crosby",
      "team": "LV",
-     "status": "Did not practice",
-     "note": "Shoulder; missed Wednesday"
+     "status": "Day-to-day",
+     "note": "Shoulder; did not practice Wednesday or Thursday"
     }
    ],
    "coaches": [
@@ -4087,6 +4465,16 @@
    ],
    "reading": [
     {
+     "title": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
+     "source": "ESPN",
+     "url": "https://espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
+    },
+    {
+     "title": "DJ Glaze needs bounce-back performance in Raiders' Week 16 key matchups vs. Titans",
+     "source": "Silver and Black Pride",
+     "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149879/raiders-titans-week-16-preview-key-matchups-dj-glaze"
+    },
+    {
      "title": "Allegiant Stadium often does not feel like home for the Raiders",
      "source": "FOX Sports (AP)",
      "url": "https://www.foxsports.com/articles/nfl/allegiant-stadium-often-does-not-feel-like-home-for-the-raiders"
@@ -4105,6 +4493,11 @@
      "title": "Carnell Tate suffers ankle sprain",
      "source": "The Fantasy Footballers",
      "url": "https://www.thefantasyfootballers.com/news/654319/carnell-tate-suffers-ankle-sprain-sunday/"
+    },
+    {
+     "title": "Game Preview: Raiders' young core takes center stage in home finale against Titans",
+     "source": "Raiders.com",
+     "url": "https://www.raiders.com/news/game-preview-raiders-young-core-takes-center-stage-in-home-finale-against-titans"
     }
    ],
    "film": false
@@ -4117,14 +4510,14 @@
    "tv": "CBS",
    "fav": "SF",
    "line": 3,
-   "total": 47.5,
+   "total": 47,
    "qAdj": 0,
    "stakes": 80,
    "draft": 0,
-   "stakesWhy": "San Francisco (13-1) has won the NFC West. It clinches the NFC's No. 1 seed with a win plus losses or ties by Chicago (Friday) and Detroit (Monday). Kansas City (9-5) is the AFC's No. 5 seed, two games behind Denver: a Chiefs loss or tie plus a Broncos win or tie on Christmas gives Denver the AFC West.",
-   "headline": "The NFL's best team visits a reeling Kansas City. Brock Purdy is the MVP favorite, and Kyle Shanahan is 0-5 against the Chiefs, including two Super Bowl losses.",
+   "stakesWhy": "San Francisco (13-1) has won the NFC West and leads the race for the NFC's No. 1 seed, but Chicago's Christmas win means it can't clinch the top seed this week. Kansas City (9-5) is the AFC's No. 5 seed, two games behind Denver: a Chiefs loss or tie plus a Broncos win or tie on Christmas gives Denver the AFC West.",
+   "headline": "The NFL's best team visits a reeling Kansas City without Mike Evans or Deebo Samuel Sr. Brock Purdy is the MVP favorite, and Kyle Shanahan is 0-5 against the Chiefs, including two Super Bowl losses.",
    "three": [
-    "San Francisco (13-1) is the NFC's top seed and could clinch it this week.",
+    "San Francisco (13-1) leads the NFC but is missing Mike Evans, Deebo Samuel Sr. and three other starters.",
     "Kansas City has lost three of four, including Monday night at home to New England.",
     "San Francisco is expected to win by about 3."
    ],
@@ -4141,6 +4534,23 @@
      "players": [
       "Kyle Shanahan",
       "Andy Reid"
+     ]
+    },
+    {
+     "t": "San Francisco ruled out receivers Mike Evans and Deebo Samuel Sr., cornerback Deommodore Lenoir and guard Dominick Puni. Keenan Allen and George Kittle carry the passing game; Fred Warner practiced fully and has no game status.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR",
+      "CB"
+     ],
+     "players": [
+      "Mike Evans",
+      "Deebo Samuel Sr.",
+      "Keenan Allen",
+      "George Kittle"
      ]
     },
     {
@@ -4183,7 +4593,7 @@
      ]
     },
     {
-     "t": "San Francisco clinches the NFC's top seed with a win if Chicago and Detroit both lose.",
+     "t": "San Francisco can't clinch the NFC's top seed this week after Chicago beat Green Bay on Christmas, but a win keeps the 49ers two games clear of the Bears with two to play.",
      "pts": 7,
      "tags": [
       "race"
@@ -4295,25 +4705,31 @@
      "team": "KC",
      "pos": "DE",
      "note": "Team-high 10 sacks"
+    },
+    {
+     "name": "Keenan Allen",
+     "team": "SF",
+     "pos": "WR",
+     "note": "Bigger role with Evans and Samuel out"
     }
    ],
    "injuries": [
     {
      "name": "Mike Evans",
      "team": "SF",
-     "status": "Questionable",
-     "note": "Achilles tendinitis; not a tear. Must practice Friday to play"
+     "status": "Out",
+     "note": "Achilles tendinitis in both legs"
     },
     {
      "name": "Deebo Samuel Sr.",
      "team": "SF",
-     "status": "Questionable",
-     "note": "Aggravated shoulder; no new structural damage, could play on a limited workload"
+     "status": "Out",
+     "note": "Shoulder"
     },
     {
      "name": "Deommodore Lenoir",
      "team": "SF",
-     "status": "Questionable",
+     "status": "Out",
      "note": "Knee"
     },
     {
@@ -4331,26 +4747,26 @@
     {
      "name": "Fred Warner",
      "team": "SF",
-     "status": "Questionable",
-     "note": "Ankle and rest; missed Wednesday, likely a non-issue"
+     "status": "Playing",
+     "note": "Full practice Friday; no game status"
     },
     {
      "name": "Dominick Puni",
      "team": "SF",
-     "status": "Questionable",
-     "note": "Knee; missed Wednesday"
+     "status": "Out",
+     "note": "Knee"
     },
     {
      "name": "Dre Greenlaw",
      "team": "SF",
      "status": "Questionable",
-     "note": "Neck; missed Wednesday"
+     "note": "Neck; limited Thursday and Friday"
     },
     {
      "name": "Creed Humphrey",
      "team": "KC",
-     "status": "Did not practice",
-     "note": "Knee bone bruise; missed Wednesday and Thursday"
+     "status": "Expected to play",
+     "note": "Knee bone bruise; Andy Reid says he should be good to go"
     },
     {
      "name": "L'Jarius Sneed",
@@ -4363,6 +4779,12 @@
      "team": "SF",
      "status": "Out",
      "note": "Ankle; injured reserve, practice window delayed"
+    },
+    {
+     "name": "Isaac Guerendo",
+     "team": "SF",
+     "status": "Questionable",
+     "note": "Pectoral; opened his practice window from PUP"
     }
    ],
    "coaches": [
@@ -4393,6 +4815,21 @@
     "Walker faces a tough matchup."
    ],
    "reading": [
+    {
+     "title": "Evans, Lenoir, Puni, and Samuel Sr. Ruled OUT vs. Chiefs | Practice Report",
+     "source": "49ers.com",
+     "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"
+    },
+    {
+     "title": "49ers rule out 4 starters for their matchup against the Chiefs",
+     "source": "Niners Nation",
+     "url": "https://www.ninersnation.com/san-francisco-49ers-injuries/167773/49ers-rule-out-4-starters-for-their-matchup-against-the-chiefs"
+    },
+    {
+     "title": "Chiefs Catch Major Break With Latest 49ers Injury News on Mike Evans, Deebo Samuel",
+     "source": "Sports Illustrated (Chiefs On SI)",
+     "url": "https://www.si.com/nfl/chiefs/onsi/chiefs-catch-major-break-latest-49ers-injury-news-mike-evans-deebo-samuel"
+    },
     {
      "title": "Seven things Solak thinks entering Week 16: Purdy is the MVP",
      "source": "ESPN",
@@ -4447,6 +4884,11 @@
      "title": "Chiefs-49ers Week 16 Thursday: Creed Humphrey misses practice again",
      "source": "Arrowhead Pride",
      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220344/chiefs-49ers-week-16-thursday-injury-report-creed-humphrey-misses-again"
+    },
+    {
+     "title": "Uncertainty on the offensive line remains a Chiefs theme in Week 16",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/220287/uncertainty-offensive-line-remains-chiefs-theme-week-16"
     }
    ],
    "film": true
@@ -4459,7 +4901,7 @@
    "tv": "NBC / Peacock",
    "fav": "JAX",
    "line": 3.5,
-   "total": 54.5,
+   "total": 54,
    "qAdj": 0,
    "stakes": 45,
    "draft": 15,
@@ -4467,7 +4909,7 @@
    "headline": "Sunday night: Trevor Lawrence is expected back from a concussion for a division champion, against a Cowboys team playing out the string with a coach on the hot seat.",
    "three": [
     "Jacksonville has won the AFC South; Dallas is eliminated.",
-    "Trevor Lawrence practiced fully Wednesday and is expected to clear the concussion protocol.",
+    "Trevor Lawrence cleared the concussion protocol and will start.",
     "Jacksonville is expected to win by about 3 or 4, with plenty of points projected."
    ],
    "stories": [
@@ -4617,8 +5059,8 @@
     {
      "name": "Trevor Lawrence",
      "team": "JAX",
-     "status": "Expected to play",
-     "note": "Concussion; full practice Wednesday but still in protocol"
+     "status": "Playing",
+     "note": "Cleared the concussion protocol Thursday"
     },
     {
      "name": "Cole Van Lanen",
@@ -4636,7 +5078,7 @@
      "name": "Cobie Durant",
      "team": "DAL",
      "status": "Questionable",
-     "note": "Concussion protocol; missed Wednesday"
+     "note": "Limited in practice; still in the concussion protocol"
     },
     {
      "name": "Tyler Booker",
@@ -4648,7 +5090,7 @@
      "name": "Travis Hunter",
      "team": "JAX",
      "status": "Questionable",
-     "note": "Thumb; did not practice Wednesday"
+     "note": "Thumb; missed practice Wednesday and Thursday; Liam Coen is \"not concerned\""
     },
     {
      "name": "Bhayshul Tuten",
@@ -4667,6 +5109,12 @@
      "team": "DAL",
      "status": "Questionable",
      "note": "Fractured ring finger; worked on the side"
+    },
+    {
+     "name": "DaRon Bland",
+     "team": "DAL",
+     "status": "Out (IR)",
+     "note": "Done for the season"
     }
    ],
    "coaches": [
@@ -4692,6 +5140,16 @@
     "Lawrence's return helps Parker Washington."
    ],
    "reading": [
+    {
+     "title": "Lawrence Clears Protocol, 'Doing Great…'",
+     "source": "Jaguars.com",
+     "url": "https://www.jaguars.com/news/lawrence-clears-protocol-doing-great"
+    },
+    {
+     "title": "Jaguars' Liam Coen Provides an Encouraging Update on Travis Hunter Ahead of Cowboys Clash",
+     "source": "Sports Illustrated (Jaguar Report)",
+     "url": "https://www.si.com/nfl/jaguars/onsi/jacksonville-liam-coen-provides-an-encouraging-update-on-travis-hunter-ahead-of-cowboys-clash"
+    },
     {
      "title": "5 things to know about the Jaguars ahead of Week 16",
      "source": "Dallas Morning News",
@@ -4726,6 +5184,11 @@
      "title": "Cowboys' Wednesday injury report: two miss practice in the secondary",
      "source": "Sports Illustrated (Cowboys On SI)",
      "url": "https://www.si.com/nfl/cowboys/onsi/dallas-cowboys-wednesday-injury-report-nfl-week-16-shavon-revel-cobie-durant"
+    },
+    {
+     "title": "Dallas Cowboys injuries: Two cornerbacks don't practice",
+     "source": "Blogging The Boys",
+     "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231389/two-cornerbacks-dont-practice-cobie-durant-shavon-revel"
     }
    ],
    "film": false
@@ -4737,17 +5200,17 @@
    "kickoff": "2026-12-28T20:15:00-05:00",
    "tv": "ESPN / ABC",
    "fav": "DET",
-   "line": 6,
-   "total": 49.5,
+   "line": 5.5,
+   "total": 50,
    "qAdj": 0,
    "stakes": 84,
    "draft": 0,
-   "stakesWhy": "The Giants (8-5-1) clinch their first NFC East title since 2011 with a win plus a Washington loss or tie Saturday. Detroit (11-3) clinches a playoff spot with a win or tie, or a Packers loss or tie; it's tied with Chicago in the NFC North but Chicago holds the tiebreaker. A Lions loss also helps San Francisco clinch the No. 1 seed.",
-   "headline": "Monday night with a division title possible for the Giants and the NFC North on the line for Detroit. Jahmyr Gibbs is having one of the great running back seasons.",
+   "stakesWhy": "The Giants (8-5-1) clinch their first NFC East title since 2011 with a win plus a Washington loss or tie Saturday. Detroit (11-3) clinched a playoff spot when Green Bay lost on Christmas; now it's about the division. Chicago (12-3) leads the NFC North by half a game and holds the tiebreaker, so Detroit needs this win and very likely a win at Chicago on Jan. 3.",
+   "headline": "Monday night with a division title possible for the Giants and the NFC North still in reach for Detroit. Jahmyr Gibbs is having one of the great running back seasons.",
    "three": [
     "The Giants can clinch the NFC East for the first time since 2011.",
-    "Detroit (11-3) is tied with Chicago for the NFC North lead.",
-    "Detroit is expected to win by about 6."
+    "Detroit is in the playoffs and trails Chicago by half a game for the NFC North.",
+    "Detroit is expected to win by about 5 or 6."
    ],
    "stories": [
     {
@@ -4765,7 +5228,7 @@
      ]
     },
     {
-     "t": "Detroit is tied with Chicago at 11-3 but needs to finish ahead of the Bears, who beat the Lions on Thanksgiving. They meet again Jan. 3.",
+     "t": "Chicago beat Green Bay on Christmas to go 12-3, which clinched playoff spots for both the Bears and the Lions. Detroit (11-3) can tie the Bears with a win, but Chicago holds the tiebreaker and hosts the Lions on Jan. 3.",
      "pts": 10,
      "tags": [
       "race"
@@ -4929,7 +5392,7 @@
      "name": "Amon-Ra St. Brown",
      "team": "DET",
      "status": "Questionable",
-     "note": "Broken rib; did not practice Thursday. Status depends on pain tolerance"
+     "note": "Ribs; missed Thursday practice, listed as limited Friday"
     },
     {
      "name": "Aidan Hutchinson",
@@ -4952,14 +5415,14 @@
     {
      "name": "Deonte Banks",
      "team": "NYG",
-     "status": "Out (likely)",
-     "note": "Concussion protocol"
+     "status": "Did not practice",
+     "note": "Concussion"
     },
     {
      "name": "Paulson Adebo",
      "team": "NYG",
-     "status": "Questionable",
-     "note": "Shoulder"
+     "status": "Did not practice",
+     "note": "Shoulder; rookie Colton Hood likely starts if he and Banks sit"
     },
     {
      "name": "Greg Newsome II",
@@ -4970,26 +5433,26 @@
     {
      "name": "Jon Runyan Jr.",
      "team": "NYG",
-     "status": "Questionable",
-     "note": "Leg; rolled up on vs. Cleveland"
+     "status": "Did not practice",
+     "note": "Knee"
     },
     {
      "name": "Francis Mauigoa",
      "team": "NYG",
-     "status": "Questionable",
-     "note": "Shoulder; missed the Browns game"
+     "status": "Expected to play",
+     "note": "Shoulder; full practice"
     },
     {
      "name": "Darnell Mooney",
      "team": "NYG",
-     "status": "Questionable",
-     "note": "Knee; missed the Browns game"
+     "status": "Did not practice",
+     "note": "Knee"
     },
     {
-     "name": "Jevon Holland",
+     "name": "Kayvon Thibodeaux",
      "team": "NYG",
-     "status": "Questionable",
-     "note": "Shoulder; returned vs. Cleveland"
+     "status": "Limited practice",
+     "note": "Jaw"
     }
    ],
    "coaches": [
@@ -5020,6 +5483,21 @@
     "Skattebo has seen more work lately."
    ],
    "reading": [
+    {
+     "title": "Lions clinch playoff spot ahead of MNF",
+     "source": "DetroitLions.com",
+     "url": "https://www.detroitlions.com/news/lions-clinch-playoff-spot-ahead-of-mnf"
+    },
+    {
+     "title": "NFC playoff picture: Packers loss clinches Detroit Lions playoff spot",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/186646/updated-nfc-playoff-picture-detroit-lions-clinch-postseason-spot"
+    },
+    {
+     "title": "Giants' Dart works on side with trainers, but return unlikely",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50868963/giants-dart-works-side-trainers-return-unlikely"
+    },
     {
      "title": "Detroit Lions Week 16 playoff-clinching scenarios",
      "source": "Pride of Detroit",
@@ -5069,6 +5547,16 @@
      "title": "Lions, Giants Week 16 injury report: Amon-Ra St. Brown no practice; Devin Cochran returns",
      "source": "Pride of Detroit",
      "url": "https://www.prideofdetroit.com/detroit-lions-news/186279/lions-giants-week-16-injury-report-amon-ra-st-brown-no-practice-devin-cochran-returns"
+    },
+    {
+     "title": "NY Giants injury updates: QB Jaxson Dart spotted at practice",
+     "source": "Big Blue View",
+     "url": "https://www.bigblueview.com/new-york-giants-injuries/185188/jaxson-dart-paulson-adebo-jon-runyan-deonte-banks-sisi-mauigoa"
+    },
+    {
+     "title": "Giants vs. Lions: Storylines to Watch With the NFC East Title Within Reach",
+     "source": "Sports Illustrated (Giants On SI)",
+     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-week-16-storylines-nfc-east-title-01mahsxv7y0g"
     }
    ],
    "film": true

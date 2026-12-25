@@ -3,7 +3,7 @@
  "week": "Playoff first round",
  "n": 2,
  "dates": "Dec 18 to 24",
- "updated": "Thursday, Dec 24, 2026, 5:10 PM",
+ "updated": "Friday, Dec 25, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -1969,7 +1969,8 @@
      "source": "Albuquerque Journal",
      "url": "https://www.abqjournal.com/sports/wyoming-tulane-set-for-new-mexico-bowl/3175757"
     }
-   ]
+   ],
+   "final": "Wyoming 34, Tulane 26"
   },
   {
    "id": "c2-hawaiibowl",
@@ -2015,7 +2016,8 @@
      "source": "KTNV (Las Vegas)",
      "url": "https://www.ktnv.com/sports/unlv-to-take-on-san-diego-state-in-hawaii-bowl-on-christmas-eve"
     }
-   ]
+   ],
+   "final": "UNLV 47, San Diego State 25"
   }
  ]
 }
