@@ -2,7 +2,7 @@
  "week": "Week 16",
  "n": 16,
  "dates": "Dec 24 to Dec 28, 2026",
- "updated": "Friday, Dec 25, 2026, 5:10 PM",
+ "updated": "Saturday, Dec 26, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "note": "Thursday on Christmas Eve, three games on Christmas Day, two on Saturday.",
@@ -12,7 +12,7 @@
    "short": "Bills",
    "conf": "AFC",
    "div": "AFC East",
-   "w": 12,
+   "w": 13,
    "l": 2,
    "t": 0
   },
@@ -121,7 +121,7 @@
    "conf": "AFC",
    "div": "AFC West",
    "w": 11,
-   "l": 3,
+   "l": 4,
    "t": 0
   },
   "KC": {
@@ -274,7 +274,7 @@
    "conf": "NFC",
    "div": "NFC West",
    "w": 8,
-   "l": 6,
+   "l": 7,
    "t": 0
   },
   "SEA": {
@@ -282,7 +282,7 @@
    "short": "Seahawks",
    "conf": "NFC",
    "div": "NFC West",
-   "w": 9,
+   "w": 10,
    "l": 5,
    "t": 0
   },
@@ -1078,7 +1078,7 @@
    "qAdj": 0,
    "stakes": 93,
    "draft": 0,
-   "stakesWhy": "Likely decides the AFC's No. 1 seed and only first-round bye. Buffalo (12-2) has clinched the AFC East; a win in Denver all but locks up the top seed, which the Bills haven't had since 1993. Denver (11-3) leads the AFC West by two games over Kansas City; a Broncos win or tie plus a Chiefs loss or tie Sunday gives Denver the division.",
+   "stakesWhy": "Played Christmas Day. Buffalo won 24-20 to go 13-2 and now clinches the AFC's No. 1 seed with a Jacksonville loss or tie Sunday night, or a win or tie in either of its last two games. Denver (11-4) still leads the AFC West but can't clinch it this week, and its record streak of 18 straight wins in one-score games is over.",
    "headline": "The game of the week: the AFC's two best teams on Christmas, with the No. 1 seed likely on the line and last January's overtime playoff game in the background.",
    "three": [
     "Buffalo (12-2) at Denver (11-3): the winner is the likely No. 1 seed in the AFC.",
@@ -1194,6 +1194,22 @@
      "tags": [],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Final: Josh Allen hit DJ Moore for a 46-yard TD with 1:10 left after Denver had gone ahead 20-17, and Pat Bryant's fumble at the Buffalo 23 sealed it. Allen threw for 291 yards and 3 TDs; Bryant had 10 catches for 131 yards.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Josh Allen",
+      "DJ Moore",
+      "Pat Bryant"
+     ]
     }
    ],
    "watch": [
@@ -1378,9 +1394,25 @@
      "title": "Bills catch big injury break with NFL leading tackler out for Christmas",
      "source": "Sports Illustrated (Bills On SI)",
      "url": "https://www.si.com/nfl/bills/onsi/week-16-bills-catch-big-injury-break-with-nfl-leading-tackler-out-for-christmas"
+    },
+    {
+     "title": "Bills close in on AFC's No. 1 seed, stun Broncos late",
+     "source": "The Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/25/sports/bills-broncos-josh-allen/"
+    },
+    {
+     "title": "Buffalo Bills end Denver Broncos record to take control of No. 1 seed after Josh Allen's late TD pass to DJ Moore",
+     "source": "Sky Sports",
+     "url": "https://www.skysports.com/nfl/news/13627425/nfl-buffalo-bills-end-denver-broncos-record-to-take-control-of-no-1-seed-after-josh-allens-late-touchdown-pass-to-dj-moore"
+    },
+    {
+     "title": "Takeaways from Bills win over the Broncos",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/takeaways-bills-win-over-broncos-194413919.html"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Bills 24, Broncos 20"
   },
   {
    "id": "w16-lar-sea",
@@ -1394,7 +1426,7 @@
    "qAdj": 0,
    "stakes": 86,
    "draft": 0,
-   "stakesWhy": "A wild-card showdown. Seattle (9-5) holds the NFC's No. 7 seed, a game ahead of the Rams (8-6). Green Bay fell to 8-7 with its Christmas loss in Chicago and now needs to win out and have both of these teams lose twice. San Francisco has already won the NFC West. SI's Rams site says a win would lift the Rams' playoff chances to near 50%, and a loss would drop them below 1%. The teams meet again in Week 18.",
+   "stakesWhy": "Played Christmas night. Seattle won 20-13 to go 10-5 and holds the NFC's No. 7 seed, two games clear of the Rams and Green Bay. The Rams (8-7) are eliminated if Minnesota wins or ties Washington on Saturday night.",
    "headline": "A rematch of last season's NFC Championship Game on Christmas night, with a wild-card spot riding on it.",
    "three": [
     "Seattle (9-5) and the Rams (8-6) are fighting for the NFC's last wild-card spots, and Green Bay's loss today raised the stakes.",
@@ -1524,6 +1556,21 @@
      "tags": [],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Final: Jaxon Smith-Njigba caught a 29-yard TD right after the Rams were stopped on fourth-and-1, and Devon Witherspoon intercepted Matthew Stafford late. Emanuel Wilson ran for 113 yards in place of Zach Charbonnet.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR",
+      "RB"
+     ],
+     "players": [
+      "Jaxon Smith-Njigba",
+      "Matthew Stafford"
+     ]
     }
    ],
    "watch": [
@@ -1738,9 +1785,25 @@
      "title": "Seahawks embrace playing on Christmas: 'We're in the entertainment business'",
      "source": "Seahawks.com",
      "url": "https://www.seahawks.com/news/seahawks-embrace-playing-on-christmas-we-re-in-the-entertainment-business"
+    },
+    {
+     "title": "Jaxon Smith-Njigba goes off again, Seahawks beat Rams 20-13 on Christmas night",
+     "source": "NBC Sports (PFT)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaxon-smith-njigba-goes-off-again-seahawks-beat-rams-20-13-on-christmas-night"
+    },
+    {
+     "title": "Seahawks vs. Rams: LA's playoff hopes slip away as Seattle takes Christmas nightcap",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/seahawks-vs-rams-live-updates-score-highlights/live/"
+    },
+    {
+     "title": "Seahawks, on the edge of a playoff berth, relish Christmas Day win over Rams",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/article/seahawks-on-the-edge-of-a-playoff-berth-relish-in-christmas-day-win-over-rams-were-on-a-roll-right-now-071319205.html"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Seahawks 20, Rams 13"
   },
   {
    "id": "w16-cin-ind",
@@ -2067,6 +2130,11 @@
      "title": "Colts release unofficial depth chart for Week 16 v Bengals",
      "source": "Colts.com",
      "url": "https://www.colts.com/news/colts-release-unofficial-depth-chart-for-week-16-v-bengals"
+    },
+    {
+     "title": "Bengals' Chase Brown (ankle) questionable but trending toward playing vs. Colts",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/nfl/story/_/id/50874917/bengals-rb-chase-brown-ankle-questionable-vs-colts"
     }
    ],
    "film": false
@@ -2081,18 +2149,18 @@
    "line": 7,
    "total": 42.5,
    "qAdj": 0,
-   "stakes": 72,
+   "stakes": 76,
    "draft": 0,
-   "stakesWhy": "Minnesota (10-4) clinches a playoff spot with a win or a tie, now that Green Bay lost on Christmas. The Vikings are the NFC's No. 6 seed. Washington (6-7-1) is two games behind the Giants in the NFC East: if Minnesota wins and the Giants win Monday, the Commanders are eliminated.",
+   "stakesWhy": "Minnesota (10-4) clinches a playoff spot with a win or a tie, now that Green Bay lost on Christmas. The Vikings are the NFC's No. 6 seed. A Vikings win or tie also eliminates the Rams, who lost in Seattle on Christmas night. Washington (6-7-1) is two games behind the Giants in the NFC East: if Minnesota wins and the Giants win Monday, the Commanders are eliminated.",
    "headline": "Saturday night, Kirk Cousins against the team that drafted him. Minnesota can clinch, and Washington is close to elimination with Dan Quinn's job in question.",
    "three": [
-    "A Vikings win or tie clinches a playoff spot.",
+    "A Vikings win or tie clinches a playoff spot and eliminates the Rams.",
     "Washington (6-7-1) could be eliminated this weekend.",
     "Minnesota is expected to win by about 7."
    ],
    "stories": [
     {
-     "t": "Minnesota clinches a playoff spot with a win or a tie, after Green Bay lost in Chicago on Christmas. Washington can be eliminated if it loses and the Giants win Monday.",
+     "t": "Minnesota clinches a playoff spot with a win or a tie, after Green Bay lost in Chicago on Christmas. A Vikings win or tie also knocks out the Rams, who lost 20-13 in Seattle. Washington can be eliminated if it loses and the Giants win Monday.",
      "pts": 11,
      "tags": [
       "race"
@@ -2415,6 +2483,21 @@
      "title": "Jayden Daniels, Commanders Get Less Respect From Vikings Line After Injuries Pile Up",
      "source": "Athlon Sports",
      "url": "https://athlonsports.com/nfl/commanders-vikings-line-read-week-16-injuries"
+    },
+    {
+     "title": "Vikings-Commanders injury updates: One starter ruled out, while one is questionable",
+     "source": "Minneapolis Star Tribune",
+     "url": "https://www.startribune.com/minnesota-vikings-washington-commanders-injury-report-nfl-week-16-kyle-van-noy-james-pierre-updates/601948127"
+    },
+    {
+     "title": "Washington Commanders vs Minnesota Vikings 2026: Everything you need to know for the Week 16 game",
+     "source": "Hogs Haven",
+     "url": "https://www.hogshaven.com/washington-commanders-game-information/463552/washington-commanders-vs-minnesota-vikings-2026-everything-need-know-week-16-game"
+    },
+    {
+     "title": "Vikings vs. Commanders Week 16 Game Preview",
+     "source": "Vikings.com",
+     "url": "https://www.vikings.com/news/commanders-game-preview-nfl-week-16-2026"
     }
    ],
    "film": false
@@ -2426,7 +2509,7 @@
    "kickoff": "2026-12-27T13:00:00-05:00",
    "tv": "FOX",
    "fav": "CAR",
-   "line": 3,
+   "line": 2.5,
    "total": 42.5,
    "qAdj": 4,
    "stakes": 77,
@@ -2436,7 +2519,7 @@
    "three": [
     "Will Howard, who has never played a regular-season snap, starts at quarterback for Pittsburgh.",
     "Pittsburgh (8-5-1) is half a game out of first in the AFC North.",
-    "Carolina has won its division and scored 45 last week. The Panthers are expected to win by about 3."
+    "Carolina has won its division and scored 45 last week. The Panthers are expected to win by about 2 or 3."
    ],
    "stories": [
     {
@@ -2535,6 +2618,29 @@
      "pos": [
       "Defense"
      ],
+     "players": []
+    },
+    {
+     "t": "Chuba Hubbard (1,354 yards, 17 rushing TDs) runs into a Steelers defense that ranks second in rushing yards allowed. Carolina is 2-5 when held under 100 rushing yards, per Steelers Depot.",
+     "pts": 5,
+     "tags": [
+      "points"
+     ],
+     "pos": [
+      "RB",
+      "Defense"
+     ],
+     "players": [
+      "Chuba Hubbard"
+     ]
+    },
+    {
+     "t": "Carolina is 0-4 all time in Pittsburgh. Pittsburgh is 3-0 against the NFC South this season.",
+     "pts": 3,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
      "players": []
     }
    ],
@@ -2660,6 +2766,12 @@
      "team": "CAR",
      "status": "Questionable",
      "note": "Quad; Dave Canales expects him to be available"
+    },
+    {
+     "name": "Keeanu Benton",
+     "team": "PIT",
+     "status": "Out (IR)",
+     "note": "Lower leg; placed on injured reserve this week"
     }
    ],
    "coaches": [
@@ -2749,6 +2861,21 @@
      "title": "Panthers-Steelers Week 16 fantasy preview worksheet",
      "source": "Sharp Football Analysis",
      "url": "https://www.sharpfootballanalysis.com/fantasy/panthers-steelers-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
+    },
+    {
+     "title": "Steelers vs. Panthers preview: 5 keys to victory in Week 16",
+     "source": "Steelers Depot",
+     "url": "https://steelersdepot.com/2026/12/steelers-vs-panthers-preview-5-keys-to-victory-in-week-16/"
+    },
+    {
+     "title": "Steelers-Panthers preview: What to expect from Carolina's offense, defense in Week 16",
+     "source": "Behind the Steel Curtain",
+     "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-analysis/180043/steelers-panthers-preview-what-to-expect-from-carolinas-offense-defense-in-week-16-chuba-hubbard-bryce-young-tetairoa-mcmillan"
+    },
+    {
+     "title": "Steelers turn to Will Howard for pivotal clash with surging Panthers",
+     "source": "Field Level Media",
+     "url": "https://fieldlevelmedia.com/nfl/steelers-turn-to-will-howard-for-pivotal-clash-with-surging-panthers/"
     }
    ],
    "film": true
@@ -2760,8 +2887,8 @@
    "kickoff": "2026-12-27T13:00:00-05:00",
    "tv": "CBS",
    "fav": "NYJ",
-   "line": 1.5,
-   "total": 40.5,
+   "line": 3,
+   "total": 41.5,
    "qAdj": 2,
    "stakes": 76,
    "draft": 10,
@@ -2770,11 +2897,11 @@
    "three": [
     "New England (8-6) holds the last AFC wild-card spot after Monday's win at Kansas City.",
     "Tommy DeVito plans to play through a rib injury; Drake Maye could return in Week 17 or 18.",
-    "The Jets are expected to win by about 1 or 2: close to a toss-up."
+    "The Jets are expected to win by about 3."
    ],
    "stories": [
     {
-     "t": "Tommy DeVito threw the winning TD to Hunter Henry with 8 seconds left at Kansas City, playing every snap through a rib injury. He's 3-1 as the starter.",
+     "t": "Tommy DeVito threw the winning TD to Hunter Henry with 8 seconds left at Kansas City, playing every snap through a rib injury. He's listed as questionable but is expected to start, per Netflix's Tom Pelissero.",
      "pts": 12,
      "tags": [
       "drama",
@@ -2960,7 +3087,7 @@
      "name": "Tommy DeVito",
      "team": "NE",
      "status": "Questionable",
-     "note": "Chest/ribs; limited all week, expected to start. Named AFC Offensive Player of the Week"
+     "note": "Chest/ribs; expected to start, per Netflix's Tom Pelissero"
     },
     {
      "name": "A.J. Brown",
@@ -3110,6 +3237,21 @@
      "title": "Patriots-Jets Week 16 preview: Keys to victory, prediction and more",
      "source": "NBC Sports Boston via Yahoo",
      "url": "https://sports.yahoo.com/nfl/articles/patriots-jets-week-16-preview-115635768.html"
+    },
+    {
+     "title": "Patriots-Jets Week 16 preview: Keys to victory, prediction and more",
+     "source": "NBC Sports Boston",
+     "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/jets-week-16-preview-prediction-tommy-devito/821712/"
+    },
+    {
+     "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+     "source": "NBC Sports (PFT)",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable"
+    },
+    {
+     "title": "Jets-Patriots game preview: Geno Smith, Tommy DeVito",
+     "source": "NewYorkJets.com",
+     "url": "https://www.newyorkjets.com/news/jets-patriots-game-preview-geno-smith-tommy-devito-week-16-12-23-2026"
     }
    ],
    "film": true
@@ -3263,6 +3405,13 @@
      "players": [
       "Kyle Hamilton"
      ]
+    },
+    {
+     "t": "Baltimore's forecast: mid-40s with about a 40% chance of rain and gusts in the teens, per Covers' National Weather Service check.",
+     "pts": 2,
+     "tags": [],
+     "pos": [],
+     "players": []
     }
    ],
    "watch": [
@@ -3471,6 +3620,16 @@
      "title": "Browns' Tyson Campbell, Ravens' Mike Green out as defenses fight injuries",
      "source": "Akron Beacon Journal via Yahoo",
      "url": "https://sports.yahoo.com/nfl/articles/browns-tyson-campbell-ravens-mike-202414292.html"
+    },
+    {
+     "title": "Shedeur Sanders leads 7 Browns the Ravens can't overlook in Week 16",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-leads-7-browns-211719498.html"
+    },
+    {
+     "title": "Browns vs. Ravens fantasy football worksheet, Week 16",
+     "source": "Sharp Football Analysis",
+     "url": "https://www.sharpfootballanalysis.com/fantasy/browns-ravens-week-16-fantasy-football-preview-nfl-worksheet-rich-hribar-2026/"
     }
    ],
    "film": false
@@ -3483,7 +3642,7 @@
    "tv": "CBS",
    "fav": "TB",
    "line": 3,
-   "total": 42.5,
+   "total": 41.5,
    "qAdj": 0,
    "stakes": 10,
    "draft": 45,
@@ -3774,7 +3933,7 @@
    "tv": "FOX",
    "fav": "LAC",
    "line": 4.5,
-   "total": 41.5,
+   "total": 42.5,
    "qAdj": 3,
    "stakes": 5,
    "draft": 97,
@@ -4011,7 +4170,7 @@
    "kickoff": "2026-12-27T13:00:00-05:00",
    "tv": "FOX",
    "fav": "NO",
-   "line": 6,
+   "line": 6.5,
    "total": 44.5,
    "qAdj": 3,
    "stakes": 5,
@@ -4021,7 +4180,7 @@
    "three": [
     "Both teams are 4-10 and out of the playoffs.",
     "The loser moves up the draft order.",
-    "New Orleans is expected to win by about 6."
+    "New Orleans is expected to win by about 6 or 7."
    ],
    "stories": [
     {
@@ -4273,7 +4432,7 @@
    "kickoff": "2026-12-27T16:05:00-05:00",
    "tv": "FOX",
    "fav": "LV",
-   "line": 2.5,
+   "line": 3,
    "total": 51.5,
    "qAdj": 0,
    "stakes": 8,
@@ -4283,7 +4442,7 @@
    "three": [
     "Both teams are out of the playoffs.",
     "Cam Ward has the NFL's longest active streak of multi-TD games.",
-    "Las Vegas is expected to win by about 2 or 3."
+    "Las Vegas is expected to win by about 3."
    ],
    "stories": [
     {
@@ -4509,17 +4668,17 @@
    "kickoff": "2026-12-27T16:25:00-05:00",
    "tv": "CBS",
    "fav": "SF",
-   "line": 3,
-   "total": 47,
+   "line": 2.5,
+   "total": 46.5,
    "qAdj": 0,
    "stakes": 80,
    "draft": 0,
-   "stakesWhy": "San Francisco (13-1) has won the NFC West and leads the race for the NFC's No. 1 seed, but Chicago's Christmas win means it can't clinch the top seed this week. Kansas City (9-5) is the AFC's No. 5 seed, two games behind Denver: a Chiefs loss or tie plus a Broncos win or tie on Christmas gives Denver the AFC West.",
+   "stakesWhy": "San Francisco (13-1) has won the NFC West and leads the race for the NFC's No. 1 seed, but Chicago's Christmas win means it can't clinch the top seed this week. Kansas City (9-5) is the AFC's No. 5 seed, a game and a half behind Denver (11-4), which lost to Buffalo on Christmas. A Chiefs win pulls them within a game of the Broncos with two to play; a loss leaves them two and a half back.",
    "headline": "The NFL's best team visits a reeling Kansas City without Mike Evans or Deebo Samuel Sr. Brock Purdy is the MVP favorite, and Kyle Shanahan is 0-5 against the Chiefs, including two Super Bowl losses.",
    "three": [
     "San Francisco (13-1) leads the NFC but is missing Mike Evans, Deebo Samuel Sr. and three other starters.",
     "Kansas City has lost three of four, including Monday night at home to New England.",
-    "San Francisco is expected to win by about 3."
+    "San Francisco is expected to win by about 2 or 3."
    ],
    "stories": [
     {
@@ -4602,7 +4761,7 @@
      "players": []
     },
     {
-     "t": "Kansas City is two games behind Denver; this game could decide whether the Chiefs are still alive in the AFC West.",
+     "t": "Denver lost to Buffalo on Christmas, so the AFC West is still open: a Chiefs win puts them one game behind the Broncos with two weeks left.",
      "pts": 6,
      "tags": [
       "race"
@@ -4638,6 +4797,21 @@
      "tags": [],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "San Francisco is 0-5 at Arrowhead since its last win there in 1982, and Patrick Mahomes is 5-0 against the 49ers, per the AP. Fred Warner says he has never beaten Kansas City.",
+     "pts": 5,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "QB",
+      "LB"
+     ],
+     "players": [
+      "Patrick Mahomes",
+      "Fred Warner"
+     ]
     }
    ],
    "watch": [
@@ -4889,6 +5063,21 @@
      "title": "Uncertainty on the offensive line remains a Chiefs theme in Week 16",
      "source": "Arrowhead Pride",
      "url": "https://www.arrowheadpride.com/kansas-city-chiefs-news/220287/uncertainty-offensive-line-remains-chiefs-theme-week-16"
+    },
+    {
+     "title": "49ers can make their postseason path easier by finally beating their nemesis, the Chiefs",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/49ers-can-make-their-postseason-path-easier-by-finally-beating-their-nemesis-the-chiefs"
+    },
+    {
+     "title": "Chiefs-49ers Week 16 game and score predictions from Arrowhead Pride",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-odds/219942/chiefs-vs-49ers-predictions-week-16-picks"
+    },
+    {
+     "title": "Chiefs-49ers Week 16 final injury report: 2 49ers receivers ruled out",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-injuries/220396/chiefs-49ers-week-16-final-injury-report-2-49ers-receivers-ruled-out"
     }
    ],
    "film": true
@@ -4901,16 +5090,16 @@
    "tv": "NBC / Peacock",
    "fav": "JAX",
    "line": 3.5,
-   "total": 54,
+   "total": 55.5,
    "qAdj": 0,
-   "stakes": 45,
+   "stakes": 58,
    "draft": 15,
-   "stakesWhy": "Jacksonville (10-4) has clinched the AFC South and a top-four seed, most likely No. 3. A Jaguars loss or tie helps Buffalo clinch the AFC's top seed. Dallas (5-9) is eliminated, and Brian Schottenheimer's job is in question.",
-   "headline": "Sunday night: Trevor Lawrence is expected back from a concussion for a division champion, against a Cowboys team playing out the string with a coach on the hot seat.",
+   "stakesWhy": "Buffalo beat Denver on Christmas, so a Jaguars loss or tie clinches the AFC's No. 1 seed and only first-round bye for the Bills. Jacksonville (10-4) has clinched the AFC South and a top-four seed; a win keeps its slim hopes for the top seed alive. Dallas (5-9) is eliminated, and Brian Schottenheimer's job is in question.",
+   "headline": "Sunday night: Trevor Lawrence returns from a concussion, and if Jacksonville stumbles in Dallas, Buffalo locks up the AFC's No. 1 seed.",
    "three": [
-    "Jacksonville has won the AFC South; Dallas is eliminated.",
+    "Jacksonville has won the AFC South; a Jaguars loss or tie hands Buffalo the AFC's No. 1 seed.",
     "Trevor Lawrence cleared the concussion protocol and will start.",
-    "Jacksonville is expected to win by about 3 or 4, with plenty of points projected."
+    "Jacksonville is expected to win by about 3 or 4, in the week's highest-scoring projection."
    ],
    "stories": [
     {
@@ -4978,8 +5167,8 @@
      ]
     },
     {
-     "t": "Jacksonville is still playing for seeding, and its result matters to Buffalo's push for the No. 1 seed.",
-     "pts": 5,
+     "t": "Buffalo fans are Cowboys fans tonight: a Jaguars loss or tie clinches the AFC's No. 1 seed for the Bills after their Christmas win in Denver. A Jacksonville win keeps the Jaguars alive for the top seed.",
+     "pts": 9,
      "tags": [
       "race"
      ],
@@ -4991,6 +5180,17 @@
      "pts": 3,
      "tags": [],
      "pos": [],
+     "players": []
+    },
+    {
+     "t": "Wyatt Milum starts at left tackle, the fourth player there after three earlier starters were lost. Jacksonville's skill players are fully healthy for the first time in more than a month.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "OL"
+     ],
      "players": []
     }
    ],
@@ -5189,6 +5389,21 @@
      "title": "Dallas Cowboys injuries: Two cornerbacks don't practice",
      "source": "Blogging The Boys",
      "url": "https://www.bloggingtheboys.com/dallas-cowboys-injuries/231389/two-cornerbacks-dont-practice-cobie-durant-shavon-revel"
+    },
+    {
+     "title": "Jaguars media give final analysis before Week 16 against Cowboys: 'Control the ball, chains and clock'",
+     "source": "Jaguars.com",
+     "url": "https://jaguars.com/news/jaguars-media-give-final-analysis-before-week-16-against-cowboys-control-the-ball-chains-and-clock"
+    },
+    {
+     "title": "Bills need Cowboys win or tie against Jaguars for AFC No. 1 seed",
+     "source": "Dallas Sports Journal",
+     "url": "https://dallassportsjournal.com/cowboys-jaguars-bills-afc-no-1-seed-scenario/"
+    },
+    {
+     "title": "Cowboys can knock Trevor Lawrence's Jaguars out of AFC No. 1 race",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/nfl/articles/cowboys_can_knock_trevor_lawrences_jaguars_out_of_afc_no_1_race/s1_17810_44760681"
     }
    ],
    "film": false
@@ -5200,8 +5415,8 @@
    "kickoff": "2026-12-28T20:15:00-05:00",
    "tv": "ESPN / ABC",
    "fav": "DET",
-   "line": 5.5,
-   "total": 50,
+   "line": 6,
+   "total": 50.5,
    "qAdj": 0,
    "stakes": 84,
    "draft": 0,
@@ -5210,7 +5425,7 @@
    "three": [
     "The Giants can clinch the NFC East for the first time since 2011.",
     "Detroit is in the playoffs and trails Chicago by half a game for the NFC North.",
-    "Detroit is expected to win by about 5 or 6."
+    "Detroit is expected to win by about 6."
    ],
    "stories": [
     {
@@ -5277,7 +5492,7 @@
      ]
     },
     {
-     "t": "Amon-Ra St. Brown says he broke a rib at Minnesota and that playing Monday depends on his pain tolerance: 'I'm going to do everything I can to be out there.' He did not practice Thursday.",
+     "t": "Amon-Ra St. Brown says he broke a rib at Minnesota. He was limited Friday after sitting out Thursday and is officially questionable; Dan Campbell may make the call late. Isaac TeSlaa would see more snaps if he sits.",
      "pts": 5,
      "tags": [
       "stars"
@@ -5392,7 +5607,7 @@
      "name": "Amon-Ra St. Brown",
      "team": "DET",
      "status": "Questionable",
-     "note": "Ribs; missed Thursday practice, listed as limited Friday"
+     "note": "Broken rib; limited Friday after sitting Thursday. Could be a late decision"
     },
     {
      "name": "Aidan Hutchinson",
@@ -5453,6 +5668,24 @@
      "team": "NYG",
      "status": "Limited practice",
      "note": "Jaw"
+    },
+    {
+     "name": "Isiah Pacheco",
+     "team": "DET",
+     "status": "Questionable",
+     "note": "Ankle"
+    },
+    {
+     "name": "Devin Cochran",
+     "team": "DET",
+     "status": "Questionable",
+     "note": "Partially torn meniscus"
+    },
+    {
+     "name": "Thomas Harper",
+     "team": "DET",
+     "status": "Out",
+     "note": "Ankle"
     }
    ],
    "coaches": [
@@ -5557,6 +5790,26 @@
      "title": "Giants vs. Lions: Storylines to Watch With the NFC East Title Within Reach",
      "source": "Sports Illustrated (Giants On SI)",
      "url": "https://www.si.com/nfl/giants/onsi/giants-lions-week-16-storylines-nfc-east-title-01mahsxv7y0g"
+    },
+    {
+     "title": "Giants vs. Lions: The one New York unit that has Detroit worried",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-preview-pass-rush-amon-ra-st-brown-prediction-01mashkfk1y4"
+    },
+    {
+     "title": "Detroit Lions vs. New York Giants preview, prediction: On Paper",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186554/detroit-lions-vs-new-york-giants-preview-prediction-on-paper"
+    },
+    {
+     "title": "Lions share Amon-Ra St. Brown's game status, rule trio out vs. Giants",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/lions-share-amon-ra-st-212032634.html"
+    },
+    {
+     "title": "Lions, Giants meet on Monday night in Motown, both hoping to take step toward winning division title",
+     "source": "theScore (AP)",
+     "url": "https://thescore.com/nfl/news/3692561/lions-giants-meet-on-monday-night-in-motown-both-hoping-to-take-step-toward-winning-division-title"
     }
    ],
    "film": true

@@ -3,7 +3,7 @@
  "week": "Holiday bowls",
  "n": 3,
  "dates": "Dec 26 to 29",
- "updated": "Friday, Dec 25, 2026, 5:10 PM",
+ "updated": "Saturday, Dec 26, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -208,8 +208,19 @@
      "title": "Virginia Football settles into NYC for Pinstripe Bowl",
      "source": "29News (Charlottesville)",
      "url": "https://www.29news.com/2026/12/24/virginia-football-settles-into-nyc-pinstripe-bowl/"
+    },
+    {
+     "title": "'Cats close 2026 campaign with Pinstripe Bowl victory over Virginia, 20-14",
+     "source": "Northwestern Athletics",
+     "url": "https://nusports.com/news/2026/12/26/cats-close-2026-campaign-with-pinstripe-bowl-victory-over-virginia-20-14"
+    },
+    {
+     "title": "Northwestern gets past Virginia in Pinstripe Bowl",
+     "source": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/college-sports/2026/12/26/northwestern-gets-past-virginia-in-pinstripe-bowl"
     }
-   ]
+   ],
+   "final": "Northwestern 20, Virginia 14"
   },
   {
    "id": "c3-fenwaybowl",
@@ -2034,6 +2045,16 @@
      "title": "ESPN Analyst Takes Oklahoma State as Pop-Tarts Bowl Best Bet Despite Drew Mestemaker's Opt-Out",
      "source": "Heavy",
      "url": "https://heavy.com/sports/college-football/clemson-tigers/espn-analyst-takes-oklahoma-state-as-pop-tarts-bowl-best-bet-despite-drew-mestemakers-opt-out/"
+    },
+    {
+     "title": "Oklahoma State Pop-Tarts Bowl availability tracker: injuries, opt-outs and decisions",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oklahomastate/football/oklahoma-state-pop-tarts-bowl-availability-tracker-injuries-opt-outs-decisions"
+    },
+    {
+     "title": "Oklahoma State could benefit from Clemson's defensive opt-outs",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/oklahoma-state-could-benefit-clemsons-150035109.html"
     }
    ]
   },
@@ -2291,6 +2312,16 @@
      "title": "10 Things Oregon Football Fans Might Be Overlooking Before Alamo Bowl Vs. Houston",
      "source": "Oregon On SI via Yahoo",
      "url": "https://sports.yahoo.com/college-football/articles/10-things-oregon-football-fans-152200415.html"
+    },
+    {
+     "title": "Jamari Johnson and Bear Alexander will play in the Alamo Bowl, leaving Oregon without star opt-outs",
+     "source": "FishDuck",
+     "url": "https://fishduck.com/2026/12/jamari-johnson-and-bear-alexander-will-play-in-the-alamo-bowl-leaving-oregon-without-star-opt-outs/"
+    },
+    {
+     "title": "Oregon doesn't anticipate more opt-outs ahead of Alamo Bowl",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/oregon/football/ducks-not-anticipating-more-opt-outs-ahead-of-alamo-bowl"
     }
    ]
   }
