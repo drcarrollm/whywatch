@@ -3,7 +3,7 @@
  "week": "Holiday bowls",
  "n": 3,
  "dates": "Dec 26 to 29",
- "updated": "Saturday, Dec 26, 2026, 5:10 PM",
+ "updated": "Sunday, Dec 27, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -407,6 +407,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "JC Evans throws for 3 TDs, leading James Madison past Pitt 31-17 in the Fenway Bowl",
+     "source": "CBS Pittsburgh",
+     "url": "https://www.cbsnews.com/pittsburgh/news/james-madison-pittsburgh-score-fenway-bowl/"
+    },
+    {
      "title": "Pitt, James Madison balance Boston sight-seeing with preparation for Wasabi Fenway Bowl",
      "source": "The Boston Globe",
      "url": "https://www.bostonglobe.com/2026/12/24/sports/fenway-bowl-preview-james-madison-pittsburgh/"
@@ -436,7 +441,8 @@
      "source": "Northern Virginia Daily",
      "url": "https://www.nvdaily.com/nvdaily/mutual-respect-between-billy-napier-pat-narduzzi-ahead-of-fenway-bowl-matchup/article_ac64bd60-12f5-5b15-9775-628f82f72503.html"
     }
-   ]
+   ],
+   "final": "James Madison 31, Pitt 17"
   },
   {
    "id": "c3-dukesmayob",
@@ -667,6 +673,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Illinois routs North Carolina 35-14 in Duke's Mayo Bowl",
+     "source": "Daily Herald",
+     "url": "https://www.dailyherald.com/2026/12/26/dane-eisenmenger-throws-for-3-tds-illinois-beats-north-carolina-35-14-in-dukes-mayo-bowl/"
+    },
+    {
      "title": "UNC players dismiss allegations of boycott; Belichick declines comment on alleged NCAA violations",
      "source": "WRAL",
      "url": "https://wral.com/news/local/northcarolina-football-dukes-mayo-bowl-bill-belichick-frantzy-jourdain-heather-holt-boycott-ncaa-violations-december-2026"
@@ -701,7 +712,8 @@
      "source": "Field Level Media",
      "url": "https://fieldlevelmedia.com/ncaaf/changes-abound-for-north-carolina-illinois-ahead-of-dukes-mayo-bowl/"
     }
-   ]
+   ],
+   "final": "Illinois 35, North Carolina 14"
   },
   {
    "id": "c3-68ventures",
@@ -871,6 +883,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "TJ Lester powers Marshall to 41-24 victory over Central Michigan in 68 Ventures Bowl",
+     "source": "The Washington Post",
+     "url": "https://www.washingtonpost.com/sports/colleges/2026/12/26/marshall-central-michigan-score/42b7073c-019b-11f2-80de-af242cb53285_story.html"
+    },
+    {
      "title": "Marshall, Central Michigan set for ground battle in 68 Ventures Bowl",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/marshall-central-michigan-set-for-ground-battle-in-68-ventures-bowl/"
@@ -895,7 +912,8 @@
      "source": "The Herald-Dispatch",
      "url": "https://www.herald-dispatch.com/sports/marshall_sports/marshall-football-herd-to-ramp-back-up-for-68-ventures-bowl/article_aa1f42d8-1597-4eb2-9421-68e6aa9496df.html"
     }
-   ]
+   ],
+   "final": "Marshall 41, Central Michigan 24"
   },
   {
    "id": "c3-cactusbowl",
@@ -1102,6 +1120,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "UCF ends Minnesota's 9-game bowl winning streak at Cactus Bowl",
+     "source": "MPR News",
+     "url": "https://www.mprnews.org/story/2026/12/27/minnesota-gophers-ucf-cactus-bowl"
+    },
+    {
      "title": "Minnesota Gophers Down to Two QBs Ahead of Cactus Bowl",
      "source": "On3 (Gophers Nation)",
      "url": "https://www.on3.com/sites/gophers-nation/news/minnesota-quarterback-room-cactus-bowl-ucf/"
@@ -1131,7 +1154,8 @@
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/college-football/articles/trip-cactus-bowl-homecoming-sorts-164700860.html"
     }
-   ]
+   ],
+   "final": "UCF 24, Minnesota 3"
   },
   {
    "id": "c3-militarybo",
@@ -1522,6 +1546,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Holiday Bowl preview: Duke vs. Arizona",
+     "source": "Duke Basketball Report (SB Nation, via Yahoo)",
+     "url": "https://sports.yahoo.com/college-football/articles/holiday-bowl-preview-duke-vs-135600143.html"
+    },
+    {
      "title": "Holiday Bowl invitation shows how far Arizona has come, how close it was",
      "source": "SB Nation (Yahoo Sports)",
      "url": "https://sports.yahoo.com/college-football/articles/holiday-bowl-invitation-shows-far-130000164.html"
@@ -1545,6 +1574,11 @@
      "title": "Blue Devils Conduct First Practice in San Diego",
      "source": "GoDuke.com",
      "url": "https://goduke.com/news/2026/12/24/football-blue-devils-conduct-first-practice-in-san-diego"
+    },
+    {
+     "title": "Holiday Bowl: Arizona Wildcats vs. Duke score predictions",
+     "source": "Arizona Desert Swarm",
+     "url": "https://www.azdesertswarm.com/football/87314/arizona-wildcats-football-duke-blue-devils-holiday-bowl-score-predictions-analysis-2026"
     }
    ]
   },
@@ -1845,6 +1879,18 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Clemson is short-handed too: Trent Pearman plays on a heavily taped ankle, defensive end Will Heldt and cornerback Ashton Hampton opted out, left tackle Brayden Jacobs and running back Jarvis Green are injured, and two defensive linemen are suspended for the first half.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "DL"
+     ],
+     "players": []
     }
    ],
    "headline": "Oklahoma State lost its record-setting quarterback to the draft, so a true freshman makes his first start against Dabo Swinney's Clemson.",
@@ -2002,6 +2048,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Pop-Tarts Bowl: 5 things to watch for",
+     "source": "The Clemson Insider",
+     "url": "https://www.theclemsoninsider.com/2026/12/25/pop-tarts-bowl-5-things-to-watch-for/"
+    },
+    {
      "title": "Takeaways From Oklahoma State's Pop-Tarts Bowl Depth Chart",
      "source": "Roundtable (OkState)",
      "url": "https://roundtable.io/sports/ncaa/oklahoma-state/football/takeaways-from-oklahoma-states-pop-tarts-bowl-depth-chart"
@@ -2142,6 +2193,17 @@
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Both teams bring mostly full rosters to San Antonio. Oregon's Jamari Johnson, Bear Alexander and Matayo Uiagalelei have committed to playing; Houston expects to be without starting defensive lineman Khalil Laufau, one of five Cougars headed to the transfer portal.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "DL"
+     ],
+     "players": []
     }
    ],
    "headline": "The best non-playoff matchup of the week: No. 17 Oregon, with Chip Kelly back calling plays, against No. 18 Houston and a former Duck.",
@@ -2263,6 +2325,11 @@
    ],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Oregon, Houston bring mostly full rosters to Valero Alamo Bowl as Raiola focuses on finishing strong",
+     "source": "San Antonio Express-News (via Yahoo)",
+     "url": "https://sports.yahoo.com/college-football/articles/oregon-houston-bring-mostly-full-223734907.html"
+    },
     {
      "title": "Willie Fritz Hints at Which Quarterback Oregon Could Face in Alamo Bowl",
      "source": "Oregon On SI",
