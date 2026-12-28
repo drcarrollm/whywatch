@@ -3,7 +3,7 @@
  "week": "Holiday bowls",
  "n": 3,
  "dates": "Dec 26 to 29",
- "updated": "Sunday, Dec 27, 2026, 5:10 PM",
+ "updated": "Monday, Dec 28, 2026, 5:10 PM",
  "status": "scored",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -2150,8 +2150,8 @@
      ]
     },
     {
-     "t": "Houston quarterback Conner Weigman (25 TDs) hopes to play through a shoulder injury; freshman Keisean Henderson started the last two games.",
-     "pts": 5,
+     "t": "Houston ruled out quarterback Conner Weigman (25 TDs, shoulder) on Monday. True freshman Keisean Henderson, the No. 1 quarterback recruit in the 2026 class, makes his third straight start; he is 2-0 with fourth-quarter comebacks over West Virginia and Baylor.",
+     "pts": 6,
      "tags": [
       "drama"
      ],
@@ -2211,7 +2211,7 @@
    "watch": [
     "Chip Kelly's play calls.",
     "Uiagalelei chasing the sack record.",
-    "Who plays quarterback for Houston."
+    "Freshman Keisean Henderson against Oregon's pass rush."
    ],
    "qAdj": 0,
    "line": 3.5,
@@ -2219,7 +2219,7 @@
    "total": 57.5,
    "three": [
     "No. 17 Oregon (8-4) plays No. 18 Houston (9-3) indoors in San Antonio.",
-    "Oregon starts Dylan Raiola, and new offensive coordinator Chip Kelly calls plays.",
+    "Both teams start backup quarterbacks: Oregon's Dylan Raiola and Houston freshman Keisean Henderson.",
     "Oregon is expected to win by about 3 or 4 in the highest-scoring projection of these bowls."
    ],
    "venue": {
@@ -2265,7 +2265,7 @@
      "name": "Keisean Henderson",
      "team": "HOUSTON",
      "pos": "QB",
-     "note": "Freshman; started last two games."
+     "note": "Starting; 2-0 as a starter, about 267 passing and 66 rushing yards a game."
     }
    ],
    "injuries": [
@@ -2278,8 +2278,8 @@
     {
      "name": "Conner Weigman",
      "team": "HOUSTON",
-     "status": "Questionable",
-     "note": "Right shoulder; Willie Fritz: \"We feel like he's going to be healthy\""
+     "status": "Out",
+     "note": "Right shoulder; Houston ruled him out Monday. Keisean Henderson starts."
     },
     {
      "name": "Carmycah Glass",
@@ -2325,6 +2325,11 @@
    ],
    "fantasy": [],
    "reading": [
+    {
+     "title": "Weigman out for Alamo Bowl; Henderson will start at QB for Houston vs. Oregon",
+     "source": "Underdog Dynasty (SB Nation)",
+     "url": "https://www.underdogdynasty.com/big-12/48936/conner-weigman-out-for-alamo-bowl-keisean-henderson-will-start-qb-for-houston-vs-oregon"
+    },
     {
      "title": "Oregon, Houston bring mostly full rosters to Valero Alamo Bowl as Raiola focuses on finishing strong",
      "source": "San Antonio Express-News (via Yahoo)",

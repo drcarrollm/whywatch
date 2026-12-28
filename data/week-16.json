@@ -2,7 +2,7 @@
  "week": "Week 16",
  "n": 16,
  "dates": "Dec 24 to Dec 28, 2026",
- "updated": "Sunday, Dec 27, 2026, 5:10 PM",
+ "updated": "Monday, Dec 28, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "note": "Thursday on Christmas Eve, three games on Christmas Day, two on Saturday.",
@@ -84,7 +84,7 @@
    "short": "Jaguars",
    "conf": "AFC",
    "div": "AFC South",
-   "w": 10,
+   "w": 11,
    "l": 4,
    "t": 0
   },
@@ -112,7 +112,7 @@
    "conf": "AFC",
    "div": "AFC South",
    "w": 3,
-   "l": 11,
+   "l": 12,
    "t": 0
   },
   "DEN": {
@@ -129,7 +129,7 @@
    "short": "Chiefs",
    "conf": "AFC",
    "div": "AFC West",
-   "w": 9,
+   "w": 10,
    "l": 5,
    "t": 0
   },
@@ -138,7 +138,7 @@
    "short": "Raiders",
    "conf": "AFC",
    "div": "AFC West",
-   "w": 5,
+   "w": 6,
    "l": 9,
    "t": 0
   },
@@ -175,7 +175,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 5,
-   "l": 9,
+   "l": 10,
    "t": 0
   },
   "PHI": {
@@ -265,7 +265,7 @@
    "conf": "NFC",
    "div": "NFC West",
    "w": 13,
-   "l": 1,
+   "l": 2,
    "t": 0
   },
   "LAR": {
@@ -4722,6 +4722,11 @@
    ],
    "reading": [
     {
+     "title": "Fernando Mendoza throws for 241 yards and Raiders beat Titans 16-10",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/fernando-mendoza-throws-241-yards-raiders-beat-titans-139200436"
+    },
+    {
      "title": "Titans rookie WR Carnell Tate ruled out vs. Raiders with ankle injury",
      "source": "ESPN",
      "url": "https://espn.com/nfl/story/_/id/50879568/titans-rookie-wr-carnell-tate-ruled-ankle-injury"
@@ -4738,7 +4743,7 @@
     },
     {
      "title": "Titans hold off a late Colts rally for a rare AFC South sweep",
-     "source": "AP (via La Nación)",
+     "source": "AP (via La Naci\u00f3n)",
      "url": "https://www.lanacion.com.ar/usa/titans-hold-off-a-late-colts-rally-for-a-20-14-win-and-rare-afc-south-sweep-of-division-rival-nid20122026/"
     },
     {
@@ -4757,7 +4762,8 @@
      "url": "https://www.raiders.com/news/game-preview-raiders-young-core-takes-center-stage-in-home-finale-against-titans"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Raiders 16, Titans 10"
   },
   {
    "id": "w16-sf-kc",
@@ -5103,6 +5109,11 @@
    ],
    "reading": [
     {
+     "title": "49ers' woes continue with 6th straight loss to Chiefs under Shanahan",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan"
+    },
+    {
      "title": "Evans, Lenoir, Puni, and Samuel Sr. Ruled OUT vs. Chiefs | Practice Report",
      "source": "49ers.com",
      "url": "https://www.49ers.com/news/evans-lenoir-puni-and-samuel-sr-ruled-out-vs-chiefs-practice-report-sfvskc"
@@ -5206,9 +5217,15 @@
      "title": "49ers announce these 6 players as inactive vs. Chiefs",
      "source": "49ers Webzone",
      "url": "https://www.49erswebzone.com/articles/206544-49ers-announce-players-inactive-chiefs/"
+    },
+    {
+     "title": "Seven-game winning streak ends at Arrowhead; 5 takeaways from #SFvsKC",
+     "source": "49ers.com",
+     "url": "https://www.49ers.com/news/seven-game-winning-streak-ends-at-arrowhead-5-takeaways-from-sfvskc"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Chiefs 20, 49ers 9"
   },
   {
    "id": "w16-jax-dal",
@@ -5469,12 +5486,17 @@
    ],
    "reading": [
     {
+     "title": "Jaguars send Cowboys to fourth straight loss, remain in play for AFC's No. 2 seed",
+     "source": "ESPN",
+     "url": "https://espn.com/nfl/story/_/id/50860999/jaguars-beat-cowboys-sunday-night-trevor-lawrence-george-pickens"
+    },
+    {
      "title": "Jaguars vs. Cowboys: what to watch, X-factors and keys to winning on SNF",
      "source": "Black and Teal",
      "url": "https://blackandteal.com/jaguars-vs-cowboys-what-to-watch-x-factors-keys-to-winning-on-snf-trevor-lawrence"
     },
     {
-     "title": "Lawrence Clears Protocol, 'Doing Great…'",
+     "title": "Lawrence Clears Protocol, 'Doing Great\u2026'",
      "source": "Jaguars.com",
      "url": "https://www.jaguars.com/news/lawrence-clears-protocol-doing-great"
     },
@@ -5542,9 +5564,15 @@
      "title": "Jaguars vs. Cowboys Week 16 matchup preview: 5 questions with Blogging The Boys",
      "source": "Big Cat Country",
      "url": "https://www.bigcatcountry.com/jacksonville-jaguars-game-information/93097/5-questions-with-blogging-the-boys-a-cowboys-therapy-session"
+    },
+    {
+     "title": "Cowboys' late rally falls short in loss to Jaguars",
+     "source": "NBC DFW",
+     "url": "https://www.nbcdfw.com/news/sports/blue-star/cowboys-recap/4122182/"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Jaguars 30, Cowboys 24"
   },
   {
    "id": "w16-nyg-det",
@@ -5554,18 +5582,27 @@
    "tv": "ESPN / ABC",
    "fav": "DET",
    "line": 6,
-   "total": 50.5,
+   "total": 50,
    "qAdj": 0,
-   "stakes": 84,
+   "stakes": 86,
    "draft": 0,
-   "stakesWhy": "Washington beat Minnesota on Saturday, so the Giants (8-5-1) can't clinch the NFC East on Monday. A Giants win leaves them two games ahead of Washington (7-7-1) with two to play; a loss cuts the lead to one. Detroit (11-3) is in the playoffs and trails Chicago (12-3) by half a game in the NFC North; the Bears hold the tiebreaker, so Detroit needs this win and very likely a win at Chicago on Jan. 3. Minnesota's loss knocked the Vikings out of the division race.",
-   "headline": "Monday night with the NFC East lead on the line for the Giants and the NFC North still in reach for Detroit. Jahmyr Gibbs is having one of the great running back seasons.",
+   "stakesWhy": "Washington beat Minnesota on Saturday, so the Giants (8-5-1) can't clinch the NFC East on Monday. A Giants win leaves them two games ahead of Washington (7-7-1) with two to play; a loss cuts the lead to one. Detroit (11-3) is in the playoffs and trails Chicago (12-3) by half a game in the NFC North; the Bears hold the tiebreaker, so Detroit needs this win and very likely a win at Chicago on Jan. 3. San Francisco's 20-9 loss at Kansas City on Sunday reopened the race for the NFC's No. 1 seed: a Lions win leaves Detroit and Chicago both one game behind the 49ers (13-2) with two to play.",
+   "headline": "Monday night with the NFC East lead on the line for the Giants, and the NFC North and even the NFC's top seed in reach for Detroit after San Francisco lost Sunday. Jahmyr Gibbs is chasing the single-season scrimmage-yards record.",
    "three": [
-    "The Giants lead the NFC East by a game and a half but can't clinch it Monday.",
-    "Detroit is in the playoffs and trails Chicago by half a game for the NFC North.",
+    "The Giants lead the NFC East by a game and a half but can't clinch it tonight.",
+    "Detroit trails Chicago by half a game, and San Francisco's loss Sunday reopened the race for the NFC's top seed.",
     "Detroit is expected to win by about 6."
    ],
    "stories": [
+    {
+     "t": "San Francisco lost 20-9 at Kansas City on Sunday, so the NFC's No. 1 seed is open again. A Detroit win puts the Lions and Bears both one game behind the 49ers with two to play, and the Lions visit Chicago next week.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Washington's 17-10 win at Minnesota on Saturday took away the Giants' chance to clinch Monday. They finish at Dallas and home against Philadelphia; Washington goes to Jacksonville, then hosts Dallas.",
      "pts": 8,
@@ -5613,7 +5650,7 @@
      "players": []
     },
     {
-     "t": "Jahmyr Gibbs has 2,031 scrimmage yards and 21 TDs; the Lions say only Priest Holmes and O.J. Simpson had 2,000 yards and 20 TDs in a season. His 19 rushing TDs are the most in a player's first four seasons, passing Terrell Davis.",
+     "t": "Jahmyr Gibbs has 2,031 scrimmage yards and 21 TDs; the Lions say only Priest Holmes and O.J. Simpson had 2,000 yards and 20 TDs in a season. His 19 rushing TDs are the most in a player's first four seasons, passing Terrell Davis. He needs about 479 more yards in three games to pass Chris Johnson's single-season record of 2,509 scrimmage yards, set in 2009.",
      "pts": 12,
      "tags": [
       "stars",
@@ -5653,7 +5690,7 @@
      ]
     },
     {
-     "t": "Amon-Ra St. Brown says he broke a rib at Minnesota. He was limited Friday after sitting out Thursday and is officially questionable; Dan Campbell may make the call late. Isaac TeSlaa would see more snaps if he sits.",
+     "t": "Amon-Ra St. Brown broke a rib at Minnesota and is a true game-time decision. ESPN's Adam Schefter said Monday he is planning to play, but the call could still go either way; inactives come out at 6:45 p.m. ET. Isaac TeSlaa would see more snaps if he sits.",
      "pts": 5,
      "tags": [
       "stars"
@@ -5688,12 +5725,37 @@
       "Malik Nabers",
       "Cam Skattebo"
      ]
+    },
+    {
+     "t": "The Giants are 3-0 this season in games where they trailed by double digits, tying the franchise record for such comebacks. They haven't beaten Detroit since 2016 or won in Detroit since 2013.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "J.J. McCarthy leads the NFL in average air yards per attempt, and Detroit ranks 30th in red-zone defense, so expect deep shots to Malik Nabers against a secondary missing safety Thomas Harper.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "J.J. McCarthy",
+      "Malik Nabers"
+     ]
     }
    ],
    "watch": [
-    "Gibbs against the Giants' run defense.",
-    "Detroit's pass rush against McCarthy.",
-    "Whether the Giants arrive already needing just one more win for the division."
+    "Whether Amon-Ra St. Brown plays through the broken rib.",
+    "Gibbs against the Giants' run defense, and his chase of the scrimmage-yards record.",
+    "Rookie Colton Hood and Nic Jones at cornerback against Detroit's receivers.",
+    "Detroit's pass rush against McCarthy and a Giants line missing starters."
    ],
    "players": [
     {
@@ -5706,13 +5768,13 @@
      "name": "Jahmyr Gibbs",
      "team": "DET",
      "pos": "RB",
-     "note": "2,031 scrimmage yards, 21 TDs"
+     "note": "2,031 scrimmage yards, 21 TDs; chasing the record of 2,509"
     },
     {
      "name": "Amon-Ra St. Brown",
      "team": "DET",
      "pos": "WR",
-     "note": "1,125 yards; ribs"
+     "note": "1,125 yards; game-time decision (ribs)"
     },
     {
      "name": "Jameson Williams",
@@ -5736,7 +5798,7 @@
      "name": "J.J. McCarthy",
      "team": "NYG",
      "pos": "QB",
-     "note": "Sacked 22 times in eight starts"
+     "note": "5-3 as Giants starter; leads NFL in air yards per attempt"
     },
     {
      "name": "Cam Skattebo",
@@ -5767,8 +5829,8 @@
     {
      "name": "Amon-Ra St. Brown",
      "team": "DET",
-     "status": "Questionable",
-     "note": "Broken rib; hopes to play through it. Dan Campbell: \"I don't know where he's going to be at.\""
+     "status": "Game-time decision",
+     "note": "Broken rib; Adam Schefter reported Monday he is planning to play, but it could go either way."
     },
     {
      "name": "Aidan Hutchinson",
@@ -5803,8 +5865,8 @@
     {
      "name": "Greg Newsome II",
      "team": "NYG",
-     "status": "Possible return",
-     "note": "Ankle; practice window expected to open"
+     "status": "Out",
+     "note": "Ankle; still on injured reserve"
     },
     {
      "name": "Jon Runyan Jr.",
@@ -5847,6 +5909,12 @@
      "team": "DET",
      "status": "Out",
      "note": "Ankle"
+    },
+    {
+     "name": "Giovanni Manu",
+     "team": "DET",
+     "status": "Out",
+     "note": "Tackle"
     }
    ],
    "coaches": [
@@ -5877,6 +5945,46 @@
     "Skattebo has seen more work lately."
    ],
    "reading": [
+    {
+     "title": "New York Giants offense vs. Detroit Lions defense preview: 4 key stats",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186853/new-york-giants-offense-vs-detroit-lions-defense-preview-4-key-stats"
+    },
+    {
+     "title": "Giants vs. Lions: 3 matchups that could decide Monday night's showdown",
+     "source": "Sports Illustrated (Giants On SI)",
+     "url": "https://www.si.com/nfl/giants/onsi/giants-lions-key-matchups-week-16-mccarthy-gibbs-01matm3c2kkk"
+    },
+    {
+     "title": "Giants meet Lions on Monday Night Football looking to tighten grip on division title",
+     "source": "ABC7 New York (AP)",
+     "url": "https://abc7ny.com/story/giants-meet-lions-monday-night-football-looking-tighten-grip-division-title/20201793"
+    },
+    {
+     "title": "Schefter: St. Brown (ribs) 'planning to play'",
+     "source": "NBC Sports",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play"
+    },
+    {
+     "title": "Lions' Amon-Ra St. Brown: True game-time decision Monday",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/fantasy/football/news/lions-amon-ra-st-brown-true-game-time-decision-monday/"
+    },
+    {
+     "title": "10 things to watch in Giants vs. Lions",
+     "source": "Giants.com",
+     "url": "https://www.giants.com/news/week-16-monday-night-football-john-harbaugh-nfc-east-playoffs-offensive-line-jahmyr-gibbs"
+    },
+    {
+     "title": "Lions receive major break ahead of Monday Night Football against Giants",
+     "source": "Heavy (via Yahoo)",
+     "url": "https://sports.yahoo.com/nfl/articles/lions-receive-major-break-ahead-092041936.html"
+    },
+    {
+     "title": "Giants vs. Lions on MNF: Watch Gibbs chase an all-time NFL record",
+     "source": "DAZN",
+     "url": "https://www.dazn.com/en-US/news/football/giants-vs-lions-monday-night-football-watch-gibbs-record/jjpzci9kd0mz1c12fx40xrajg"
+    },
     {
      "title": "Commanders' win doesn't radically change Giants' playoff path",
      "source": "Giants Wire (USA Today, via Yahoo)",
