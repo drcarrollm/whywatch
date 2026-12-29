@@ -1,5 +1,5 @@
 {
- "current_hint": 14,
+ "current_hint": 17,
  "weeks": [
   {
    "n": 13,
@@ -44,7 +44,7 @@
    "file": "data/week-17.json",
    "start": "2026-12-30",
    "end": "2027-01-05",
-   "status": "projected"
+   "status": "scored"
   },
   {
    "n": 18,

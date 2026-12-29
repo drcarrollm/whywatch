@@ -2,9 +2,300 @@
  "week": "Week 17",
  "n": 17,
  "dates": "Dec 31, 2026 to Jan 4, 2027",
- "status": "projected",
- "note": "",
+ "updated": "Tuesday, Dec 29, 2026, 5:10 PM",
  "byes": [],
+ "status": "scored",
+ "note": "Thursday night on New Year's Eve, two games Saturday, Lions at Bears for the NFC North on Sunday, Monday night in Green Bay.",
+ "teams": {
+  "BUF": {
+   "name": "Buffalo Bills",
+   "short": "Bills",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 13,
+   "l": 2,
+   "t": 0
+  },
+  "NE": {
+   "name": "New England Patriots",
+   "short": "Patriots",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 8,
+   "l": 7,
+   "t": 0
+  },
+  "NYJ": {
+   "name": "New York Jets",
+   "short": "Jets",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 6,
+   "l": 9,
+   "t": 0
+  },
+  "MIA": {
+   "name": "Miami Dolphins",
+   "short": "Dolphins",
+   "conf": "AFC",
+   "div": "AFC East",
+   "w": 1,
+   "l": 14,
+   "t": 0
+  },
+  "CIN": {
+   "name": "Cincinnati Bengals",
+   "short": "Bengals",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 10,
+   "l": 5,
+   "t": 0
+  },
+  "PIT": {
+   "name": "Pittsburgh Steelers",
+   "short": "Steelers",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 8,
+   "l": 6,
+   "t": 1
+  },
+  "CLE": {
+   "name": "Cleveland Browns",
+   "short": "Browns",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 8,
+   "l": 7,
+   "t": 0
+  },
+  "BAL": {
+   "name": "Baltimore Ravens",
+   "short": "Ravens",
+   "conf": "AFC",
+   "div": "AFC North",
+   "w": 5,
+   "l": 9,
+   "t": 1
+  },
+  "JAX": {
+   "name": "Jacksonville Jaguars",
+   "short": "Jaguars",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 11,
+   "l": 4,
+   "t": 0
+  },
+  "HOU": {
+   "name": "Houston Texans",
+   "short": "Texans",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 6,
+   "l": 9,
+   "t": 0
+  },
+  "IND": {
+   "name": "Indianapolis Colts",
+   "short": "Colts",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 4,
+   "l": 11,
+   "t": 0
+  },
+  "TEN": {
+   "name": "Tennessee Titans",
+   "short": "Titans",
+   "conf": "AFC",
+   "div": "AFC South",
+   "w": 3,
+   "l": 12,
+   "t": 0
+  },
+  "DEN": {
+   "name": "Denver Broncos",
+   "short": "Broncos",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 11,
+   "l": 4,
+   "t": 0
+  },
+  "KC": {
+   "name": "Kansas City Chiefs",
+   "short": "Chiefs",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 10,
+   "l": 5,
+   "t": 0
+  },
+  "LV": {
+   "name": "Las Vegas Raiders",
+   "short": "Raiders",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 6,
+   "l": 9,
+   "t": 0
+  },
+  "LAC": {
+   "name": "Los Angeles Chargers",
+   "short": "Chargers",
+   "conf": "AFC",
+   "div": "AFC West",
+   "w": 3,
+   "l": 12,
+   "t": 0
+  },
+  "NYG": {
+   "name": "New York Giants",
+   "short": "Giants",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 8,
+   "l": 6,
+   "t": 1
+  },
+  "WAS": {
+   "name": "Washington Commanders",
+   "short": "Commanders",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 7,
+   "l": 7,
+   "t": 1
+  },
+  "DAL": {
+   "name": "Dallas Cowboys",
+   "short": "Cowboys",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 5,
+   "l": 10,
+   "t": 0
+  },
+  "PHI": {
+   "name": "Philadelphia Eagles",
+   "short": "Eagles",
+   "conf": "NFC",
+   "div": "NFC East",
+   "w": 4,
+   "l": 11,
+   "t": 0
+  },
+  "CHI": {
+   "name": "Chicago Bears",
+   "short": "Bears",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 12,
+   "l": 3,
+   "t": 0
+  },
+  "DET": {
+   "name": "Detroit Lions",
+   "short": "Lions",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 12,
+   "l": 3,
+   "t": 0
+  },
+  "MIN": {
+   "name": "Minnesota Vikings",
+   "short": "Vikings",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 10,
+   "l": 5,
+   "t": 0
+  },
+  "GB": {
+   "name": "Green Bay Packers",
+   "short": "Packers",
+   "conf": "NFC",
+   "div": "NFC North",
+   "w": 8,
+   "l": 7,
+   "t": 0
+  },
+  "CAR": {
+   "name": "Carolina Panthers",
+   "short": "Panthers",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 9,
+   "l": 6,
+   "t": 0
+  },
+  "TB": {
+   "name": "Tampa Bay Buccaneers",
+   "short": "Buccaneers",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 6,
+   "l": 9,
+   "t": 0
+  },
+  "ATL": {
+   "name": "Atlanta Falcons",
+   "short": "Falcons",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 4,
+   "l": 11,
+   "t": 0
+  },
+  "NO": {
+   "name": "New Orleans Saints",
+   "short": "Saints",
+   "conf": "NFC",
+   "div": "NFC South",
+   "w": 5,
+   "l": 10,
+   "t": 0
+  },
+  "SF": {
+   "name": "San Francisco 49ers",
+   "short": "49ers",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 13,
+   "l": 2,
+   "t": 0
+  },
+  "LAR": {
+   "name": "Los Angeles Rams",
+   "short": "Rams",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 8,
+   "l": 7,
+   "t": 0
+  },
+  "SEA": {
+   "name": "Seattle Seahawks",
+   "short": "Seahawks",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 10,
+   "l": 5,
+   "t": 0
+  },
+  "ARI": {
+   "name": "Arizona Cardinals",
+   "short": "Cardinals",
+   "conf": "NFC",
+   "div": "NFC West",
+   "w": 4,
+   "l": 11,
+   "t": 0
+  }
+ },
  "games": [
   {
    "id": "w17-bal-cin",
@@ -12,27 +303,346 @@
    "home": "CIN",
    "kickoff": "2026-12-31T20:15:00-05:00",
    "tv": "Prime Video",
-   "stakes": 48,
-   "draft": 30,
    "fav": "CIN",
-   "line": 6.0,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
+   "line": 7,
+   "total": 50.5,
+   "qAdj": 3,
+   "stakes": 80,
+   "draft": 15,
+   "stakesWhy": "Cincinnati (10-5) wins the AFC North with a win: Pittsburgh (8-6-1) can't catch an 11-5 Bengals team. A tie clinches a playoff spot. The Bengals can also still move up the AFC seeding. Baltimore (5-9-1) is eliminated; its Week 16 win dropped it to about the No. 10 pick.",
+   "headline": "New Year's Eve in Cincinnati: the Bengals can lock up the AFC North against a Ravens team that has shut down Lamar Jackson for the season.",
+   "three": [
+    "A Bengals win clinches the AFC North title.",
+    "Baltimore is out of the playoffs and Lamar Jackson won't play again this season; Jacoby Brissett starts.",
+    "Cincinnati is expected to win by about 7."
+   ],
    "stories": [
     {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
+     "t": "Cincinnati wins the AFC North with a win Thursday. The Bengals beat Indianapolis 41-23 on Saturday to stay in first, a game and a half ahead of Pittsburgh.",
+     "pts": 12,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Joe Burrow"
+     ]
+    },
+    {
+     "t": "Lamar Jackson won't return this season. He hurt his right thumb in Week 8, had surgery and has been on injured reserve; Jesse Minter announced Monday he won't play the last two games. Baltimore is 2-7-1 without him, and his contract situation hangs over the offseason.",
+     "pts": 9,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Lamar Jackson",
+      "Jacoby Brissett"
+     ]
+    },
+    {
+     "t": "Joe Burrow is reportedly playing through a rib cartilage injury on a short week. He threw four TD passes against the Colts and has 36 this season. Former Raven Joe Flacco is his backup.",
+     "pts": 8,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Joe Burrow",
+      "Joe Flacco"
+     ]
+    },
+    {
+     "t": "The first meeting, Oct. 25 in Baltimore: the Ravens led 13-0 at halftime, then Cincinnati scored touchdowns on its first five second-half drives and won 35-13. Burrow threw four TD passes, all after halftime.",
      "pts": 7,
      "tags": [
-      "race",
+      "history"
+     ],
+     "pos": [],
+     "players": [
+      "Joe Burrow",
+      "Zay Flowers"
+     ]
+    },
+    {
+     "t": "Baltimore snapped a nine-game winless streak by beating Cleveland 23-20 in overtime. It nearly blew another late lead: the Ravens have been outscored 148-74 in fourth quarters and have played six straight games decided by three points or fewer.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": [
+      "Jacoby Brissett",
+      "Justice Hill"
+     ]
+    },
+    {
+     "t": "Samaje Perine ran for a career-high 137 yards with Chase Brown out, and Cincinnati forced five turnovers against Indianapolis, including four interceptions.",
+     "pts": 6,
+     "tags": [],
+     "pos": [
+      "RB",
+      "Defense"
+     ],
+     "players": [
+      "Samaje Perine",
+      "Chase Brown"
+     ]
+    },
+    {
+     "t": "Calais Campbell had three sacks Sunday and became the first player with 200 tackles for loss since the stat was first tracked in 2008.",
+     "pts": 6,
+     "tags": [
+      "history",
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Calais Campbell"
+     ]
+    },
+    {
+     "t": "Boye Mafe leads the NFL in sacks (13.5 through 13 games, per Local 12). Trey Hendrickson, who left Cincinnati for Baltimore, is on injured reserve and misses the reunion.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Boye Mafe",
+      "Trey Hendrickson"
+     ]
+    },
+    {
+     "t": "The last Thursday night game of the regular season, and the first Ravens prime-time game in Cincinnati since 2018.",
+     "pts": 3,
+     "tags": [
       "history"
      ],
      "pos": [],
      "players": []
+    }
+   ],
+   "watch": [
+    "Whether Cincinnati clinches the division on New Year's Eve.",
+    "Burrow's ribs, and whether the Bengals lean on Perine.",
+    "Baltimore's late-game defense: it keeps blowing fourth-quarter leads."
+   ],
+   "players": [
+    {
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "pos": "QB",
+     "note": "4 TD passes vs. Indianapolis; 36 this season; playing through a rib injury"
     },
     {
-     "t": "A must-win for the contender against a team that's out of it.",
-     "pts": 4,
+     "name": "Ja'Marr Chase",
+     "team": "CIN",
+     "pos": "WR",
+     "note": "TD catch vs. Indianapolis"
+    },
+    {
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "pos": "WR",
+     "note": "TD catch vs. Indianapolis; passed 1,000 yards in Week 15"
+    },
+    {
+     "name": "Samaje Perine",
+     "team": "CIN",
+     "pos": "RB",
+     "note": "Career-high 137 rushing yards and 2 total TDs"
+    },
+    {
+     "name": "Boye Mafe",
+     "team": "CIN",
+     "pos": "DE",
+     "note": "NFL sack leader"
+    },
+    {
+     "name": "Jacoby Brissett",
+     "team": "BAL",
+     "pos": "QB",
+     "note": "217 yards and a TD vs. Cleveland"
+    },
+    {
+     "name": "Derrick Henry",
+     "team": "BAL",
+     "pos": "RB",
+     "note": "Lost a fumble returned for a TD Sunday"
+    },
+    {
+     "name": "Justice Hill",
+     "team": "BAL",
+     "pos": "RB",
+     "note": "102 rushing yards and a TD vs. Cleveland"
+    },
+    {
+     "name": "Zay Flowers",
+     "team": "BAL",
+     "pos": "WR",
+     "note": "120 first-half yards in the October meeting"
+    },
+    {
+     "name": "Calais Campbell",
+     "team": "BAL",
+     "pos": "DE",
+     "note": "Three sacks vs. Cleveland"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Lamar Jackson",
+     "team": "BAL",
+     "status": "Out",
+     "note": "Right thumb; surgery, won't return this season"
+    },
+    {
+     "name": "Trey Hendrickson",
+     "team": "BAL",
+     "status": "Out",
+     "note": "Elbow; injured reserve"
+    },
+    {
+     "name": "Kyle Hamilton",
+     "team": "BAL",
+     "status": "Questionable",
+     "note": "Groin; left Sunday's game"
+    },
+    {
+     "name": "Ronnie Stanley",
+     "team": "BAL",
+     "status": "Questionable",
+     "note": "Ankle; left Sunday's game"
+    },
+    {
+     "name": "Joe Burrow",
+     "team": "CIN",
+     "status": "Expected to play",
+     "note": "Rib cartilage injury, per NFL Network"
+    },
+    {
+     "name": "Chase Brown",
+     "team": "CIN",
+     "status": "Questionable",
+     "note": "Ankle; inactive vs. Indianapolis"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Zac Taylor",
+     "team": "CIN",
+     "note": "One win from the AFC North title after his team bounced back from a 45-20 loss at Carolina."
+    },
+    {
+     "name": "Jesse Minter",
+     "team": "BAL",
+     "note": "First-year coach; ended a nine-game winless streak Sunday and has ruled Lamar Jackson out for the year."
+    }
+   ],
+   "matchups": [
+    "Bengals pass rush led by Boye Mafe vs. a Ravens line that gave up seven sacks Sunday and may be without left tackle Ronnie Stanley.",
+    "Cincinnati's run game with Samaje Perine (137 yards at Indy) vs. a Baltimore front led by Calais Campbell.",
+    "Burrow and Ja'Marr Chase vs. a Ravens secondary that may be missing Kyle Hamilton."
+   ],
+   "fantasy": [
+    "Burrow, Chase and Higgins are starts in a game projected for about 50 points.",
+    "If Chase Brown sits again, Samaje Perine is a strong play.",
+    "Brissett is a low-end superflex option; Justice Hill outplayed Derrick Henry last week."
+   ],
+   "reading": [
+    {
+     "title": "Bengals NFL playoff picture: Cincinnati on verge of playoff berth after beating Colts",
+     "source": "Cincy Jungle",
+     "url": "https://www.cincyjungle.com/cincinnati-bengals-nfl-playoffs/209498/bengals-nfl-playoff-picture-2027-afc-updated-week-16-colts"
+    },
+    {
+     "title": "Report: Ravens not expected to play Lamar Jackson again this season",
+     "source": "theScore",
+     "url": "https://thescore.com/nfl/news/3693727/report-ravens-not-expected-to-play-lamar-again-this-season"
+    },
+    {
+     "title": "Ravens blow another late lead, but this time they prevail 23-20 in overtime against Browns",
+     "source": "The Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/ravens-blow-another-late-lead-time-prevail-overtime-browns/"
+    },
+    {
+     "title": "Joe Burrow injury update: Bengals QB's ribs ahead of Ravens game on New Year's Eve",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25540211-joe-burrow-injury-update-latest-rumors-bengals-qbs-ribs-ahead-ravens-game-new-years-eve"
+    },
+    {
+     "title": "Bengals rout Colts 41-23 behind five takeaways, four Joe Burrow touchdown passes",
+     "source": "Local 12 (WKRC)",
+     "url": "https://local12.com/sports/bengals/bengals-rout-colts-41-23-behind-five-takeaways-four-joe-burrow-touchdown-passes-interceptions-semaje-perine"
+    },
+    {
+     "title": "Ravens NFL draft order 2027: Week 16 win drops Baltimore to No. 10 pick",
+     "source": "Baltimore Beatdown",
+     "url": "https://www.baltimorebeatdown.com/baltimore-ravens-nfl-draft/89199/ravens-nfl-draft-order-2027-week-16-win-drops-baltimore-to-no-10-pick"
+    },
+    {
+     "title": "Trey Hendrickson's season ends before Ravens-Bengals Week 17 matchup",
+     "source": "Local 12 (WKRC)",
+     "url": "https://local12.com/sports/bengals/trey-hendrickson-season-ends-before-ravens-bengals-week-17-matchup-elbow-injury"
+    }
+   ],
+   "film": true
+  },
+  {
+   "id": "w17-was-jax",
+   "away": "WAS",
+   "home": "JAX",
+   "kickoff": "2027-01-02T16:30:00-05:00",
+   "tv": "NBC / Peacock",
+   "fav": "JAX",
+   "line": 7.5,
+   "total": 46.5,
+   "qAdj": 0,
+   "stakes": 74,
+   "draft": 0,
+   "stakesWhy": "Washington (7-7-1) must win to stay alive in the NFC East: it's a game and a half behind the Giants (8-6-1) and needs to win out while New York loses once (Washington holds the tiebreaker). A Commanders loss plus a Giants win or tie Sunday eliminates them. Jacksonville (11-4) has won the AFC South and is the No. 3 seed; it can reach No. 2 by winning out if Denver loses once. A Jaguars loss or tie clinches the AFC's No. 1 seed for Buffalo.",
+   "headline": "Washington's season on the line against the AFC South champions in the last regular-season game at the original EverBank Stadium, with Buffalo watching for a No. 1 seed clincher.",
+   "three": [
+    "Washington (7-7-1) needs a win to keep its NFC East hopes alive.",
+    "Jacksonville (11-4) is playing for the AFC's No. 2 seed; a Jaguars loss hands Buffalo the No. 1 seed.",
+    "Jacksonville is expected to win by about 7 or 8."
+   ],
+   "stories": [
+    {
+     "t": "Washington is alive only through the NFC East. It needs to beat Jacksonville and Dallas and have the Giants lose to Dallas or Philadelphia; at 9-7-1 apiece the Commanders win the tiebreaker. Next Gen Stats put their playoff chances at 16% after Saturday's win.",
+     "pts": 11,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Jayden Daniels"
+     ]
+    },
+    {
+     "t": "Jacksonville is the AFC's No. 3 seed. Winning out gets it No. 2 if Denver loses once, since Denver won the Week 2 meeting. The No. 1 seed would take two Buffalo losses.",
+     "pts": 8,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Trevor Lawrence"
+     ]
+    },
+    {
+     "t": "Buffalo clinches the AFC's top seed if Jacksonville loses or ties, before the Bills even play Sunday.",
+     "pts": 5,
      "tags": [
       "race"
      ],
@@ -40,44 +650,398 @@
      "players": []
     },
     {
-     "t": "A prime-time game.",
-     "pts": 4,
-     "tags": [],
-     "pos": [],
-     "players": []
-    }
-   ],
-   "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Ravens (5-9-1) at Bengals (10-5). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-no-atl",
-   "away": "NO",
-   "home": "ATL",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 28,
-   "draft": 50,
-   "fav": "ATL",
-   "line": 0.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [
+     "t": "Washington's defense leads the NFL in takeaways. At Minnesota it stopped the Vikings on all eight third downs, forced two turnovers inside its own 10 and won 17-10 after trailing 10-0.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Sonny Styles",
+      "K'Lavon Chaisson",
+      "Amik Robertson"
+     ]
+    },
     {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
+     "t": "Jayden Daniels didn't turn it over at Minnesota and hit rookie Antonio Williams for the winning 22-yard TD on third-and-11. Jacory Croskey-Merritt ran for 128 yards.",
      "pts": 7,
      "tags": [
-      "race",
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "RB",
+      "WR"
+     ],
+     "players": [
+      "Jayden Daniels",
+      "Antonio Williams",
+      "Jacory Croskey-Merritt"
+     ]
+    },
+    {
+     "t": "The Jaguars' last regular-season game at the original EverBank Stadium. They're 5-0 at home this season, outscoring visitors 175-52.",
+     "pts": 6,
+     "tags": [
       "history"
      ],
      "pos": [],
      "players": []
     },
     {
-     "t": "Two struggling teams. The loser moves up the draft order.",
+     "t": "Cornerback Montaric Brown had two interceptions at Dallas, three in two games, and his late pick set up the clinching field goal in a 30-24 win. Jacksonville has run for 100-plus yards in 11 of 15 games.",
      "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "CB",
+      "RB"
+     ],
+     "players": [
+      "Montaric Brown",
+      "J.K. Dobbins",
+      "Bhayshul Tuten"
+     ]
+    },
+    {
+     "t": "Jacksonville's offensive line is in pieces: left tackles Anton Harrison and Walker Little are out for the season with knee injuries, Cole Van Lanen is out until at least the playoffs, and Wyatt Milum left Sunday's game hurt.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "OL"
+     ],
+     "players": []
+    },
+    {
+     "t": "Washington has been streaky: it lost to Tennessee and Atlanta in December but is 5-1-1 after losses this season. Dan Quinn's job was in question two weeks ago.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Dan Quinn"
+     ]
+    }
+   ],
+   "watch": [
+    "Washington's takeaway-hungry defense against Lawrence and a patched-up line.",
+    "Whether Jacksonville keeps the No. 2 seed in play.",
+    "Bills fans: a Jaguars loss locks up Buffalo's No. 1 seed."
+   ],
+   "players": [
+    {
+     "name": "Jayden Daniels",
+     "team": "WAS",
+     "pos": "QB",
+     "note": "13 of 19, 218 yards, winning TD and no turnovers at Minnesota"
+    },
+    {
+     "name": "Jacory Croskey-Merritt",
+     "team": "WAS",
+     "pos": "RB",
+     "note": "128 rushing yards and a TD vs. Minnesota"
+    },
+    {
+     "name": "Antonio Williams",
+     "team": "WAS",
+     "pos": "WR",
+     "note": "Rookie; 5 catches, 103 yards and the winning TD"
+    },
+    {
+     "name": "Sonny Styles",
+     "team": "WAS",
+     "pos": "LB",
+     "note": "Rookie; forced fumble vs. Minnesota"
+    },
+    {
+     "name": "K'Lavon Chaisson",
+     "team": "WAS",
+     "pos": "LB",
+     "note": "Goal-line interception vs. Minnesota"
+    },
+    {
+     "name": "Trevor Lawrence",
+     "team": "JAX",
+     "pos": "QB",
+     "note": "12 of 24, 141 yards, 2 TD, 1 INT at Dallas"
+    },
+    {
+     "name": "J.K. Dobbins",
+     "team": "JAX",
+     "pos": "RB",
+     "note": "79 yards on 13 carries at Dallas"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "pos": "RB",
+     "note": "55 yards and a TD at Dallas"
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "pos": "WR",
+     "note": "Hamstring"
+    },
+    {
+     "name": "Josh Hines-Allen",
+     "team": "JAX",
+     "pos": "DE",
+     "note": "Key sack at Dallas"
+    },
+    {
+     "name": "Montaric Brown",
+     "team": "JAX",
+     "pos": "CB",
+     "note": "Two INTs at Dallas; three in two games"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Travis Hunter",
+     "team": "JAX",
+     "status": "Questionable",
+     "note": "Thumb; missed Week 16, Coen expects him back by the playoffs"
+    },
+    {
+     "name": "Brian Thomas Jr.",
+     "team": "JAX",
+     "status": "Questionable",
+     "note": "Hamstring; didn't return at Dallas"
+    },
+    {
+     "name": "Jessie Bates III",
+     "team": "JAX",
+     "status": "Questionable",
+     "note": "Concussion; didn't return at Dallas"
+    },
+    {
+     "name": "Wyatt Milum",
+     "team": "JAX",
+     "status": "Questionable",
+     "note": "Left tackle; hurt in the first quarter Sunday"
+    },
+    {
+     "name": "Daniel Faalele",
+     "team": "JAX",
+     "status": "Questionable",
+     "note": "Ankle; missed Week 16"
+    },
+    {
+     "name": "Cole Van Lanen",
+     "team": "JAX",
+     "status": "Out",
+     "note": "Ankle; injured reserve"
+    },
+    {
+     "name": "Deatrich Wise Jr.",
+     "team": "WAS",
+     "status": "Questionable",
+     "note": "Shoulder; hurt at Minnesota"
+    },
+    {
+     "name": "Charles Omenihu",
+     "team": "WAS",
+     "status": "Questionable",
+     "note": "Calf; missed Week 16"
+    },
+    {
+     "name": "Treylon Burks",
+     "team": "WAS",
+     "status": "Questionable",
+     "note": "Quadriceps; missed Week 16"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Liam Coen",
+     "team": "JAX",
+     "note": "Back-to-back AFC South titles; called Washington 'a great matchup' for his team."
+    },
+    {
+     "name": "Dan Quinn",
+     "team": "WAS",
+     "note": "His team has bounced back from losses all season; needs two more wins and help."
+    },
+    {
+     "name": "Daronte Jones",
+     "team": "WAS",
+     "note": "Defensive coordinator, influenced by Brian Flores; his unit leads the NFL in takeaways."
+    }
+   ],
+   "matchups": [
+    "Washington's pass rush and takeaway defense vs. a Jaguars line down three left tackles.",
+    "Jacksonville's run game (177 yards at Dallas) vs. Sonny Styles and the Commanders' front.",
+    "Daniels (sacked four times at Minnesota) vs. Josh Hines-Allen and the Jacksonville rush."
+   ],
+   "fantasy": [
+    "Jacory Croskey-Merritt has earned the lead-back role after 128 yards.",
+    "Jacksonville's backfield is split between J.K. Dobbins and Bhayshul Tuten.",
+    "Check Brian Thomas Jr.'s hamstring before starting him."
+   ],
+   "reading": [
+    {
+     "title": "What to watch in Washington Commanders vs. Jacksonville Jaguars",
+     "source": "The Washington Post",
+     "url": "https://www.washingtonpost.com/sports/2026/12/29/what-watch-washington-commanders-vs-jacksonville-jaguars/"
+    },
+    {
+     "title": "Commanders CB Amik Robertson made 3 of the 8 third-down stops vs. Vikings",
+     "source": "Hogs Haven",
+     "url": "https://hogshaven.com/washington-commanders-news/464984/amik-robertson-made-3-of-the-8-third-down-stops-vs-vikings-daniel-ekuale-sonny-styles-tress-way-croskey-merritt-daronte-jones-david-blough"
+    },
+    {
+     "title": "'Big Day for Brown': Top storylines from Jaguars' 30-24 win over Cowboys",
+     "source": "Jaguars.com",
+     "url": "https://www.jaguars.com/news/big-day-for-brown-top-storylines-from-jaguars-30-24-win-over-cowboys-in-week-16"
+    },
+    {
+     "title": "Commanders defense keeps Vikings from clinching in 17-10 win",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/commanders-defense-keeps-vikings-from-clinching-in-1710-win-after-daniels-td-pass-breaks-tie-in-4th"
+    },
+    {
+     "title": "Jaguars playoff picture: Jacksonville tied for second place in the AFC",
+     "source": "Big Cat Country",
+     "url": "https://www.bigcatcountry.com/jacksonville-jaguars-nfl-playoffs/93216/jaguars-playoff-picture-afc-division-leaders-wild-card-standings-week-16"
+    },
+    {
+     "title": "Commanders don't dwell on latest win with 2 weeks remaining",
+     "source": "The Washington Times",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/commanders-dont-dwell-latest-win-playoff-odds-2-weeks-remaining/"
+    },
+    {
+     "title": "Commanders vs. Vikings winners and losers",
+     "source": "Sports Illustrated (Commander Country)",
+     "url": "https://www.si.com/nfl/commanders/onsi/commanders-vikings-winners-losers-week-16"
+    }
+   ],
+   "film": true
+  },
+  {
+   "id": "w17-kc-lac",
+   "away": "KC",
+   "home": "LAC",
+   "kickoff": "2027-01-02T20:00:00-05:00",
+   "tv": "Peacock",
+   "fav": "KC",
+   "line": 7.5,
+   "total": 45.5,
+   "qAdj": 0,
+   "stakes": 80,
+   "draft": 20,
+   "stakesWhy": "Kansas City (10-5) clinches a playoff spot with a win or tie. The AFC West is also riding on it: Denver (11-4) wins the division if the Chiefs lose, and Denver doesn't play until Sunday night. The Chargers (3-12) are eliminated; their win at Miami made the Dolphins near-certain to pick first, and they're in the mix for the next few picks.",
+   "headline": "Saturday night in Los Angeles: Kansas City has to win to clinch a playoff spot and keep its AFC West hopes alive, against the team that knocked it out last December.",
+   "three": [
+    "A Chiefs win clinches a playoff spot; a loss gives Denver the AFC West.",
+    "Kansas City bounced back with a 20-9 win over San Francisco.",
+    "Kansas City is expected to win by about 7 or 8."
+   ],
+   "stories": [
+    {
+     "t": "A Chiefs win clinches a playoff spot and keeps the division alive. A Chiefs loss hands the AFC West to Denver, which plays at New England on Sunday night.",
+     "pts": 13,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Patrick Mahomes"
+     ]
+    },
+    {
+     "t": "Kansas City's defense intercepted Brock Purdy three times in a 20-9 win over the NFL's top-scoring team, after the Chiefs had lost three of four. Arrowhead Pride gave its game ball to cornerback Nohl Williams.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Nohl Williams",
+      "Chris Jones"
+     ]
+    },
+    {
+     "t": "Patrick Mahomes threw two TD passes against San Francisco, to Rashee Rice and Kenneth Walker III. It's his first season back from the torn ACL he suffered against the Chargers on Dec. 14, 2025.",
+     "pts": 8,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Patrick Mahomes",
+      "Rashee Rice",
+      "Kenneth Walker III"
+     ]
+    },
+    {
+     "t": "Last December the Chargers beat Kansas City 16-13 in Kansas City, eliminating the Chiefs from the playoffs for the first time since 2014.",
+     "pts": 6,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Kansas City won the October meeting 22-6, when the Chargers were 0-6. Walker ran for 128 yards and two TDs.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Kenneth Walker III"
+     ]
+    },
+    {
+     "t": "The Chargers won the matchup of the NFL's two worst teams, 22-20 at Miami. Derwin James Jr. had 2.5 sacks and tipped the late pass that was intercepted, and Cameron Dicker kicked the winning field goal.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Derwin James Jr.",
+      "Cameron Dicker",
+      "Justin Herbert"
+     ]
+    },
+    {
+     "t": "Justin Herbert threw a TD and ran for another at Miami. The Chargers fired offensive coordinator Mike McDaniel on Dec. 7, and the offense has been better since.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Justin Herbert",
+      "Jim Harbaugh"
+     ]
+    },
+    {
+     "t": "The Chargers are 3-12 and draft position is what's left for them; their win cost them a shot at the No. 1 pick.",
+     "pts": 4,
      "tags": [
       "draft"
      ],
@@ -85,356 +1049,3020 @@
      "players": []
     }
    ],
-   "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Saints (5-10) at Falcons (4-11). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-sea-car",
-   "away": "SEA",
-   "home": "CAR",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 69,
-   "draft": 0,
-   "fav": "CAR",
-   "line": 0.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [
-    {
-     "t": "Both teams are in the playoff race.",
-     "pts": 8,
-     "tags": [
-      "race"
-     ],
-     "pos": [],
-     "players": []
-    }
+   "watch": [
+    "Whether Kansas City clinches, or Denver wins the division from its couch.",
+    "Chiefs pass rush vs. a Chargers line that had allowed a league-high 48 sacks through Week 15.",
+    "Derwin James Jr. against his division rival."
    ],
-   "headline": "Both teams are in the playoff race.",
-   "stakesWhy": "Seahawks (10-5) at Panthers (9-6). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-ind-cle",
-   "away": "IND",
-   "home": "CLE",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 31,
-   "draft": 50,
-   "fav": "CLE",
-   "line": 5.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Colts (4-11) at Browns (8-7). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-nyg-dal",
-   "away": "NYG",
-   "home": "DAL",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 44,
-   "draft": 30,
-   "fav": "NYG",
-   "line": 2.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [
+   "players": [
     {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
-     "pts": 7,
-     "tags": [
-      "race",
-      "history"
-     ],
-     "pos": [],
-     "players": []
+     "name": "Patrick Mahomes",
+     "team": "KC",
+     "pos": "QB",
+     "note": "23 of 35, 196 yards, 2 TD, 1 INT vs. San Francisco"
     },
     {
-     "t": "A must-win for the contender against a team that's out of it.",
-     "pts": 4,
-     "tags": [
-      "race"
-     ],
-     "pos": [],
-     "players": []
+     "name": "Kenneth Walker III",
+     "team": "KC",
+     "pos": "RB",
+     "note": "TD catch vs. San Francisco; 128 yards vs. LAC in October"
+    },
+    {
+     "name": "Rashee Rice",
+     "team": "KC",
+     "pos": "WR",
+     "note": "TD catch vs. San Francisco"
+    },
+    {
+     "name": "Travis Kelce",
+     "team": "KC",
+     "pos": "TE",
+     "note": ""
+    },
+    {
+     "name": "Chris Jones",
+     "team": "KC",
+     "pos": "DT",
+     "note": ""
+    },
+    {
+     "name": "George Karlaftis",
+     "team": "KC",
+     "pos": "DE",
+     "note": ""
+    },
+    {
+     "name": "Nohl Williams",
+     "team": "KC",
+     "pos": "CB",
+     "note": "Interception vs. San Francisco"
+    },
+    {
+     "name": "Justin Herbert",
+     "team": "LAC",
+     "pos": "QB",
+     "note": "213 yards, a passing TD and a rushing TD at Miami"
+    },
+    {
+     "name": "Derwin James Jr.",
+     "team": "LAC",
+     "pos": "S",
+     "note": "2.5 sacks and a tipped pass at Miami"
+    },
+    {
+     "name": "Ladd McConkey",
+     "team": "LAC",
+     "pos": "WR",
+     "note": ""
+    },
+    {
+     "name": "Khalil Mack",
+     "team": "LAC",
+     "pos": "LB",
+     "note": ""
     }
    ],
-   "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Giants (8-5-1) at Cowboys (5-10). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-was-jax",
-   "away": "WAS",
-   "home": "JAX",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 58,
-   "draft": 0,
-   "fav": "JAX",
-   "line": 5.0,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Commanders (7-7-1) at Jaguars (11-4). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "injuries": [
+    {
+     "name": "Teair Tart",
+     "team": "LAC",
+     "status": "Questionable",
+     "note": "Leg; carted off at Miami"
+    },
+    {
+     "name": "Rashawn Slater",
+     "team": "LAC",
+     "status": "Out",
+     "note": "Injured most of the season"
+    },
+    {
+     "name": "Felix Anudike-Uzomah",
+     "team": "KC",
+     "status": "Out",
+     "note": "Dislocated elbow on Dec. 21"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Andy Reid",
+     "team": "KC",
+     "note": "His team bounced back from three losses in four games; one win from a playoff spot."
+    },
+    {
+     "name": "Jim Harbaugh",
+     "team": "LAC",
+     "note": "3-12 in his third season after firing his offensive coordinator in December."
+    },
+    {
+     "name": "Steve Spagnuolo",
+     "team": "KC",
+     "note": "Defensive coordinator; his unit picked off Brock Purdy three times."
+    }
+   ],
+   "matchups": [
+    "Chiefs pass rush vs. a Chargers line that had allowed a league-high 48 sacks through Week 15.",
+    "Walker and the Kansas City run game vs. a Chargers defense that just lost Teair Tart.",
+    "Derwin James Jr. and Khalil Mack vs. Mahomes."
+   ],
+   "fantasy": [
+    "Kenneth Walker III ran for 128 yards against the Chargers in October.",
+    "Rashee Rice is Mahomes's go-to target lately.",
+    "Herbert is a risky start against a Kansas City defense playing well."
+   ],
+   "reading": [
+    {
+     "title": "Chiefs-49ers: 5 instant takeaways from Chiefs' bounce-back win",
+     "source": "Arrowhead Pride",
+     "url": "https://www.arrowheadpride.com/kansas-city-chiefs-analysis/220549/chiefs-49ers-5-instant-takeaways-chiefs-bounce-back-win"
+    },
+    {
+     "title": "Chiefs vs. 49ers: live updates, score and highlights",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/chiefs-vs-49ers-live-updates-score-highlights/live/"
+    },
+    {
+     "title": "Chargers find a way at the end, beat Dolphins 22-20",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/chargers-find-a-way-at-the-end-beat-dolphins-2220-in-matchup-of-teams-with-nfls-worst-records"
+    },
+    {
+     "title": "Takeaways from the Chargers' win over the Dolphins",
+     "source": "Chargers.com",
+     "url": "https://www.chargers.com/news/dolphins-draft-odds-takeaways-week-16"
+    },
+    {
+     "title": "Chiefs-Chargers game flexed to Saturday night in Los Angeles",
+     "source": "KCTV5",
+     "url": "https://www.kctv5.com/2026/12/22/chiefs-chargers-game-first-january-weekend-flexed-saturday-night-los-angeles/"
+    },
+    {
+     "title": "Chiefs' playoff scenarios: How Kansas City can clinch or miss the postseason",
+     "source": "KCTV5",
+     "url": "https://www.kctv5.com/2026/12/24/chiefs-playoff-scenarios-how-kansas-city-can-clinch-or-miss-postseason/?outputType=amp"
+    },
+    {
+     "title": "Mahomes tears ACL as Chargers eliminate Chiefs with 16-13 victory (Dec. 2025)",
+     "source": "CTV News (AP)",
+     "url": "https://www.ctvnews.ca/sports/article/mahomes-tears-acl-as-chargers-eliminate-chiefs-from-playoff-contention-with-16-13-victory/"
+    }
+   ],
+   "film": true
   },
   {
    "id": "w17-buf-mia",
    "away": "BUF",
    "home": "MIA",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 50,
-   "draft": 70,
+   "tv": "CBS",
    "fav": "BUF",
-   "line": 10.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
+   "line": 15.5,
+   "total": 46.5,
+   "qAdj": 2,
+   "stakes": 60,
+   "draft": 50,
+   "stakesWhy": "Buffalo (13-2) clinches the AFC's No. 1 seed and only first-round bye with a win or tie, or with a Jacksonville loss or tie on Saturday, so it may already be settled by kickoff. Miami (1-14) is eliminated and clinches the No. 1 pick in the draft with a loss, its first top pick since 2008.",
+   "headline": "Buffalo can lock up the AFC's top seed in Miami, and a Dolphins loss would lock up the No. 1 pick in the draft.",
+   "three": [
+    "Buffalo clinches the AFC's No. 1 seed with a win, unless Jacksonville's result settles it Saturday.",
+    "A Miami loss clinches the No. 1 pick in the draft.",
+    "Buffalo is expected to win by about 15 or 16."
+   ],
    "stories": [
     {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
-     "pts": 7,
+     "t": "One win from the AFC's No. 1 seed and only bye. If Jacksonville loses or ties Saturday, Buffalo clinches before kickoff and could rest starters.",
+     "pts": 10,
      "tags": [
-      "race",
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Josh Allen"
+     ]
+    },
+    {
+     "t": "Josh Allen's 46-yard TD to DJ Moore with 1:10 left beat Denver 24-20 on Christmas and ended the Broncos' NFL-record streak of 18 straight wins in one-score games. Allen threw three TDs with no interceptions.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Josh Allen",
+      "DJ Moore"
+     ]
+    },
+    {
+     "t": "Miami is one loss from the No. 1 pick. The Dolphins have lost nine straight, most recently 22-20 to the Chargers when a late Malik Willis pass was intercepted. Jeff Hafley said he was 'gutted for the players.'",
+     "pts": 8,
+     "tags": [
+      "draft",
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Malik Willis",
+      "Jeff Hafley"
+     ]
+    },
+    {
+     "t": "Rookie receiver Caleb Douglas had 180 yards against the Chargers, a career high and a Dolphins rookie record.",
+     "pts": 5,
+     "tags": [
+      "rookies",
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Caleb Douglas"
+     ]
+    },
+    {
+     "t": "DJ Moore hyperextended his left knee on Christmas before scoring the winner; his status is the Bills' main injury question.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "DJ Moore"
+     ]
+    },
+    {
+     "t": "Buffalo won the first meeting 26-9 in November. Its only two losses this season are to New England.",
+     "pts": 3,
+     "tags": [
       "history"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Whether Buffalo has already clinched, and how long the starters play.",
+    "Caleb Douglas after a record day.",
+    "Miami's draft fate: a loss locks up the No. 1 pick."
+   ],
+   "players": [
+    {
+     "name": "Josh Allen",
+     "team": "BUF",
+     "pos": "QB",
+     "note": "3 TDs, no INTs at Denver"
+    },
+    {
+     "name": "James Cook III",
+     "team": "BUF",
+     "pos": "RB",
+     "note": "1,441 rushing yards entering Week 16"
+    },
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "pos": "WR",
+     "note": "Winning 46-yard TD at Denver; knee"
+    },
+    {
+     "name": "Amani Hooker",
+     "team": "BUF",
+     "pos": "S",
+     "note": "Fumble recovery sealed the Denver win"
+    },
+    {
+     "name": "Malik Willis",
+     "team": "MIA",
+     "pos": "QB",
+     "note": "17 of 30, 233 yards, 2 INTs vs. the Chargers"
+    },
+    {
+     "name": "Caleb Douglas",
+     "team": "MIA",
+     "pos": "WR",
+     "note": "Rookie; 180 yards vs. the Chargers"
+    },
+    {
+     "name": "Ollie Gordon II",
+     "team": "MIA",
+     "pos": "RB",
+     "note": "62 yards and a TD vs. the Chargers"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "DJ Moore",
+     "team": "BUF",
+     "status": "Questionable",
+     "note": "Hyperextended left knee on Christmas"
+    },
+    {
+     "name": "Dalton Kincaid",
+     "team": "BUF",
+     "status": "Unclear",
+     "note": "Joe Brady gave an update after the Denver game"
+    },
+    {
+     "name": "Jacob Rodriguez",
+     "team": "MIA",
+     "status": "Questionable",
+     "note": "Quad; hurt vs. the Chargers"
+    },
+    {
+     "name": "Major Burns",
+     "team": "MIA",
+     "status": "Questionable",
+     "note": "Concussion vs. the Chargers"
+    },
+    {
+     "name": "Jaylin Simpson",
+     "team": "MIA",
+     "status": "Questionable",
+     "note": "Knee"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Joe Brady",
+     "team": "BUF",
+     "note": "First-year coach, 13-2 and one win from the No. 1 seed."
+    },
+    {
+     "name": "Jeff Hafley",
+     "team": "MIA",
+     "note": "First-year coach; Miami has lost nine straight."
+    }
+   ],
+   "matchups": [
+    "Buffalo's top-ranked run game vs. a Miami defense dealing with injuries.",
+    "Willis and Caleb Douglas vs. a Bills secondary that just held Denver in the red zone."
+   ],
+   "fantasy": [
+    "If Buffalo has clinched by Sunday, its starters may not play the whole game; check news before kickoff.",
+    "Caleb Douglas is a waiver add after 180 yards."
+   ],
+   "reading": [
+    {
+     "title": "Bills 1 seed clinch scenarios: Buffalo has two chances before they play again",
+     "source": "Buffalo Rumblings",
+     "url": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148737/bills-1-seed-clinch-afc-playoff-scenarios"
+    },
+    {
+     "title": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win"
+    },
+    {
+     "title": "Josh Allen's late 46-yard TD stuns the Broncos",
+     "source": "The Boston Globe (AP)",
+     "url": "https://www.bostonglobe.com/2026/12/25/sports/bills-broncos-josh-allen/"
+    },
+    {
+     "title": "Dolphins WR Caleb Douglas nominated for Rookie of the Week after record game",
+     "source": "The Phinsider",
+     "url": "https://www.thephinsider.com/miami-dolphins-news/126824/dolphins-wide-receiver-caleb-douglas-nominated-for-rookie-of-the-week-award-after-record-game-against-chargers"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-ind-cle",
+   "away": "IND",
+   "home": "CLE",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "CLE",
+   "line": 6,
+   "total": 40.5,
+   "qAdj": 3,
+   "stakes": 42,
+   "draft": 5,
+   "stakesWhy": "Cleveland (8-7) is outside the AFC playoff spots behind Pittsburgh (8-6-1) and New England (8-7). The Browns must win out and need the Steelers or Patriots to lose; a Browns loss plus a Patriots win Sunday night eliminates them. Indianapolis (4-11) is eliminated and traded its first-round pick to the Jets, so losing doesn't help the Colts.",
+   "headline": "Cleveland's playoff hopes are on life support after an overtime loss in Baltimore. Anthony Richardson gets another start after a five-turnover game.",
+   "three": [
+    "Cleveland (8-7) must win out and get help to make the playoffs.",
+    "Anthony Richardson keeps his job after five turnovers against Cincinnati.",
+    "Cleveland is expected to win by about 6."
+   ],
+   "stories": [
+    {
+     "t": "Cleveland has to win, then needs Pittsburgh or New England to lose. The Patriots play Sunday night, after this game.",
+     "pts": 9,
+     "tags": [
+      "race"
      ],
      "pos": [],
      "players": []
     },
     {
-     "t": "A must-win for the contender against a team that's out of it.",
-     "pts": 4,
+     "t": "Anthony Richardson threw four interceptions and lost a fumble against Cincinnati, the most turnovers by any player in a game this season, and was hurt twice (pec and elbow). Shane Steichen is sticking with him: 'I want him to grow through these opportunities.'",
+     "pts": 8,
      "tags": [
-      "race"
+      "drama"
      ],
-     "pos": [],
-     "players": []
-    }
-   ],
-   "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Bills (13-2) at Dolphins (1-14). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-den-ne",
-   "away": "DEN",
-   "home": "NE",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 63,
-   "draft": 0,
-   "fav": "DEN",
-   "line": 1.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Broncos (11-4) at Patriots (8-7). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-min-nyj",
-   "away": "MIN",
-   "home": "NYJ",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 43,
-   "draft": 0,
-   "fav": "MIN",
-   "line": 2.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Vikings (10-5) at Jets (6-9). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-pit-ten",
-   "away": "PIT",
-   "home": "TEN",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 33,
-   "draft": 50,
-   "fav": "PIT",
-   "line": 4.0,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [
-    {
-     "t": "A must-win for the contender against a team that's out of it.",
-     "pts": 4,
-     "tags": [
-      "race"
+     "pos": [
+      "QB",
+      "Coach"
      ],
-     "pos": [],
-     "players": []
-    }
-   ],
-   "headline": "A must-win for the contender against a team that's out of it.",
-   "stakesWhy": "Steelers (8-6-1) at Titans (3-12). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
-  },
-  {
-   "id": "w17-kc-lac",
-   "away": "KC",
-   "home": "LAC",
-   "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 48,
-   "draft": 50,
-   "fav": "KC",
-   "line": 5.5,
-   "total": 44,
-   "qAdj": 0,
-   "lineEst": true,
-   "stories": [
-    {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
-     "pts": 7,
-     "tags": [
-      "race",
-      "history"
-     ],
-     "pos": [],
-     "players": []
+     "players": [
+      "Anthony Richardson",
+      "Shane Steichen"
+     ]
     },
     {
-     "t": "A must-win for the contender against a team that's out of it.",
+     "t": "Shedeur Sanders was sacked seven times in Baltimore and went 23 of 37 for 232 yards. Todd Monken took the blame: 'I've got to coach better.'",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Shedeur Sanders",
+      "Todd Monken"
+     ]
+    },
+    {
+     "t": "The Browns' defense had seven sacks, two by Mason Graham, and Denzel Ward's 53-yard fumble return forced overtime after Jared Verse knocked the ball loose from Derrick Henry.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Denzel Ward",
+      "Jared Verse",
+      "Mason Graham"
+     ]
+    },
+    {
+     "t": "Cleveland's run game managed 64 yards on 17 carries in Baltimore.",
+     "pts": 3,
+     "tags": [],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Quinshon Judkins"
+     ]
+    },
+    {
+     "t": "The Colts have lost four of five. They fired GM Chris Ballard in October and released Daniel Jones in November; second-year QB Riley Leonard is the backup.",
      "pts": 4,
      "tags": [
-      "race"
+      "drama"
      ],
-     "pos": [],
-     "players": []
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Riley Leonard"
+     ]
     }
    ],
-   "headline": "Division game, which counts extra in playoff tiebreakers.",
-   "stakesWhy": "Chiefs (10-5) at Chargers (3-12). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "watch": [
+    "Cleveland's pass rush against a turnover-prone Richardson.",
+    "Whether Sanders gets time to throw.",
+    "The scoreboard: Pittsburgh and New England's results decide whether this matters."
+   ],
+   "players": [
+    {
+     "name": "Shedeur Sanders",
+     "team": "CLE",
+     "pos": "QB",
+     "note": "23 of 37, 232 yards, TD; sacked 7 times in Baltimore"
+    },
+    {
+     "name": "Harold Fannin Jr.",
+     "team": "CLE",
+     "pos": "TE",
+     "note": "Team leader in catches and yards"
+    },
+    {
+     "name": "Quinshon Judkins",
+     "team": "CLE",
+     "pos": "RB",
+     "note": ""
+    },
+    {
+     "name": "Mason Graham",
+     "team": "CLE",
+     "pos": "DT",
+     "note": "Two sacks last week"
+    },
+    {
+     "name": "Denzel Ward",
+     "team": "CLE",
+     "pos": "CB",
+     "note": "53-yard fumble-return TD"
+    },
+    {
+     "name": "Anthony Richardson",
+     "team": "IND",
+     "pos": "QB",
+     "note": "Five turnovers vs. Cincinnati; still the starter"
+    },
+    {
+     "name": "Jonathan Taylor",
+     "team": "IND",
+     "pos": "RB",
+     "note": ""
+    },
+    {
+     "name": "Laiatu Latu",
+     "team": "IND",
+     "pos": "DE",
+     "note": ""
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Anthony Richardson",
+     "team": "IND",
+     "status": "Expected to play",
+     "note": "Left elbow and right pec; returned both times Saturday"
+    },
+    {
+     "name": "Sauce Gardner",
+     "team": "IND",
+     "status": "Out",
+     "note": "Neck; season over"
+    },
+    {
+     "name": "Maliek Collins",
+     "team": "CLE",
+     "status": "Questionable",
+     "note": "Achilles tendon issue"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Todd Monken",
+     "team": "CLE",
+     "note": "Took responsibility for the offense after the Baltimore loss."
+    },
+    {
+     "name": "Shane Steichen",
+     "team": "IND",
+     "note": "4-11; his future may be tied to Richardson's."
+    }
+   ],
+   "matchups": [
+    "Cleveland's pass rush (seven sacks in Baltimore) vs. Richardson.",
+    "Sanders, sacked seven times in Baltimore, vs. a Colts pass rush led by Laiatu Latu."
+   ],
+   "fantasy": [
+    "Browns defense is a strong start against a quarterback with five turnovers last week.",
+    "Harold Fannin Jr. remains Cleveland's most reliable target.",
+    "Richardson has rushing upside but a low floor."
+   ],
+   "reading": [
+    {
+     "title": "3 takeaways from Browns' disappointing Week 16 loss to Baltimore",
+     "source": "Sports Illustrated (Browns On SI)",
+     "url": "https://www.si.com/nfl/browns/onsi/3-takeaways-from-browns-disappointing-week-16-loss-to-baltimore-ravens-01mawjwpfhr9"
+    },
+    {
+     "title": "Plan is for Colts QB Anthony Richardson to remain starter against Browns",
+     "source": "Stampede Blue",
+     "url": "https://www.stampedeblue.com/indianapolis-colts-news/131370/plan-is-for-colts-qb-anthony-richardson-to-remain-starter-against-browns-next-week"
+    },
+    {
+     "title": "Ravens blow another late lead, but this time prevail 23-20 in overtime against Browns",
+     "source": "The Washington Times (AP)",
+     "url": "https://www.washingtontimes.com/news/2026/dec/27/ravens-blow-another-late-lead-time-prevail-overtime-browns/"
+    },
+    {
+     "title": "Browns AFC playoff path: Losses mount, competition falters going into Week 17",
+     "source": "Dawgs By Nature",
+     "url": "https://www.dawgsbynature.com/cleveland-browns-discussion/142270/browns-afc-playoff-path-week-17-afc-north-steelers-patriots-bengals"
+    }
+   ],
+   "film": false
   },
   {
    "id": "w17-lar-tb",
    "away": "LAR",
    "home": "TB",
    "kickoff": "2027-01-03T13:00:00-05:00",
-   "tv": "",
-   "stakes": 33,
-   "draft": 0,
+   "tv": "FOX",
    "fav": "LAR",
-   "line": 0.5,
-   "total": 44,
+   "line": 3.5,
+   "total": 40.5,
    "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Rams (8-7) at Buccaneers (6-9). Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "stakes": 35,
+   "draft": 15,
+   "stakesWhy": "The Rams (8-7) are on the edge of elimination. They're out with a loss or tie here, a Vikings win or tie against the Jets, or a Seahawks loss at Carolina; NBC Los Angeles put their playoff chances at 1% after the Christmas loss. Tampa Bay (6-9) is eliminated, and this is its final home game.",
+   "headline": "The Rams' last gasp: they need a win and plenty of help, against a Bucs team playing its home finale for pride.",
+   "three": [
+    "The Rams need a win and help to stay alive; a loss ends their season.",
+    "Tampa Bay is eliminated but just beat Atlanta 26-9.",
+    "The Rams are expected to win by about 3 or 4 in a low-scoring game."
+   ],
+   "stories": [
+    {
+     "t": "The Rams' playoff hopes are down to about 1%. A loss here, or a Vikings win, ends them.",
+     "pts": 9,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Sean McVay went for it on fourth-and-1 from his own 29 in a 10-10 game at Seattle. Matthew Stafford's sneak was stopped, and Seattle scored on the next play. 'This one is on me,' McVay said.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach",
+      "QB"
+     ],
+     "players": [
+      "Sean McVay",
+      "Matthew Stafford"
+     ]
+    },
+    {
+     "t": "The Rams managed 110 total yards in the 20-13 loss. Stafford went 24 of 41 for 191 yards and two interceptions, and Blake Corum and Kyren Williams combined for 70 rushing yards.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "RB"
+     ],
+     "players": [
+      "Matthew Stafford",
+      "Blake Corum",
+      "Kyren Williams"
+     ]
+    },
+    {
+     "t": "Davante Adams is unlikely to play after missing time since Oct. 18 with a hamstring injury, and Puka Nacua's season ended with MCL surgery.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Davante Adams",
+      "Puka Nacua"
+     ]
+    },
+    {
+     "t": "Baker Mayfield completed his first 14 passes, a personal record, in a 26-9 win at Atlanta. Sean Tucker ran for 123 yards starting in place of Bucky Irving, and Tampa Bay sacked Daniel Jones four times.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "RB"
+     ],
+     "players": [
+      "Baker Mayfield",
+      "Sean Tucker"
+     ]
+    },
+    {
+     "t": "Mayfield revived his career with the Rams before landing in Tampa Bay.",
+     "pts": 4,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Baker Mayfield"
+     ]
+    },
+    {
+     "t": "Tampa Bay lost its NFC South title streak to Carolina, and there are questions about the coaching staff's future. Todd Bowles says he's focused on finishing the right way.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Todd Bowles"
+     ]
+    },
+    {
+     "t": "Emeka Egbuka had a career-high 8 catches for 90 yards and a TD at Atlanta.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Emeka Egbuka"
+     ]
+    },
+    {
+     "t": "At 6-9, Tampa Bay's draft position still moves with each loss.",
+     "pts": 3,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Whether the Rams' offense can move the ball after 110 yards at Seattle.",
+    "Baker Mayfield against his former team.",
+    "The Vikings-Jets score: a Minnesota win ends the Rams' season."
+   ],
+   "players": [
+    {
+     "name": "Matthew Stafford",
+     "team": "LAR",
+     "pos": "QB",
+     "note": "191 yards, 2 INT at Seattle"
+    },
+    {
+     "name": "Blake Corum",
+     "team": "LAR",
+     "pos": "RB",
+     "note": "TD at Seattle"
+    },
+    {
+     "name": "Kyren Williams",
+     "team": "LAR",
+     "pos": "RB",
+     "note": ""
+    },
+    {
+     "name": "Baker Mayfield",
+     "team": "TB",
+     "pos": "QB",
+     "note": "23 of 30, 212 yards, TD; first 14 passes complete"
+    },
+    {
+     "name": "Emeka Egbuka",
+     "team": "TB",
+     "pos": "WR",
+     "note": "Career-high 8 catches, 90 yards, TD"
+    },
+    {
+     "name": "Sean Tucker",
+     "team": "TB",
+     "pos": "RB",
+     "note": "123 yards and a TD on 29 carries"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Davante Adams",
+     "team": "LAR",
+     "status": "Doubtful",
+     "note": "Hamstring; out since Oct. 18"
+    },
+    {
+     "name": "Puka Nacua",
+     "team": "LAR",
+     "status": "Out",
+     "note": "MCL surgery; season over"
+    },
+    {
+     "name": "Tristan Wirfs",
+     "team": "TB",
+     "status": "Out",
+     "note": "Knee; injured reserve"
+    },
+    {
+     "name": "Josiah Trotter",
+     "team": "TB",
+     "status": "Uncertain",
+     "note": "Left knee; left Week 16"
+    },
+    {
+     "name": "Bucky Irving",
+     "team": "TB",
+     "status": "Uncertain",
+     "note": "Missed Week 16"
+    },
+    {
+     "name": "Jacob Parrish",
+     "team": "TB",
+     "status": "Uncertain",
+     "note": "Concussion evaluation in Week 16"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Sean McVay",
+     "team": "LAR",
+     "note": "Took the blame for the fourth-down call at Seattle."
+    },
+    {
+     "name": "Todd Bowles",
+     "team": "TB",
+     "note": "Says he's focused on finishing the season the right way, not his future."
+    }
+   ],
+   "matchups": [
+    "Rams run game (70 yards at Seattle) vs. a Bucs defense that held Atlanta to 33 rushing yards."
+   ],
+   "fantasy": [
+    "Sean Tucker is a strong play if Bucky Irving sits.",
+    "Emeka Egbuka is Mayfield's top target.",
+    "Rams receivers are risky without Adams and Nacua."
+   ],
+   "reading": [
+    {
+     "title": "Rams' Davante Adams unlikely to play vs. Buccaneers",
+     "source": "Turf Show Times",
+     "url": "https://www.turfshowtimes.com/los-angeles-rams-injuries/158558/rams-davante-adams-injury-hamstring"
+    },
+    {
+     "title": "Seahawks capitalize on Rams' costly fourth-down gamble",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/seahawks-capitalize-on-rams-costly-fourthdown-gamble-to-strengthen-playoff-position"
+    },
+    {
+     "title": "Rams' playoff chances after the Christmas loss",
+     "source": "NBC Los Angeles",
+     "url": "https://www.nbclosangeles.com/news/sports/rams-playoffs-seahawks-nfl/3986456/"
+    },
+    {
+     "title": "The good, bad and ugly from the Buccaneers' 26-9 win over the Falcons",
+     "source": "Sports Illustrated (Bucs Gameday)",
+     "url": "https://www.si.com/nfl/buccaneers/onsi/the-good-bad-and-ugly-from-buccaneers-26-9-victory-over-falcons"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-min-nyj",
+   "away": "MIN",
+   "home": "NYJ",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "MIN",
+   "line": 4.5,
+   "total": 39.5,
+   "qAdj": 2,
+   "stakes": 65,
+   "draft": 20,
+   "stakesWhy": "Minnesota (10-5) clinches a playoff spot with a win or tie, or with a Seahawks loss or a Rams loss or tie. The Vikings can no longer win the NFC North and have failed to clinch in each of the last two weeks. The Jets (6-9) are eliminated and own three first-round picks, so losing helps their draft position.",
+   "headline": "Minnesota needs one more win to clinch, against a Jets team that just won 34-0 and may start rookie Cade Klubnik for the first time.",
+   "three": [
+    "A Vikings win clinches a playoff spot.",
+    "The Jets have won four of five; rookie Cade Klubnik may make his first start after Geno Smith hurt his knee.",
+    "Minnesota is expected to win by about 4 or 5 in a low-scoring game."
+   ],
+   "stories": [
+    {
+     "t": "Minnesota clinches with a win. It lost 17-10 to Washington, its second straight prime-time home loss, after leading 10-0.",
+     "pts": 11,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Kirk Cousins, traded from Las Vegas midseason, has thrown an interception in eight straight games. His end-zone pick sealed the Washington loss, and his 53 fourth-quarter interceptions are the most in the NFL since he entered the league in 2012.",
+     "pts": 9,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Kirk Cousins"
+     ]
+    },
+    {
+     "t": "The Jets crushed New England 34-0. Cade Klubnik, a fourth-round rookie from Clemson, replaced the injured Geno Smith and threw for 260 yards and 2 TDs, and the Jets held the Patriots to 97 yards.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "Defense"
+     ],
+     "players": [
+      "Cade Klubnik"
+     ]
+    },
+    {
+     "t": "Geno Smith is believed to have an MCL injury in his left knee. If he can't play, Klubnik makes his first NFL start.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Geno Smith",
+      "Cade Klubnik"
+     ]
+    },
+    {
+     "t": "Justin Jefferson reached 1,000 yards for the seventh straight season to start his career, matching Mike Evans, and passed Torry Holt for the most receiving yards in a player's first seven seasons.",
+     "pts": 7,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Justin Jefferson"
+     ]
+    },
+    {
+     "t": "Jets rookie David Bailey, the No. 2 overall pick, is chasing Jevon Kearse's NFL rookie record of 14.5 sacks.",
+     "pts": 6,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "David Bailey"
+     ]
+    },
+    {
+     "t": "Garrett Wilson passed 1,000 yards for the fourth time with 126 yards last week, and Braelon Allen passed 1,000 rushing yards.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR",
+      "RB"
+     ],
+     "players": [
+      "Garrett Wilson",
+      "Braelon Allen"
+     ]
+    },
+    {
+     "t": "Aaron Glenn's future is undecided, even with four wins in five games.",
+     "pts": 3,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Aaron Glenn"
+     ]
+    }
+   ],
+   "watch": [
+    "Klubnik's first NFL start, if Smith can't go.",
+    "Cousins and his eight-game interception streak.",
+    "David Bailey's chase for the rookie sack record."
+   ],
+   "players": [
+    {
+     "name": "Kirk Cousins",
+     "team": "MIN",
+     "pos": "QB",
+     "note": "27 of 36, 231 yards, 1 INT vs. Washington"
+    },
+    {
+     "name": "Justin Jefferson",
+     "team": "MIN",
+     "pos": "WR",
+     "note": "Seventh straight 1,000-yard season"
+    },
+    {
+     "name": "T.J. Hockenson",
+     "team": "MIN",
+     "pos": "TE",
+     "note": "Lost a fumble at the Washington 12"
+    },
+    {
+     "name": "Cade Klubnik",
+     "team": "NYJ",
+     "pos": "QB",
+     "note": "18 of 27, 260 yards, 2 TD in relief"
+    },
+    {
+     "name": "Garrett Wilson",
+     "team": "NYJ",
+     "pos": "WR",
+     "note": "7 catches, 126 yards, TD vs. New England"
+    },
+    {
+     "name": "David Bailey",
+     "team": "NYJ",
+     "pos": "LB",
+     "note": "Rookie chasing the NFL rookie sack record"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Geno Smith",
+     "team": "NYJ",
+     "status": "Uncertain",
+     "note": "Left knee; believed MCL, more tests"
+    },
+    {
+     "name": "Kyle Van Noy",
+     "team": "MIN",
+     "status": "Uncertain",
+     "note": "Hamstring; missed Week 16"
+    },
+    {
+     "name": "James Pierre",
+     "team": "MIN",
+     "status": "Uncertain",
+     "note": "Concussion; missed Week 16"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kevin O'Connell",
+     "team": "MIN",
+     "note": "Two straight chances to clinch have slipped away."
+    },
+    {
+     "name": "Aaron Glenn",
+     "team": "NYJ",
+     "note": "Four wins in five games; future still undecided."
+    }
+   ],
+   "matchups": [
+    "Jets pass rush (three first-half sacks vs. New England) vs. Cousins, who was hit 10 times by Washington."
+   ],
+   "fantasy": [
+    "Justin Jefferson is a must-start.",
+    "Garrett Wilson had 126 yards with Klubnik last week.",
+    "The Jets defense is a decent play against a turnover-prone Cousins."
+   ],
+   "reading": [
+    {
+     "title": "Another embarrassing prime-time failure costs Vikings NFC North chances",
+     "source": "Daily Norseman",
+     "url": "https://www.dailynorseman.com/minnesota-vikings-scores-results/103397/washington-commanders-minnesota-vikings-final-score-game-recap"
+    },
+    {
+     "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/jets-soar-past-patriots-340-as-cade-klubnik-steps-in-after-geno-smith-injures-knee"
+    },
+    {
+     "title": "Commanders get late stop in 17-10 win to keep Vikings from clinching",
+     "source": "Anchorage Daily News (AP)",
+     "url": "https://www.adn.com/sports/national-sports/2026/12/27/commanders-get-late-stop-in-17-10-win-to-keep-vikings-from-clinching/"
+    },
+    {
+     "title": "Aaron Glenn provides unfortunate injury update on Jets QB Geno Smith",
+     "source": "Newsweek",
+     "url": "https://newsweek.com/sports/nfl/aaron-glenn-provides-unfortunate-injury-update-on-jets-qb-geno-smith-12878126"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-no-atl",
+   "away": "NO",
+   "home": "ATL",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "NO",
+   "line": 2.5,
+   "total": 44.5,
+   "qAdj": 3,
+   "stakes": 5,
+   "draft": 45,
+   "stakesWhy": "Both teams are eliminated; Carolina has won the NFC South. New Orleans (5-10) has won two straight and Atlanta (4-11) has lost again, so draft position is what's left: the loser moves up.",
+   "headline": "Two eliminated NFC South rivals. The Saints are suddenly scoring, and Daniel Jones makes his second Falcons start.",
+   "three": [
+    "Both teams are out of the playoffs.",
+    "New Orleans has won two straight and scored 30-plus in three straight games.",
+    "New Orleans is expected to win by about 2 or 3."
+   ],
+   "stories": [
+    {
+     "t": "Spencer Rattler threw for 293 yards and 3 TDs with no turnovers in a 41-16 rout of Arizona, his second straight win. Tyler Shough (throwing shoulder) is still out; Kellen Moore says he needs a full week of practice to return.",
+     "pts": 6,
+     "tags": [
+      "stars",
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Spencer Rattler",
+      "Tyler Shough"
+     ]
+    },
+    {
+     "t": "Daniel Jones, signed Dec. 1 after the Colts released him, makes his second Falcons start. He went 20 of 31 for 196 yards and an INT in a 26-9 loss at Tampa Bay; Kevin Stefanski liked how he 'operated.'",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Daniel Jones",
+      "Kevin Stefanski"
+     ]
+    },
+    {
+     "t": "The Saints' defense has nine takeaways in two games, and Carl Granderson has 11.5 sacks.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Carl Granderson"
+     ]
+    },
+    {
+     "t": "Atlanta gained a season-low 199 yards, 33 on the ground, without Bijan Robinson (knee) and Drake London (concussion). Jake Moody did set a team record with a 64-yard field goal.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "WR"
+     ],
+     "players": [
+      "Bijan Robinson",
+      "Drake London"
+     ]
+    },
+    {
+     "t": "The loser helps its draft position.",
+     "pts": 5,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Whether Bijan Robinson and Drake London return.",
+    "Rattler's hot streak.",
+    "Daniel Jones auditioning for 2027."
+   ],
+   "players": [
+    {
+     "name": "Spencer Rattler",
+     "team": "NO",
+     "pos": "QB",
+     "note": "293 yards, 3 TD vs. Arizona"
+    },
+    {
+     "name": "Chris Olave",
+     "team": "NO",
+     "pos": "WR",
+     "note": "TD vs. Arizona"
+    },
+    {
+     "name": "Alvin Kamara",
+     "team": "NO",
+     "pos": "RB",
+     "note": "TD catch last week"
+    },
+    {
+     "name": "Carl Granderson",
+     "team": "NO",
+     "pos": "DE",
+     "note": "11.5 sacks"
+    },
+    {
+     "name": "Daniel Jones",
+     "team": "ATL",
+     "pos": "QB",
+     "note": "20 of 31, 196 yards in his Falcons debut"
+    },
+    {
+     "name": "Bijan Robinson",
+     "team": "ATL",
+     "pos": "RB",
+     "note": "Knee; missed Week 16"
+    },
+    {
+     "name": "Drake London",
+     "team": "ATL",
+     "pos": "WR",
+     "note": "Concussion; missed Week 16"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Tyler Shough",
+     "team": "NO",
+     "status": "Out (likely)",
+     "note": "Throwing shoulder; needs a full week of practice"
+    },
+    {
+     "name": "Bijan Robinson",
+     "team": "ATL",
+     "status": "Questionable",
+     "note": "Knee; inactive in Week 16"
+    },
+    {
+     "name": "Drake London",
+     "team": "ATL",
+     "status": "Questionable",
+     "note": "Concussion; inactive in Week 16"
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "team": "ATL",
+     "status": "Out",
+     "note": "Left shoulder; injured reserve"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kellen Moore",
+     "team": "NO",
+     "note": "Second season; two straight wins."
+    },
+    {
+     "name": "Kevin Stefanski",
+     "team": "ATL",
+     "note": "First Falcons season; giving Daniel Jones a look for 2027."
+    }
+   ],
+   "matchups": [
+    "Saints takeaways (nine in two games) vs. Daniel Jones.",
+    "Atlanta's run game (33 yards last week) vs. the Saints' front."
+   ],
+   "fantasy": [
+    "Rattler is a streaming option on his current form.",
+    "Saints defense is a good play.",
+    "If Robinson sits, avoid Atlanta's backfield."
+   ],
+   "reading": [
+    {
+     "title": "Falcons QB Daniel Jones expected to start in Week 17 against Saints",
+     "source": "ESPN",
+     "url": "https://www.espn.co.uk/nfl/story/_/id/50895352/falcons-qb-daniel-jones-expected-start-week-17"
+    },
+    {
+     "title": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/spencer-rattlers-293-yards-and-3-tds-lead-the-saints-to-a-4116-victory-over-the-cardinals"
+    },
+    {
+     "title": "Falcons-Buccaneers Week 16 recap: Evaluation with zero elation",
+     "source": "The Falcoholic",
+     "url": "https://thefalcoholic.com/atlanta-falcons-scores-results/99912/falcons-buccaneers-week-16-recap-evaluation-with-zero-elation-jahan-dotson-jake-moody"
+    },
+    {
+     "title": "Saints on first win streak of the season",
+     "source": "Canal Street Chronicles",
+     "url": "https://www.canalstreetchronicles.com/new-orleans-saints-news/119983/new-orleans-saints-news-saints-on-first-win-streak-of-the-season"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-nyg-dal",
+   "away": "NYG",
+   "home": "DAL",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "FOX",
+   "fav": "DAL",
+   "line": 2.5,
+   "total": 52.5,
+   "qAdj": 2,
+   "stakes": 80,
+   "draft": 0,
+   "stakesWhy": "The Giants (8-6-1) clinch their first NFC East title since 2011 with a win plus a Washington loss or tie at Jacksonville on Saturday, or with a tie plus a Washington loss. They lead the 7-7-1 Commanders by one game, but Washington holds the head-to-head tiebreaker, so a Giants loss puts the division at risk going into Week 18 (Giants host Philadelphia, Washington hosts Dallas). Dallas (5-10) is eliminated and has lost four straight.",
+   "headline": "With J.J. McCarthy out with a broken thumb, Jameis Winston gets the start as the Giants try to clinch their first division title since 2011, at a Cowboys team that has lost four straight.",
+   "three": [
+    "A Giants win plus a Washington loss Saturday clinches the NFC East.",
+    "J.J. McCarthy broke his throwing thumb, so Jameis Winston starts.",
+    "Dallas is expected to win by about 2 or 3 (that number was set before McCarthy's injury)."
+   ],
+   "stories": [
+    {
+     "t": "The Giants can clinch their first NFC East title since 2011 in John Harbaugh's first season. Washington plays Saturday, so the Giants should know by kickoff whether a win clinches.",
+     "pts": 12,
+     "tags": [
+      "race",
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "John Harbaugh"
+     ]
+    },
+    {
+     "t": "J.J. McCarthy fractured the thumb on his throwing hand on the final drive at Detroit when he hit it on a Lions helmet. Harbaugh expects him out 'a few weeks' and called it 'more of a lane change.'",
+     "pts": 10,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "J.J. McCarthy"
+     ]
+    },
+    {
+     "t": "Jameis Winston makes his first start since Weeks 3-6, when he filled in for the injured Jaxson Dart. This season he's completed 57.3% for 8 TDs and 6 INTs and has 4 rushing TDs. 'Absolutely confident in Jameis,' Harbaugh said.",
+     "pts": 10,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jameis Winston"
+     ]
+    },
+    {
+     "t": "The Giants' defense kept Monday's 17-10 loss close, forcing fumbles by Jahmyr Gibbs and Jared Goff; Abdul Carter's hit caused Goff's.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Abdul Carter"
+     ]
+    },
+    {
+     "t": "Dallas has lost four straight and is out of the playoffs for a third straight year. Brian Schottenheimer says Jerry Jones will decide his future after the season.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Brian Schottenheimer"
+     ]
+    },
+    {
+     "t": "Dak Prescott threw for 287 yards and 3 TDs (and 2 INTs) against Jacksonville, giving him his fifth 4,000-yard season, a Cowboys record that moved him past Tony Romo.",
+     "pts": 7,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Dak Prescott"
+     ]
+    },
+    {
+     "t": "The Dallas defense allowed 177 rushing yards and missed 14 tackles against Jacksonville, and the Cowboys committed 12 penalties, 11 of them self-inflicted according to Schottenheimer.",
+     "pts": 5,
+     "tags": [
+      "points"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": []
+    },
+    {
+     "t": "The Giants beat Dallas 28-20 in Week 1, the first game of the Harbaugh era, and can sweep the season series. Isaiah Likely caught two TDs in that game and a 40-yarder Monday.",
+     "pts": 5,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "TE"
+     ],
+     "players": [
+      "Isaiah Likely"
+     ]
+    },
+    {
+     "t": "Javonte Williams is one yard short of 1,000 rushing yards after a one-yard loss on the play after he crossed the mark against Jacksonville.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Javonte Williams"
+     ]
+    }
+   ],
+   "watch": [
+    "Winston's first start in three months with a division title within reach.",
+    "Whether Washington's Saturday result has already raised the stakes.",
+    "Pickens and Lamb against the Giants' secondary."
+   ],
+   "players": [
+    {
+     "name": "Jameis Winston",
+     "team": "NYG",
+     "pos": "QB",
+     "note": "Starting for the injured McCarthy; 8 TD, 6 INT this season"
+    },
+    {
+     "name": "Malik Nabers",
+     "team": "NYG",
+     "pos": "WR",
+     "note": "Passed 1,000 yards in Week 15"
+    },
+    {
+     "name": "Cam Skattebo",
+     "team": "NYG",
+     "pos": "RB",
+     "note": "117 yards vs. Cleveland in Week 15"
+    },
+    {
+     "name": "Isaiah Likely",
+     "team": "NYG",
+     "pos": "TE",
+     "note": "40-yard TD at Detroit"
+    },
+    {
+     "name": "Abdul Carter",
+     "team": "NYG",
+     "pos": "LB",
+     "note": "Forced Goff's fumble Monday"
+    },
+    {
+     "name": "Arvell Reese",
+     "team": "NYG",
+     "pos": "LB",
+     "note": "Team-high tackles"
+    },
+    {
+     "name": "Dak Prescott",
+     "team": "DAL",
+     "pos": "QB",
+     "note": "287 yards, 3 TD, 2 INT vs. Jacksonville; fifth 4,000-yard season"
+    },
+    {
+     "name": "George Pickens",
+     "team": "DAL",
+     "pos": "WR",
+     "note": "93 yards and 2 TDs vs. Jacksonville"
+    },
+    {
+     "name": "CeeDee Lamb",
+     "team": "DAL",
+     "pos": "WR",
+     "note": "Sixth straight 1,000-yard season"
+    },
+    {
+     "name": "Javonte Williams",
+     "team": "DAL",
+     "pos": "RB",
+     "note": "One yard from 1,000"
+    },
+    {
+     "name": "Quinnen Williams",
+     "team": "DAL",
+     "pos": "DT",
+     "note": "Six sacks in a seven-game stretch"
+    },
+    {
+     "name": "Caleb Downs",
+     "team": "DAL",
+     "pos": "S",
+     "note": "Rookie; 100+ tackles, 2+ INTs, 2+ sacks"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "J.J. McCarthy",
+     "team": "NYG",
+     "status": "Out",
+     "note": "Fractured right thumb; 'a few weeks,' likely non-surgical"
+    },
+    {
+     "name": "Jon Runyan Jr.",
+     "team": "NYG",
+     "status": "Questionable",
+     "note": "Knee; was in doubt for Week 16"
+    },
+    {
+     "name": "Bryan Hudson",
+     "team": "NYG",
+     "status": "Out",
+     "note": "Injured reserve, high ankle sprain"
+    },
+    {
+     "name": "Jake Ferguson",
+     "team": "DAL",
+     "status": "Out",
+     "note": "Injured reserve"
+    },
+    {
+     "name": "Tyler Booker",
+     "team": "DAL",
+     "status": "Out (likely)",
+     "note": "Ankle; expected to miss multiple weeks"
+    },
+    {
+     "name": "DaRon Bland",
+     "team": "DAL",
+     "status": "Questionable",
+     "note": "Ankle; awaiting imaging"
+    },
+    {
+     "name": "Luke Schoonmaker",
+     "team": "DAL",
+     "status": "Questionable",
+     "note": "Ankle"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "John Harbaugh",
+     "team": "NYG",
+     "note": "First Giants season; one win (plus help) from the franchise's first division title since 2011."
+    },
+    {
+     "name": "Brian Schottenheimer",
+     "team": "DAL",
+     "note": "Four straight losses; Jerry Jones will decide his future after the season."
+    }
+   ],
+   "matchups": [
+    "Jameis Winston vs. a Dallas defense that allowed 177 rushing yards and missed 14 tackles last week.",
+    "George Pickens and CeeDee Lamb vs. the Giants' secondary.",
+    "Abdul Carter and the Giants' pass rush vs. a Dallas line without guard Tyler Booker."
+   ],
+   "fantasy": [
+    "Prescott, Lamb and Pickens are strong starts in one of the week's highest-scoring projections.",
+    "Winston adds rushing value (4 TDs) but also turnover risk.",
+    "Javonte Williams needs one yard for 1,000; he's a solid flex."
+   ],
+   "reading": [
+    {
+     "title": "Injury Update: Latest on J.J. McCarthy (thumb); Jameis Winston to start",
+     "source": "Giants.com",
+     "url": "https://www.giants.com/news/jj-mccarthy-thumb-injury-update-status-jameis-winston-dallas-cowboys-week-17"
+    },
+    {
+     "title": "Giants' J.J. McCarthy injures right thumb in loss to Lions",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions"
+    },
+    {
+     "title": "Giants playoff picture: NFC East race tightens after Week 16 loss to Lions",
+     "source": "Big Blue View",
+     "url": "https://www.bigblueview.com/new-york-giants-nfl-playoffs/185283/giants-playoff-picture-nfc-east-standings-week-16-commanders"
+    },
+    {
+     "title": "2026 NFL Week 17: Dallas Cowboys vs. New York Giants news and information",
+     "source": "Blogging The Boys",
+     "url": "https://www.bloggingtheboys.com/dallas-cowboys-roster/232014/2026-nfl-week-17-cowboys-giants"
+    },
+    {
+     "title": "Lions' defense comes up big, hands Giants a loss that tightens the NFC East race",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/live/giants-lions-score-live-updates-highlights-stats-week-16-monday-night-football-235213555.html"
+    },
+    {
+     "title": "J.J. McCarthy injury update: Giants QB has fractured thumb",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/nfl/jj-mccarthy-injury-update-giants-qb-has-fractured-thumb"
+    },
+    {
+     "title": "Dak Prescott on 'frustrating' loss to Jaguars, repeated struggles popping up",
+     "source": "DallasCowboys.com",
+     "url": "https://www.dallascowboys.com/news/dak-prescott-on-frustrating-loss-to-jaguars-repeated-struggles-popping-up"
+    },
+    {
+     "title": "Cowboys' Brian Schottenheimer on possibly being fired",
+     "source": "Yardbarker",
+     "url": "https://www.yardbarker.com/r/20261222/0/ar/44742323_13132"
+    }
+   ],
+   "film": true
+  },
+  {
+   "id": "w17-pit-ten",
+   "away": "PIT",
+   "home": "TEN",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "PIT",
+   "line": 2.5,
+   "total": 38.5,
+   "qAdj": 4,
+   "stakes": 62,
+   "draft": 40,
+   "stakesWhy": "Pittsburgh (8-6-1) holds the AFC's No. 6 seed with two games left. It clinches a playoff spot with a win plus a Browns loss to Indianapolis or a Patriots loss to Denver. The Steelers trail Cincinnati (10-5) in the AFC North; the Bengals win the division by beating Baltimore on Thursday. Tennessee (3-12) is eliminated and has one of the NFL's three worst records, so draft position is at stake.",
+   "headline": "Rookie Drew Allar makes his first NFL start with Pittsburgh's playoff spot on the line, against a three-win Titans team.",
+   "three": [
+    "Rookie Drew Allar makes his first start for Pittsburgh (8-6-1), which holds a wild-card spot.",
+    "Tennessee (3-12) is playing for draft position.",
+    "Pittsburgh is expected to win by about 2 or 3 in a low-scoring game."
+   ],
+   "stories": [
+    {
+     "t": "Drew Allar, a third-round rookie from Penn State who began the season fourth on the depth chart, makes his first NFL start. In his debut he led a 65-yard TD drive, then threw an interception in the final seconds.",
+     "pts": 12,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Drew Allar"
+     ]
+    },
+    {
+     "t": "Pittsburgh holds the AFC's No. 6 seed but has lost two straight. A win plus a Cleveland or New England loss clinches a spot.",
+     "pts": 10,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Will Howard threw four interceptions and completed 10 of 26 passes in his first start, a 16-6 loss to Carolina, and was benched. Pittsburgh has been held under 300 yards in six of seven games.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Will Howard"
+     ]
+    },
+    {
+     "t": "Pittsburgh's quarterback saga: Aaron Rodgers was benched and then cut in November after criticizing Mike McCarthy on The Pat McAfee Show, and Mason Rudolph is hurt.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Mike McCarthy",
+      "Mason Rudolph"
+     ]
+    },
+    {
+     "t": "Mike McCarthy is keeping play-calling duties amid reports of growing frustration in the locker room. 'This is not fun,' he said after the Carolina loss.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Mike McCarthy"
+     ]
+    },
+    {
+     "t": "Cam Ward had a passer rating over 100 in five straight games and ranked third in the NFL from Weeks 11 to 15, then was held to 225 yards and no TDs in a 16-10 loss at Las Vegas.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Cam Ward"
+     ]
+    },
+    {
+     "t": "Tony Pollard has a career-high rushing season, and Calvin Ridley had 101 yards at Las Vegas.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB",
+      "WR"
+     ],
+     "players": [
+      "Tony Pollard",
+      "Calvin Ridley"
+     ]
+    },
+    {
+     "t": "T.J. Watt and Cam Heyward lead a defense that kept Pittsburgh in the Carolina game.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "T.J. Watt",
+      "Cam Heyward"
+     ]
+    },
+    {
+     "t": "Tennessee is tied with the Chargers for the NFL's second-worst record, behind only Miami, so every loss matters for draft order.",
+     "pts": 5,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    }
+   ],
+   "watch": [
+    "Drew Allar's first start.",
+    "Cam Ward against T.J. Watt and the Steelers' defense.",
+    "The AFC wild-card scoreboard: Cleveland and New England play at the same time."
+   ],
+   "players": [
+    {
+     "name": "Drew Allar",
+     "team": "PIT",
+     "pos": "QB",
+     "note": "First NFL start; TD drive in his debut"
+    },
+    {
+     "name": "T.J. Watt",
+     "team": "PIT",
+     "pos": "LB",
+     "note": "Leads Pittsburgh's defense"
+    },
+    {
+     "name": "Cam Heyward",
+     "team": "PIT",
+     "pos": "DT",
+     "note": ""
+    },
+    {
+     "name": "Cam Ward",
+     "team": "TEN",
+     "pos": "QB",
+     "note": "225 yards, 1 INT at Las Vegas; 112.0 rating in Weeks 11-15"
+    },
+    {
+     "name": "Tony Pollard",
+     "team": "TEN",
+     "pos": "RB",
+     "note": "Career-high rushing season; TD at Las Vegas"
+    },
+    {
+     "name": "Calvin Ridley",
+     "team": "TEN",
+     "pos": "WR",
+     "note": "6 catches, 101 yards at Las Vegas"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Mason Rudolph",
+     "team": "PIT",
+     "status": "Out",
+     "note": "Hamstring"
+    },
+    {
+     "name": "Jamel Dean",
+     "team": "PIT",
+     "status": "Uncertain",
+     "note": "Quad; left Week 16"
+    },
+    {
+     "name": "Alontae Taylor",
+     "team": "TEN",
+     "status": "Out",
+     "note": "Injured reserve"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mike McCarthy",
+     "team": "PIT",
+     "note": "Still calling plays; 'This is not fun.'"
+    },
+    {
+     "name": "Robert Saleh",
+     "team": "TEN",
+     "note": "First season in Tennessee; 3-12."
+    }
+   ],
+   "matchups": [
+    "Steelers defense, led by Watt and Heyward, vs. Cam Ward.",
+    "A rookie quarterback vs. a Titans defense that held Las Vegas to 16 points."
+   ],
+   "fantasy": [
+    "Avoid Steelers pass catchers with a rookie making his first start.",
+    "Tony Pollard is a steady flex.",
+    "Calvin Ridley had 101 yards last week."
+   ],
+   "reading": [
+    {
+     "title": "How can Steelers clinch playoffs in Week 17?",
+     "source": "Behind the Steel Curtain",
+     "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-news/180223/how-can-steelers-clinch-playoffs-in-week-17"
+    },
+    {
+     "title": "Steelers name Drew Allar starting quarterback for Titans game",
+     "source": "Sports Illustrated (All Steelers)",
+     "url": "https://www.si.com/nfl/steelers/onsi/pittsburgh-steelers-starting-quarterback-drew-allar-titans-game"
+    },
+    {
+     "title": "Panthers make life miserable for new Steelers QB Will Howard in 16-6 win",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/panthers-make-life-miserable-for-new-steelers-qb-will-howard-during-ugly-166-victory"
+    },
+    {
+     "title": "Steelers cut Aaron Rodgers after QB criticized coach Mike McCarthy",
+     "source": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/nfl/2026/11/25/aaron-rodgers-pat-mcafee-steelers-benching"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-sea-car",
+   "away": "SEA",
+   "home": "CAR",
+   "kickoff": "2027-01-03T13:00:00-05:00",
+   "tv": "CBS",
+   "fav": "SEA",
+   "line": 3.5,
+   "total": 46.5,
+   "qAdj": 0,
+   "stakes": 74,
+   "draft": 0,
+   "stakesWhy": "Seattle (10-5), the defending champions, clinches a playoff spot with a win or tie; a Packers loss or tie Monday would also do it. San Francisco has won the NFC West, so Seattle is playing for a wild-card spot and seeding. Carolina (9-6) has won the NFC South and holds the NFC's No. 3 seed, half a game ahead of the NFC East-leading Giants (8-6-1); it's playing to keep that spot.",
+   "headline": "The defending champions need one more win to get back to the playoffs, and they visit a Panthers team that has won three straight and is fighting the Giants for the No. 3 seed.",
+   "three": [
+    "A Seahawks win or tie clinches a playoff spot.",
+    "Carolina (9-6) has won its division and is trying to hold off the Giants for the NFC's No. 3 seed.",
+    "Seattle is expected to win by about 3 or 4."
+   ],
+   "stories": [
+    {
+     "t": "Seattle clinches a playoff spot with a win or tie. The Seahawks have won four straight, all in December, in 19 days.",
+     "pts": 11,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Carolina has won the NFC South and holds the No. 3 seed, half a game ahead of the Giants.",
+     "pts": 9,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Bryce Young"
+     ]
+    },
+    {
+     "t": "Jaxon Smith-Njigba has 1,734 receiving yards and a franchise-record 16 TD catches with two games left. He had 9 catches for 121 yards and the go-ahead TD on Christmas while mostly matched up with Trent McDuffie.",
+     "pts": 11,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Jaxon Smith-Njigba"
+     ]
+    },
+    {
+     "t": "Carolina's defense intercepted five passes at Pittsburgh, two by Mike Jackson, in a 16-6 win that clinched the Panthers' first winning season since 2017 and their first win ever in Pittsburgh.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Mike Jackson"
+     ]
+    },
+    {
+     "t": "Sam Darnold hasn't turned it over in four straight games, and Seattle is 17-0 under Mike Macdonald when it doesn't commit a turnover.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Sam Darnold",
+      "Mike Macdonald"
+     ]
+    },
+    {
+     "t": "Chuba Hubbard ran for 124 yards at Pittsburgh and his touchdown tied DeAngelo Williams's franchise single-season record. One more breaks it. He also fumbled twice in the red zone.",
+     "pts": 7,
+     "tags": [
+      "history",
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Chuba Hubbard"
+     ]
+    },
+    {
+     "t": "Bryce Young passed 4,000 yards last week and was the NFC's Offensive Player of the Week after throwing four TDs against Cincinnati. Tetairoa McMillan had 10 catches for 117 yards at Pittsburgh.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Bryce Young",
+      "Tetairoa McMillan"
+     ]
+    },
+    {
+     "t": "Seattle's run game is getting by without Zach Charbonnet (concussion): Emanuel Wilson ran 24 times for a career-high 113 yards against the Rams.",
+     "pts": 5,
+     "tags": [],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Emanuel Wilson",
+      "Zach Charbonnet"
+     ]
+    },
+    {
+     "t": "Carolina was 3 for 17 on third down at Pittsburgh and lost left guard Damien Lewis to a knee injury.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": [
+      "Damien Lewis"
+     ]
+    }
+   ],
+   "watch": [
+    "Smith-Njigba against Carolina's ball-hawking secondary.",
+    "Whether Seattle clinches early, before the Monday night result.",
+    "Carolina's offense on third down after going 3 for 17 last week."
+   ],
+   "players": [
+    {
+     "name": "Sam Darnold",
+     "team": "SEA",
+     "pos": "QB",
+     "note": "19 of 23, 173 yards, TD vs. the Rams; no turnovers in four straight games"
+    },
+    {
+     "name": "Jaxon Smith-Njigba",
+     "team": "SEA",
+     "pos": "WR",
+     "note": "1,734 yards; franchise-record 16 TD catches"
+    },
+    {
+     "name": "Emanuel Wilson",
+     "team": "SEA",
+     "pos": "RB",
+     "note": "Career-high 113 rushing yards on Christmas"
+    },
+    {
+     "name": "Devon Witherspoon",
+     "team": "SEA",
+     "pos": "CB",
+     "note": "Interception vs. the Rams"
+    },
+    {
+     "name": "Byron Murphy II",
+     "team": "SEA",
+     "pos": "DT",
+     "note": "Helped stop Stafford's fourth-and-1 sneak"
+    },
+    {
+     "name": "Bryce Young",
+     "team": "CAR",
+     "pos": "QB",
+     "note": "Passed 4,000 yards at Pittsburgh"
+    },
+    {
+     "name": "Tetairoa McMillan",
+     "team": "CAR",
+     "pos": "WR",
+     "note": "10 catches, 117 yards last week"
+    },
+    {
+     "name": "Chuba Hubbard",
+     "team": "CAR",
+     "pos": "RB",
+     "note": "124 yards; tied the franchise single-season TD record"
+    },
+    {
+     "name": "Mike Jackson",
+     "team": "CAR",
+     "pos": "CB",
+     "note": "Two interceptions at Pittsburgh"
+    },
+    {
+     "name": "Devin Lloyd",
+     "team": "CAR",
+     "pos": "LB",
+     "note": "Team-high 10 tackles and an INT last week"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Zach Charbonnet",
+     "team": "SEA",
+     "status": "Questionable",
+     "note": "Concussion; Macdonald says he's made progress but didn't commit"
+    },
+    {
+     "name": "Damien Lewis",
+     "team": "CAR",
+     "status": "Out (likely)",
+     "note": "Knee; week-to-week"
+    },
+    {
+     "name": "Jaycee Horn",
+     "team": "CAR",
+     "status": "Possible return",
+     "note": "Cornerback; team hopes he returns this week"
+    },
+    {
+     "name": "Jalen Coker",
+     "team": "CAR",
+     "status": "Questionable",
+     "note": "Played through a quad injury last week"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mike Macdonald",
+     "team": "SEA",
+     "note": "Defending champion coach; 17-0 when his team doesn't turn it over."
+    },
+    {
+     "name": "Dave Canales",
+     "team": "CAR",
+     "note": "Back-to-back NFC South titles and a first winning season since 2017."
+    }
+   ],
+   "matchups": [
+    "Jaxon Smith-Njigba vs. a Carolina secondary that just intercepted five passes.",
+    "Seattle's run game (140 yards vs. the Rams) vs. Carolina's front, with Charbonnet uncertain.",
+    "Carolina's offense, 3 for 17 on third down last week and missing left guard Damien Lewis, vs. a Seattle defense that held the Rams to three second-half points."
+   ],
+   "fantasy": [
+    "Jaxon Smith-Njigba is a must-start.",
+    "Chuba Hubbard is a strong play but has fumbled twice in his last game.",
+    "If Charbonnet sits again, Emanuel Wilson is a solid flex."
+   ],
+   "reading": [
+    {
+     "title": "Seahawks shut down Rams, close in on a playoff spot with critical victory",
+     "source": "KOMO News",
+     "url": "https://komonews.com/sports/seahawks/seahawks-shut-down-rams-close-in-on-a-playoff-spot-with-critical-victory-jaxon-smith-njigba-sam-darnold-emanuel-wilson-matthew-stafford-mike-macdonald-sean-mcvay-nfc-playoff-race-super-bowl-champions"
+    },
+    {
+     "title": "Panthers make life miserable for new Steelers QB Will Howard during ugly 16-6 victory",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/panthers-make-life-miserable-for-new-steelers-qb-will-howard-during-ugly-166-victory"
+    },
+    {
+     "title": "The Seahawks emerge from December unscathed, with every reason to believe they can defend their title",
+     "source": "The Spokesman-Review",
+     "url": "https://www.spokesman.com/stories/2026/dec/25/the-seahawks-emerge-from-december-unscathed-with-e/"
+    },
+    {
+     "title": "Seahawks 'optimistic' Zach Charbonnet, Josh Jobe can return for Panthers game",
+     "source": "Field Gulls",
+     "url": "https://www.fieldgulls.com/seattle-seahawks-injury-report/183521/seahawks-injury-update-optimism-zach-charbonnet-josh-jobe-can-return-vs-panthers"
+    },
+    {
+     "title": "The Optimist: No complacency after an ugly win",
+     "source": "Cat Scratch Reader",
+     "url": "https://www.catscratchreader.com/carolina-panthers-analysis/63380/the-optimist-no-complacency-after-an-ugly-win"
+    },
+    {
+     "title": "Rapid Reactions: Panthers improve to 9-6 in defensive battle",
+     "source": "Panthers.com",
+     "url": "https://www.panthers.com/news/rapid-reactions-panthers-improve-to-9-6-in-defensive-battle-winning-season-playoff-positioning"
+    },
+    {
+     "title": "Takeaways from Seattle Seahawks' 20-13 win over Rams",
+     "source": "FOX 13 Seattle",
+     "url": "https://www.fox13seattle.com/sports/takeaways-from-seahawks-20-13-win-over-rams"
+    }
+   ],
+   "film": true
   },
   {
    "id": "w17-lv-ari",
    "away": "LV",
    "home": "ARI",
    "kickoff": "2027-01-03T16:05:00-05:00",
-   "tv": "",
-   "stakes": 21,
-   "draft": 50,
+   "tv": "CBS",
    "fav": "LV",
-   "line": 0.5,
-   "total": 44,
+   "line": 4.5,
+   "total": 46.5,
    "qAdj": 0,
-   "lineEst": true,
-   "stories": [],
-   "headline": "A game between two teams with little at stake right now.",
-   "stakesWhy": "Raiders (6-9) at Cardinals (4-11). Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "stakes": 8,
+   "draft": 45,
+   "stakesWhy": "Nothing at stake in the standings: Las Vegas (6-9) and Arizona (4-11) are both eliminated. Draft order is what's left. Arizona is among a group of 4-11 teams just behind Miami, Tennessee and the Chargers, so a loss helps its pick.",
+   "headline": "Two rookie quarterbacks in a game with no playoff stakes: No. 1 overall pick Fernando Mendoza against Arizona's Carson Beck.",
+   "three": [
+    "Both teams are out of the playoffs.",
+    "Raiders rookie Fernando Mendoza is coming off a 29-of-35 game against Tennessee.",
+    "Las Vegas is expected to win by about 4 or 5."
+   ],
+   "stories": [
+    {
+     "t": "Fernando Mendoza, the No. 1 overall pick, completed 29 of 35 for 241 yards in a 16-10 win over Tennessee, the Raiders' sixth win after three- and four-win seasons the last two years.",
+     "pts": 8,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Fernando Mendoza"
+     ]
+    },
+    {
+     "t": "Ashton Jeanty ran for 101 yards and a TD against Tennessee (157 scrimmage yards), and Brock Bowers caught nine passes for 99 yards.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB",
+      "TE"
+     ],
+     "players": [
+      "Ashton Jeanty",
+      "Brock Bowers"
+     ]
+    },
+    {
+     "t": "Arizona rookie Carson Beck threw three interceptions and lost a fumble in a 41-16 loss at New Orleans, his second NFL start. Kedon Slovis has been out with an upper-body injury.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Carson Beck",
+      "Kedon Slovis"
+     ]
+    },
+    {
+     "t": "Arizona's rookie running back Jeremiyah Love returned from a six-game ankle absence with 108 scrimmage yards.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jeremiyah Love"
+     ]
+    },
+    {
+     "t": "The Cardinals' first-round pick is in the top-five range; a loss helps.",
+     "pts": 6,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Arizona came out of New Orleans banged up: center John Gaines II (ankle) was carted off, and edge Josh Sweat (foot) was helped off.",
+     "pts": 3,
+     "tags": [],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Josh Sweat"
+     ]
+    }
+   ],
+   "watch": [
+    "Mendoza's development in the second-to-last game of his rookie year.",
+    "Whether Carson Beck can protect the ball.",
+    "Draft-order watchers: Arizona's pick moves with every loss."
+   ],
+   "players": [
+    {
+     "name": "Fernando Mendoza",
+     "team": "LV",
+     "pos": "QB",
+     "note": "29 of 35, 241 yards vs. Tennessee"
+    },
+    {
+     "name": "Ashton Jeanty",
+     "team": "LV",
+     "pos": "RB",
+     "note": "101 rushing yards, TD vs. Tennessee"
+    },
+    {
+     "name": "Brock Bowers",
+     "team": "LV",
+     "pos": "TE",
+     "note": "9 catches, 99 yards vs. Tennessee"
+    },
+    {
+     "name": "Carson Beck",
+     "team": "ARI",
+     "pos": "QB",
+     "note": "3 INTs and a lost fumble at New Orleans"
+    },
+    {
+     "name": "Jeremiyah Love",
+     "team": "ARI",
+     "pos": "RB",
+     "note": "108 scrimmage yards in return from ankle injury"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "John Gaines II",
+     "team": "ARI",
+     "status": "Out (expected)",
+     "note": "Right ankle; carted off"
+    },
+    {
+     "name": "Josh Sweat",
+     "team": "ARI",
+     "status": "Questionable",
+     "note": "Left foot"
+    },
+    {
+     "name": "Jared Harrison-Hunte",
+     "team": "ARI",
+     "status": "Questionable",
+     "note": "Hamstring"
+    },
+    {
+     "name": "Kedon Slovis",
+     "team": "ARI",
+     "status": "Questionable",
+     "note": "Upper body"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Klint Kubiak",
+     "team": "LV",
+     "note": "Six wins with a rookie quarterback, up from four last season."
+    },
+    {
+     "name": "Mike LaFleur",
+     "team": "ARI",
+     "note": "Said the pass game's details were 'off' at New Orleans."
+    }
+   ],
+   "matchups": [],
+   "fantasy": [
+    "Ashton Jeanty is a strong start against a beaten-up Arizona defense.",
+    "Brock Bowers is Mendoza's top target.",
+    "Jeremiyah Love is a flex option now that he's healthy."
+   ],
+   "reading": [
+    {
+     "title": "Spencer Rattler's 293 yards and 3 TDs lead the Saints to a 41-16 victory over the Cardinals",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/spencer-rattlers-293-yards-and-3-tds-lead-the-saints-to-a-4116-victory-over-the-cardinals"
+    },
+    {
+     "title": "Raiders outclass lowly Titans for 6th win",
+     "source": "Silver and Black Pride",
+     "url": "https://www.silverandblackpride.com/las-vegas-raiders-scores-results/148412/las-vegas-raiders-tennessee-titans-live-updates-week-16"
+    },
+    {
+     "title": "Carson Beck and the Arizona Cardinals overwhelmed by New Orleans Saints",
+     "source": "Revenge of the Birds",
+     "url": "https://www.revengeofthebirds.com/arizona-cardinals-scores-results/98679/carson-beck-and-the-arizona-cardinals-overwhelmed-by-new-orleans-saints"
+    },
+    {
+     "title": "Key matchups: Top picks Fernando Mendoza, Cam Ward square off as Raiders host Titans",
+     "source": "Raiders.com",
+     "url": "https://raiders.com/news/key-matchups-top-picks-fernando-mendoza-cam-ward-square-off-as-raiders-host-titans"
+    }
+   ],
+   "film": false
   },
   {
    "id": "w17-det-chi",
    "away": "DET",
    "home": "CHI",
    "kickoff": "2027-01-03T16:25:00-05:00",
-   "tv": "",
-   "stakes": 95,
-   "draft": 0,
+   "tv": "FOX",
    "fav": "CHI",
-   "line": 1.5,
-   "total": 44,
+   "line": 3.5,
+   "total": 51.5,
    "qAdj": 0,
-   "lineEst": true,
+   "stakes": 97,
+   "draft": 0,
+   "stakesWhy": "Winner takes the NFC North. Both teams are 12-3 and have clinched playoff spots. Chicago won the Thanksgiving meeting 39-35 in Detroit, so a Bears win completes a season sweep; a Lions win gives Detroit the division-record tiebreaker. The division winner finishes no lower than the NFC's No. 2 seed. The loser is a wild card: if Chicago loses and Minnesota also loses to the Jets, the Bears are locked into No. 5. A tie here would let San Francisco clinch the NFC's No. 1 seed with a win.",
+   "headline": "Winner-take-all for the NFC North, a rematch of a 39-35 Thanksgiving thriller. Jahmyr Gibbs, nursing a bruised hip, against a Bears team that keeps finding ways to win.",
+   "three": [
+    "Winner takes the NFC North: both teams are 12-3.",
+    "Chicago won 39-35 on Thanksgiving with a touchdown pass with 3 seconds left.",
+    "Chicago is expected to win by about 3 or 4."
+   ],
    "stories": [
     {
-     "t": "Part of the three-way NFC North race between Chicago, Minnesota and Detroit.",
-     "pts": 8,
+     "t": "A true division title game: the Bears and Lions are both 12-3, and the winner takes the NFC North. ESPN's FPI gives Chicago a 52% chance at the division and Detroit 42%.",
+     "pts": 15,
      "tags": [
       "race"
      ],
      "pos": [],
      "players": [
-      "Jahmyr Gibbs",
-      "Caleb Williams"
+      "Caleb Williams",
+      "Jared Goff"
      ]
     },
     {
-     "t": "Division game, which counts extra in playoff tiebreakers.",
-     "pts": 7,
+     "t": "The Thanksgiving meeting was a classic. Jahmyr Gibbs ran for 205 yards and three TDs, including a 70-yarder for a 35-24 lead. Then T.J. Edwards stopped him on fourth-and-4, and Caleb Williams hit Rome Odunze for the winning TD with 3 seconds left. Williams threw for 345 yards.",
+     "pts": 11,
      "tags": [
-      "race",
-      "history"
+      "history",
+      "drama"
      ],
-     "pos": [],
-     "players": []
+     "pos": [
+      "QB",
+      "WR",
+      "RB"
+     ],
+     "players": [
+      "Jahmyr Gibbs",
+      "Caleb Williams",
+      "Rome Odunze"
+     ]
     },
     {
-     "t": "Two of the league's best records. A possible playoff preview.",
-     "pts": 10,
+     "t": "Gibbs leads the NFL with 1,564 rushing yards and 20 rushing TDs. His 23 scrimmage TDs are the most in a season since Randy Moss had 23 in 2007. He bruised his hip late Monday but says he'll play.",
+     "pts": 11,
      "tags": [
-      "stars",
-      "race"
+      "stars"
      ],
-     "pos": [],
-     "players": []
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jahmyr Gibbs"
+     ]
+    },
+    {
+     "t": "Detroit is patched together. Aidan Hutchinson is out for the season, Penei Sewell is out until the finale at the earliest, Jack Campbell is out, and safety Brian Branch went to the hospital Monday with back and concussion issues. Amon-Ra St. Brown had 104 yards Monday while playing with a broken rib.",
+     "pts": 9,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Defense",
+      "WR",
+      "OL"
+     ],
+     "players": [
+      "Aidan Hutchinson",
+      "Brian Branch",
+      "Amon-Ra St. Brown"
+     ]
+    },
+    {
+     "t": "Ben Johnson, Detroit's former offensive coordinator, coaches the Bears against his old team with the division on the line.",
+     "pts": 6,
+     "tags": [
+      "drama",
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Ben Johnson"
+     ]
+    },
+    {
+     "t": "Chicago clinched a playoff spot by beating Green Bay 21-19 on Christmas. Williams threw for only 120 yards with a splint on his right middle finger and lost a fumble. D'Andre Swift scored twice, and his 14th rushing TD tied a Bears record. Safeties Dillon Thieneman and Cam Lewis had interceptions.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB",
+      "RB",
+      "Defense"
+     ],
+     "players": [
+      "Caleb Williams",
+      "D'Andre Swift",
+      "Dillon Thieneman"
+     ]
+    },
+    {
+     "t": "Detroit has won four straight. Its 17-10 win over the Giants was its eighth one-score win, tying a franchise record. Jared Goff threw for 275 yards but has fumbled eight times this season.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jared Goff",
+      "Jameson Williams"
+     ]
+    },
+    {
+     "t": "Detroit's defense still gets home without Hutchinson: it sacked Kirk Cousins seven times two weeks ago, and Alim McNeill has 9.5 sacks.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Alim McNeill"
+     ]
+    },
+    {
+     "t": "Chicago is banged up too. Running back Kyle Monangai is expected to miss two to four weeks after a Christmas knee injury, right tackle Darnell Wright is playing through a foot injury, and Cole Kmet is out for the season. Colston Loveland returned in Week 16.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "OL",
+      "TE"
+     ],
+     "players": [
+      "Kyle Monangai",
+      "Colston Loveland"
+     ]
     }
    ],
-   "headline": "Two of the league's best records. A possible playoff preview.",
-   "stakesWhy": "Lions (11-3) at Bears (12-3). At least one team is in the playoff race right now. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "watch": [
+    "Jahmyr Gibbs's hip, and whether Chicago can tackle him this time.",
+    "Caleb Williams, with a splinted finger on his throwing hand, against a Lions defense missing Aidan Hutchinson and maybe Brian Branch.",
+    "Detroit's makeshift offensive line, without Penei Sewell, against Chicago's pass rush."
+   ],
+   "players": [
+    {
+     "name": "Caleb Williams",
+     "team": "CHI",
+     "pos": "QB",
+     "note": "345 yards, 2 TD at Detroit on Thanksgiving; splint on right middle finger"
+    },
+    {
+     "name": "Jared Goff",
+     "team": "DET",
+     "pos": "QB",
+     "note": "24 of 32, 275 yards, TD vs. Giants; 8 fumbles this season"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "pos": "RB",
+     "note": "NFL-high 1,564 rushing yards, 20 rushing TDs; 205 yards vs. Chicago"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "pos": "WR",
+     "note": "104 yards Monday with a broken rib"
+    },
+    {
+     "name": "Jameson Williams",
+     "team": "DET",
+     "pos": "WR",
+     "note": "6 catches, 94 yards vs. Giants"
+    },
+    {
+     "name": "Rome Odunze",
+     "team": "CHI",
+     "pos": "WR",
+     "note": "Two TDs, including the winner, on Thanksgiving"
+    },
+    {
+     "name": "D'Andre Swift",
+     "team": "CHI",
+     "pos": "RB",
+     "note": "14 rushing TDs, tying a Bears record"
+    },
+    {
+     "name": "Colston Loveland",
+     "team": "CHI",
+     "pos": "TE",
+     "note": "Returned in Week 16"
+    },
+    {
+     "name": "Alim McNeill",
+     "team": "DET",
+     "pos": "DT",
+     "note": "9.5 sacks"
+    },
+    {
+     "name": "Dillon Thieneman",
+     "team": "CHI",
+     "pos": "S",
+     "note": "Interception vs. Green Bay"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Aidan Hutchinson",
+     "team": "DET",
+     "status": "Out",
+     "note": "Season-ending injury in November"
+    },
+    {
+     "name": "Penei Sewell",
+     "team": "DET",
+     "status": "Out",
+     "note": "Out until the season finale at the earliest"
+    },
+    {
+     "name": "Jack Campbell",
+     "team": "DET",
+     "status": "Out",
+     "note": "Linebacker"
+    },
+    {
+     "name": "Brian Branch",
+     "team": "DET",
+     "status": "Uncertain",
+     "note": "Back and concussion; taken to the hospital Monday"
+    },
+    {
+     "name": "Jahmyr Gibbs",
+     "team": "DET",
+     "status": "Expected to play",
+     "note": "Hip contusion; says he'll play"
+    },
+    {
+     "name": "Amon-Ra St. Brown",
+     "team": "DET",
+     "status": "Playing through",
+     "note": "Broken rib"
+    },
+    {
+     "name": "Blake Miller",
+     "team": "DET",
+     "status": "Uncertain",
+     "note": "Rookie right tackle; left Monday's game"
+    },
+    {
+     "name": "Kyle Monangai",
+     "team": "CHI",
+     "status": "Out",
+     "note": "Knee; expected to miss two to four weeks"
+    },
+    {
+     "name": "Darnell Wright",
+     "team": "CHI",
+     "status": "Playing through",
+     "note": "Foot"
+    },
+    {
+     "name": "Cole Kmet",
+     "team": "CHI",
+     "status": "Out",
+     "note": "Season over"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Ben Johnson",
+     "team": "CHI",
+     "note": "Former Lions offensive coordinator; one win from the NFC North title against his old team."
+    },
+    {
+     "name": "Dan Campbell",
+     "team": "DET",
+     "note": "Four straight wins and eight one-score wins, tying a franchise record, despite a long injury list."
+    }
+   ],
+   "matchups": [
+    "Jahmyr Gibbs vs. Chicago's run defense: 205 yards and three TDs on Thanksgiving, but T.J. Edwards' fourth-down tackle on him set up the Bears' winning drive.",
+    "Caleb Williams vs. a Lions secondary that may be without Brian Branch; Williams threw for 345 yards in Detroit.",
+    "Detroit's line, without Penei Sewell and with rookie Blake Miller hurt, vs. a Bears front that sacked Jordan Love twice on Christmas."
+   ],
+   "fantasy": [
+    "Jahmyr Gibbs is a must-start if his hip allows: 23 total TDs.",
+    "Rome Odunze scored twice against Detroit on Thanksgiving.",
+    "Amon-Ra St. Brown is still producing through a broken rib.",
+    "Expect points: the first meeting produced 74."
+   ],
+   "reading": [
+    {
+     "title": "Bears' winner-take-all showdown vs. Lions could be decided by health",
+     "source": "Sports Illustrated (Bear Digest)",
+     "url": "https://www.si.com/nfl/bears/onsi/bears-winner-take-all-showdown-lions-week-17-decided-health"
+    },
+    {
+     "title": "Lions hold off the Giants as Detroit's defense fuels fourth straight win",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
+    },
+    {
+     "title": "NFC North chase narrows to Bears and Lions after Vikings loss",
+     "source": "Chicago Sun-Times",
+     "url": "https://chicago.suntimes.com/bears/2026/12/26/bears-nfc-north-vikings-cannot-win-commanders-lions"
+    },
+    {
+     "title": "NFC Playoff Picture: Bears can clinch the North with a Week 17 win over Lions",
+     "source": "Windy City Gridiron",
+     "url": "https://www.windycitygridiron.com/chicago-bears-nfl-playoffs/130818/nfc-playoff-picture-where-the-bears-stand-before-sunday-lions-north"
+    },
+    {
+     "title": "Detroit Lions vs. New York Giants: 9 winners, 7 losers",
+     "source": "Pride of Detroit",
+     "url": "https://www.prideofdetroit.com/detroit-lions-analysis/186975/9-winners-7-losers-detroit-lions-win-new-york-giants"
+    },
+    {
+     "title": "NFL rushing leader Gibbs suffers hip contusion late in Lions' MNF win",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win"
+    },
+    {
+     "title": "Bears' updated NFC North and No. 1 seed chances, wild-card scenarios",
+     "source": "Sports Illustrated (Bear Digest)",
+     "url": "https://www.si.com/nfl/bears/onsi/bears-updated-nfc-north-no-1-seed-chances-wild-card-scenarios-week-17"
+    },
+    {
+     "title": "Bears move into first place with thrilling comeback win over Lions (Thanksgiving recap)",
+     "source": "ChicagoBears.com",
+     "url": "https://www.chicagobears.com/news/bears-move-into-first-place-in-nfc-north-with-thrilling-comeback-win-over-lions-game-recap"
+    }
+   ],
+   "film": true
   },
   {
    "id": "w17-phi-sf",
    "away": "PHI",
    "home": "SF",
-   "kickoff": "2027-01-03T20:20:00-05:00",
-   "tv": "NBC / Peacock",
-   "stakes": 42,
-   "draft": 50,
+   "kickoff": "2027-01-03T16:25:00-05:00",
+   "tv": "FOX",
    "fav": "SF",
-   "line": 10.5,
-   "total": 44,
+   "line": 17.5,
+   "total": 46.5,
    "qAdj": 0,
-   "lineEst": true,
+   "stakes": 60,
+   "draft": 15,
+   "stakesWhy": "San Francisco (13-2) has won the NFC West and leads the race for the NFC's No. 1 seed and only bye by one game over Chicago and Detroit (both 12-3), who play each other at the same time. A 49ers win keeps them a game ahead of the Bears-Lions winner going into Week 18; they clinch the top seed this week only with a win plus a Bears-Lions tie. Philadelphia (4-11) is eliminated and playing for draft position.",
+   "headline": "The NFC's best team against one of its worst, with the No. 1 seed on the line for San Francisco and Zach Ertz still one catch from an Eagles record.",
+   "three": [
+    "San Francisco needs a win to stay ahead in the race for the NFC's No. 1 seed.",
+    "Philadelphia (4-11) is on its third-string quarterback, and Zach Ertz is one catch from the team's career record.",
+    "San Francisco is expected to win by about 17 or 18, the biggest expected margin of the week."
+   ],
    "stories": [
     {
-     "t": "A must-win for the contender against a team that's out of it.",
-     "pts": 4,
+     "t": "The 49ers lead the Bears and Lions by a game for the No. 1 seed, and those two play each other at the same time. Scoreboard-watching all afternoon.",
+     "pts": 11,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "Brock Purdy"
+     ]
+    },
+    {
+     "t": "San Francisco lost 20-9 at Kansas City, ending a seven-game winning streak. Purdy threw two interceptions and lost a fumble, and the NFL's best red-zone offense failed twice, including back-to-back Christian McCaffrey losses from the 1. Kyle Shanahan is now 0-6 against the Chiefs.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Brock Purdy",
+      "Christian McCaffrey",
+      "Kyle Shanahan"
+     ]
+    },
+    {
+     "t": "Brock Purdy was being called the MVP leader after the Chargers win, with a career-high 32 TD passes. The Kansas City loss could open the door for Josh Allen.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Brock Purdy"
+     ]
+    },
+    {
+     "t": "Zach Ertz needs one catch to pass Harold Carmichael for the Eagles' career record (589). He wasn't targeted on Christmas Eve, and Nick Sirianni took the blame: 'He will get the record.'",
+     "pts": 8,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "TE",
+      "Coach"
+     ],
+     "players": [
+      "Zach Ertz",
+      "Nick Sirianni"
+     ]
+    },
+    {
+     "t": "Tanner McKee is 0-4 as a starter this season with a 72.0 passer rating. Sirianni says rookie Cole Payton, who ran for almost 2,000 yards at North Dakota State, could play.",
+     "pts": 6,
+     "tags": [
+      "drama",
+      "draft"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tanner McKee",
+      "Cole Payton"
+     ]
+    },
+    {
+     "t": "Last January the 49ers eliminated the defending champion Eagles 23-19 in the wild-card round in Philadelphia.",
+     "pts": 5,
+     "tags": [
+      "history"
+     ],
+     "pos": [],
+     "players": [
+      "Christian McCaffrey"
+     ]
+    },
+    {
+     "t": "Philadelphia is in position for a top-five pick in the draft.",
+     "pts": 5,
+     "tags": [
+      "draft"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "San Francisco is thin up front and at receiver: Mike Evans is out with an Achilles injury, Romello Height has an MCL sprain and Mykel Williams is in the concussion protocol.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "WR",
+      "DL"
+     ],
+     "players": [
+      "Mike Evans",
+      "Mykel Williams"
+     ]
+    }
+   ],
+   "watch": [
+    "The Bears-Lions score on the other screen.",
+    "Whether Zach Ertz finally gets his record catch.",
+    "How Purdy and the red-zone offense respond after Kansas City."
+   ],
+   "players": [
+    {
+     "name": "Brock Purdy",
+     "team": "SF",
+     "pos": "QB",
+     "note": "Career-high 32 TD passes; 2 INTs at Kansas City"
+    },
+    {
+     "name": "Tanner McKee",
+     "team": "PHI",
+     "pos": "QB",
+     "note": "Expected starter; 0-4 this season"
+    },
+    {
+     "name": "Christian McCaffrey",
+     "team": "SF",
+     "pos": "RB",
+     "note": "152 scrimmage yards vs. the Chargers"
+    },
+    {
+     "name": "George Kittle",
+     "team": "SF",
+     "pos": "TE",
+     "note": "End-zone target on a failed goal-line trip at Kansas City"
+    },
+    {
+     "name": "Zach Ertz",
+     "team": "PHI",
+     "pos": "TE",
+     "note": "One catch from the Eagles' career record"
+    },
+    {
+     "name": "Fred Warner",
+     "team": "SF",
+     "pos": "LB",
+     "note": "Interception at Kansas City"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Mike Evans",
+     "team": "SF",
+     "status": "Out",
+     "note": "Left Achilles"
+    },
+    {
+     "name": "Romello Height",
+     "team": "SF",
+     "status": "Out (expected)",
+     "note": "MCL sprain; could return in playoffs"
+    },
+    {
+     "name": "Mykel Williams",
+     "team": "SF",
+     "status": "Concussion protocol",
+     "note": "Reported symptoms Monday"
+    },
+    {
+     "name": "Ji'Ayir Brown",
+     "team": "SF",
+     "status": "Day-to-day",
+     "note": "Groin"
+    },
+    {
+     "name": "Deommodore Lenoir",
+     "team": "SF",
+     "status": "Questionable",
+     "note": "Knee"
+    },
+    {
+     "name": "Jalen Hurts",
+     "team": "PHI",
+     "status": "Out",
+     "note": "Out since Week 5"
+    },
+    {
+     "name": "Joe Milton III",
+     "team": "PHI",
+     "status": "Out",
+     "note": "High ankle sprain; injured reserve"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kyle Shanahan",
+     "team": "SF",
+     "note": "Chasing the No. 1 seed; his team stalled in the red zone at Kansas City."
+    },
+    {
+     "name": "Nick Sirianni",
+     "team": "PHI",
+     "note": "Took the blame for Ertz going without a catch; may give rookie Cole Payton snaps."
+    }
+   ],
+   "matchups": [],
+   "fantasy": [
+    "Purdy and McCaffrey should bounce back against a struggling Eagles team.",
+    "No Eagle is a safe start with McKee at quarterback."
+   ],
+   "reading": [
+    {
+     "title": "49ers observations: Brock Purdy struggles in loss to Chiefs",
+     "source": "NBC Sports Bay Area",
+     "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-loss-analysis-chiefs/1991162/"
+    },
+    {
+     "title": "Chiefs throw brakes on Brock Purdy and 49ers in S.F.'s ugliest loss of season",
+     "source": "San Francisco Chronicle",
+     "url": "https://www.sfchronicle.com/sports/49ers/article/chiefs-shut-brock-purdy-49ers-sf-s-ugliest-loss-22598952.php"
+    },
+    {
+     "title": "Zach Ertz shut out of catches after needing only 1 to set Eagles' career record",
+     "source": "FOX Sports (AP)",
+     "url": "https://foxsports.com/articles/nfl/zach-ertz-shut-out-of-catches-after-needing-only-1-to-set-eagles-career-franchise-record-with-590"
+    },
+    {
+     "title": "Eagles News: No reason not to play Cole Payton at this point",
+     "source": "Bleeding Green Nation",
+     "url": "https://www.bleedinggreennation.com/news/195282/eagles-news-no-reason-not-to-play-cole-payton-at-this-point"
+    },
+    {
+     "title": "After Further Review: Shanahan gives injury updates, breaks down Week 16 loss",
+     "source": "49ers.com",
+     "url": "https://49ers.com/news/after-further-review-shanahan-gives-injury-updates-breaks-down-week-16-loss"
+    }
+   ],
+   "film": false
+  },
+  {
+   "id": "w17-den-ne",
+   "away": "DEN",
+   "home": "NE",
+   "kickoff": "2027-01-03T20:20:00-05:00",
+   "tv": "NBC / Peacock",
+   "fav": "DEN",
+   "line": 3.5,
+   "total": 38.5,
+   "qAdj": 0,
+   "stakes": 80,
+   "draft": 0,
+   "stakesWhy": "Both teams have plenty riding on it. Denver (11-4) has clinched a playoff spot and leads the AFC West; it wins the division if Kansas City loses at the Chargers on Saturday, and it's tied with Jacksonville (11-4) in the race for the No. 2 seed after the Christmas loss to Buffalo ended its shot at No. 1. New England (8-7) holds the AFC's No. 7 seed. The Patriots clinch a playoff spot with a win plus a Browns loss to Indianapolis earlier Sunday, and they hold the tiebreaker if they finish tied with Cleveland.",
+   "headline": "A rematch of last January's AFC Championship Game, flexed into Sunday night. Denver wants the division and a home playoff game; New England, still without Drake Maye, is trying to hold on to a playoff spot after a 34-0 loss.",
+   "three": [
+    "Denver is playing for the AFC West and the No. 2 seed; New England is fighting to stay in the playoffs.",
+    "The Patriots beat Denver 10-7 in last season's AFC Championship Game, but Drake Maye (broken fibula) isn't expected back yet.",
+    "Denver is expected to win by about 3 or 4 in a low-scoring game."
+   ],
+   "stories": [
+    {
+     "t": "A rematch of last January's AFC Championship Game in Denver, which New England won 10-7 to reach Super Bowl LX. Bo Nix missed that game with a fractured ankle and Jarrett Stidham started; this time it's the Patriots who are missing their starting quarterback.",
+     "pts": 11,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Bo Nix",
+      "Drake Maye"
+     ]
+    },
+    {
+     "t": "New England is the AFC's No. 7 seed, with Cleveland (8-7) and Pittsburgh (8-6-1) chasing the last two spots. A win plus a Browns loss clinches a playoff berth.",
+     "pts": 11,
      "tags": [
       "race"
      ],
@@ -442,16 +4070,281 @@
      "players": []
     },
     {
-     "t": "A prime-time game.",
-     "pts": 4,
-     "tags": [],
+     "t": "Denver leads the AFC West and is tied with Jacksonville for the No. 2 seed. A Chiefs loss on Saturday hands the Broncos the division before kickoff.",
+     "pts": 9,
+     "tags": [
+      "race"
+     ],
      "pos": [],
-     "players": []
+     "players": [
+      "Bo Nix"
+     ]
+    },
+    {
+     "t": "The Patriots were shut out 34-0 by the Jets, gaining just 97 yards, their worst yardage gap in franchise history. Mike Vrabel said the effort was 'far from what is going to be required for us to win football games.'",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Mike Vrabel"
+     ]
+    },
+    {
+     "t": "Tommy DeVito has started since Maye broke his fibula in Munich on Nov. 15. He beat the Chargers and Bills, then won at Kansas City with a 9-yard TD to Hunter Henry with 8 seconds left, but he went 9 of 13 for 49 yards against the Jets and was benched in the fourth quarter.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Tommy DeVito",
+      "Hunter Henry"
+     ]
+    },
+    {
+     "t": "Drake Maye is reportedly likely to practice this week, but he's not expected to play Sunday. Week 18 against Miami is the target.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Drake Maye"
+     ]
+    },
+    {
+     "t": "Denver's NFL-record streak of 18 straight wins in one-score games ended on Christmas when Josh Allen hit DJ Moore for a 46-yard TD with 70 seconds left, and Pat Bryant fumbled on the final drive.",
+     "pts": 7,
+     "tags": [
+      "drama",
+      "history"
+     ],
+     "pos": [],
+     "players": [
+      "Pat Bryant",
+      "Bo Nix"
+     ]
+    },
+    {
+     "t": "Bo Nix has thrown for 300-plus yards in three straight games, and his 74 career TD passes tie Craig Morton for third in Broncos history.",
+     "pts": 6,
+     "tags": [
+      "stars",
+      "history"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Bo Nix"
+     ]
+    },
+    {
+     "t": "Denver's leading tackler, Alex Singleton (155 tackles), had ankle surgery and is aiming for a playoff return. Edge Jonathon Cooper has missed two straight games.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Alex Singleton"
+     ]
     }
    ],
-   "headline": "A must-win for the contender against a team that's out of it.",
-   "stakesWhy": "Eagles (4-11) at 49ers (13-2). At least one team is in the playoff race right now. Draft position is at stake for the team with the worse record. Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "watch": [
+    "DeVito against Denver's pass rush: he's been sacked on 11.5% of his drop-backs.",
+    "Whether Denver already has the division wrapped up by kickoff.",
+    "Pat Bryant, a week after his late fumble against Buffalo."
+   ],
+   "players": [
+    {
+     "name": "Bo Nix",
+     "team": "DEN",
+     "pos": "QB",
+     "note": "Three straight 300-yard games; 74 career TD passes"
+    },
+    {
+     "name": "Tommy DeVito",
+     "team": "NE",
+     "pos": "QB",
+     "note": "3-1 as a starter after the bye, then 49 yards vs. the Jets"
+    },
+    {
+     "name": "Pat Bryant",
+     "team": "DEN",
+     "pos": "WR",
+     "note": "Career-high 10 catches, 131 yards and a TD vs. Buffalo"
+    },
+    {
+     "name": "RJ Harvey",
+     "team": "DEN",
+     "pos": "RB",
+     "note": "Denver ran for just 66 yards on Christmas"
+    },
+    {
+     "name": "Hunter Henry",
+     "team": "NE",
+     "pos": "TE",
+     "note": "Game-winning TD at Kansas City"
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "team": "NE",
+     "pos": "RB",
+     "note": "124 scrimmage yards at Kansas City; knee"
+    },
+    {
+     "name": "Eli Raridon",
+     "team": "NE",
+     "pos": "TE",
+     "note": "49-yard TD at Kansas City"
+    },
+    {
+     "name": "Patrick Surtain II",
+     "team": "DEN",
+     "pos": "CB",
+     "note": "Recovered a fumble vs. Buffalo"
+    },
+    {
+     "name": "Nik Bonitto",
+     "team": "DEN",
+     "pos": "LB",
+     "note": "Leads Denver's pass rush"
+    },
+    {
+     "name": "Christian Gonzalez",
+     "team": "NE",
+     "pos": "CB",
+     "note": "Patriots' top cornerback"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Drake Maye",
+     "team": "NE",
+     "status": "Out (expected)",
+     "note": "Fractured fibula Nov. 15; aiming for Week 18"
+    },
+    {
+     "name": "Christian Elliss",
+     "team": "NE",
+     "status": "Questionable",
+     "note": "Head injury vs. the Jets"
+    },
+    {
+     "name": "Darius Muasau",
+     "team": "NE",
+     "status": "Questionable",
+     "note": "Shoulder vs. the Jets"
+    },
+    {
+     "name": "Rhamondre Stevenson",
+     "team": "NE",
+     "status": "Questionable",
+     "note": "Knee; limited in practice last week"
+    },
+    {
+     "name": "Morgan Moses",
+     "team": "NE",
+     "status": "Playing hurt",
+     "note": "Foot and knee"
+    },
+    {
+     "name": "Alex Singleton",
+     "team": "DEN",
+     "status": "Out",
+     "note": "Ankle surgery; targeting playoffs"
+    },
+    {
+     "name": "Jonathon Cooper",
+     "team": "DEN",
+     "status": "Questionable",
+     "note": "Ankle; missed two games"
+    },
+    {
+     "name": "Riley Moss",
+     "team": "DEN",
+     "status": "Questionable",
+     "note": "Migraine; missed second half vs. Buffalo"
+    },
+    {
+     "name": "Mike McGlinchey",
+     "team": "DEN",
+     "status": "Playing hurt",
+     "note": "Taped right ankle"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Sean Payton",
+     "team": "DEN",
+     "note": "11-4 and close to a division title; 'We came up short,' he said after Christmas."
+    },
+    {
+     "name": "Mike Vrabel",
+     "team": "NE",
+     "note": "Beat Denver in last season's AFC title game; called the Jets loss 'not competitive enough.'"
+    }
+   ],
+   "matchups": [
+    "Denver's pass rush vs. Tommy DeVito, sacked 22 times in 192 drop-backs, behind a line with right tackle Morgan Moses playing hurt.",
+    "Patriots run game (10 carries for 33 yards vs. the Jets) vs. a Broncos defense without its leading tackler.",
+    "Pat Bryant and Bo Nix vs. Christian Gonzalez and the New England secondary; Denver was 1 for 4 in the red zone on Christmas."
+   ],
+   "fantasy": [
+    "Bo Nix has three straight 300-yard games, but this projects as a low-scoring game.",
+    "Pat Bryant has become Denver's top target.",
+    "Avoid DeVito; Hunter Henry is the safest Patriots option."
+   ],
+   "reading": [
+    {
+     "title": "Patriots simply outclassed by Jets in 34-0 drubbing, and other observations",
+     "source": "Boston Globe",
+     "url": "https://www.bostonglobe.com/2026/12/27/sports/patriots-jets-analysis-tommy-devito/"
+    },
+    {
+     "title": "Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/broncos-stay-upbeat-after-2420-christmas-loss-to-buffalo-but-2-streaks-quietly-vanish-at-home"
+    },
+    {
+     "title": "Patriots playoff clinching scenarios for Week 17",
+     "source": "Pats Pulpit",
+     "url": "https://www.patspulpit.com/new-england-patriots-nfl-playoffs/149087/patriots-playoff-clinching-scenarios-nfl-week-17"
+    },
+    {
+     "title": "Tough loss for Denver Broncos vs. Buffalo Bills but they remain in good position",
+     "source": "Mile High Report",
+     "url": "https://www.milehighreport.com/denver-broncos-analysis/197503/tough-loss-for-broncos-but-they-remain-in-good-position"
+    },
+    {
+     "title": "Drake Maye expected to practice this week, could play in regular-season finale",
+     "source": "NFL.com",
+     "url": "https://nfl.com/news/patriots-qb-drake-maye-practice-week-18-fibula"
+    },
+    {
+     "title": "Game observations: Seven takeaways from the Patriots' loss to the Jets",
+     "source": "Patriots.com",
+     "url": "https://www.patriots.com/news/game-observations-seven-takeaways-from-the-patriots-loss-to-the-jets-in-week-16"
+    },
+    {
+     "title": "Broncos-Patriots flexed to Sunday Night Football in Week 17",
+     "source": "NBC Sports Boston",
+     "url": "https://www.nbcsportsboston.com/nfl/broncos-patriots-sunday-night-football-flex-week-17-eagles-49ers/821255/"
+    }
+   ],
+   "film": true
   },
   {
    "id": "w17-hou-gb",
@@ -459,27 +4352,230 @@
    "home": "GB",
    "kickoff": "2027-01-04T20:15:00-05:00",
    "tv": "ESPN",
-   "stakes": 33,
-   "draft": 0,
    "fav": "GB",
-   "line": 3.5,
-   "total": 44,
+   "line": 4.5,
+   "total": 45.5,
    "qAdj": 0,
-   "lineEst": true,
+   "stakes": 35,
+   "draft": 5,
+   "stakesWhy": "Houston (6-9) is eliminated. Green Bay (8-7) is ninth in the NFC and barely alive: it needs to win out and have Seattle (10-5) lose its last two. A Seahawks win or tie at Carolina on Sunday eliminates the Packers before this game kicks off, and so does a Packers loss or tie here.",
+   "headline": "Monday night at Lambeau, where Green Bay's playoff hopes may already be gone by kickoff. Houston arrives after its first losing season under DeMeco Ryans and C.J. Stroud.",
+   "three": [
+    "Green Bay needs a win here and help from Carolina on Sunday just to stay alive.",
+    "The Packers have lost four straight to winning teams, most recently 21-19 to Chicago on Christmas.",
+    "Green Bay is expected to win by about 4 or 5."
+   ],
    "stories": [
     {
-     "t": "A prime-time game.",
-     "pts": 4,
-     "tags": [],
-     "pos": [],
-     "players": []
+     "t": "Green Bay's season hangs on Seattle. If the Seahawks win or tie at Carolina on Sunday, the Packers are out before Monday's kickoff, which would be only the second playoff miss in Matt LaFleur's eight seasons.",
+     "pts": 10,
+     "tags": [
+      "race"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Matt LaFleur"
+     ]
+    },
+    {
+     "t": "The Packers lost 21-19 in Chicago when a late two-point try failed after Jordan Love drove 90 yards in 74 seconds. Love threw two TDs and two interceptions, and LaFleur declined to discuss the slide.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jordan Love"
+     ]
+    },
+    {
+     "t": "Green Bay is 3-6 against winning teams and ran for just 33 yards on Christmas; Josh Jacobs managed 29 on 16 carries.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Josh Jacobs"
+     ]
+    },
+    {
+     "t": "Zaire Franklin says his family was threatened after a tackle that injured Bears running back Kyle Monangai, who was carted off. Franklin insists the play wasn't dirty.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Zaire Franklin"
+     ]
+    },
+    {
+     "t": "Houston beat Philadelphia 17-13 on Christmas Eve when C.J. Stroud hit Marvin Harrison Jr. for the winning TD with 46 seconds left, ending a three-game skid. It was the Texans' NFL-high 11th one-score game.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "C.J. Stroud",
+      "Marvin Harrison Jr."
+     ]
+    },
+    {
+     "t": "It's the first losing season for DeMeco Ryans and Stroud, who called the year 'embarrassing' and said, 'It's on me.'",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach",
+      "QB"
+     ],
+     "players": [
+      "DeMeco Ryans",
+      "C.J. Stroud"
+     ]
+    },
+    {
+     "t": "Micah Parsons had two sacks and a forced fumble against Chicago, and Savion Williams caught six passes for 105 yards and a TD.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense",
+      "WR"
+     ],
+     "players": [
+      "Micah Parsons",
+      "Savion Williams"
+     ]
     }
    ],
-   "headline": "A prime-time game.",
-   "stakesWhy": "Texans (6-9) at Packers (8-7). Estimated from the standings as of Monday, Dec 28, 2026, 5:10 PM; this will change as the season plays out.",
-   "watch": []
+   "watch": [
+    "Whether the Packers are still alive at kickoff.",
+    "Micah Parsons against a Texans offense that has struggled to protect Stroud.",
+    "Whether Green Bay's run game finally shows up."
+   ],
+   "players": [
+    {
+     "name": "Jordan Love",
+     "team": "GB",
+     "pos": "QB",
+     "note": "2 TDs, 2 INTs at Chicago; 90-yard late drive"
+    },
+    {
+     "name": "C.J. Stroud",
+     "team": "HOU",
+     "pos": "QB",
+     "note": "Winning TD at Philadelphia; season-low 114 yards in the rain"
+    },
+    {
+     "name": "Micah Parsons",
+     "team": "GB",
+     "pos": "DE",
+     "note": "2 sacks, forced fumble vs. Chicago"
+    },
+    {
+     "name": "Savion Williams",
+     "team": "GB",
+     "pos": "WR",
+     "note": "6 catches, 105 yards, TD on Christmas"
+    },
+    {
+     "name": "Josh Jacobs",
+     "team": "GB",
+     "pos": "RB",
+     "note": "29 yards on 16 carries vs. Chicago"
+    },
+    {
+     "name": "Marvin Harrison Jr.",
+     "team": "HOU",
+     "pos": "WR",
+     "note": "6 catches, 66 yards and the winning TD"
+    },
+    {
+     "name": "Woody Marks",
+     "team": "HOU",
+     "pos": "RB",
+     "note": "68 rushing yards at Philadelphia"
+    },
+    {
+     "name": "Will Anderson Jr.",
+     "team": "HOU",
+     "pos": "DE",
+     "note": "Texans' top pass rusher"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Kevin Zeitler",
+     "team": "GB",
+     "status": "Questionable",
+     "note": "Quad; left the Bears game"
+    },
+    {
+     "name": "Zaire Franklin",
+     "team": "GB",
+     "status": "Expected to play",
+     "note": "Reportedly not expected to be suspended"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Matt LaFleur",
+     "team": "GB",
+     "note": "Facing his second playoff miss in eight seasons; declined to discuss the slide."
+    },
+    {
+     "name": "DeMeco Ryans",
+     "team": "HOU",
+     "note": "First losing season; took over defensive play-calling during the year."
+    }
+   ],
+   "matchups": [
+    "Packers run game (33 yards on Christmas) vs. a Texans defense that allowed 116 rushing yards to Philadelphia."
+   ],
+   "fantasy": [
+    "Savion Williams is the hot hand in Green Bay's passing game.",
+    "Josh Jacobs has been held in check; a risky start.",
+    "Woody Marks gets the bulk of Houston's carries."
+   ],
+   "reading": [
+    {
+     "title": "Packers are barely alive in the playoff race after struggles continue against winning teams",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/nfl/packers-are-barely-alive-in-the-playoff-race-after-struggles-continue-against-winning-teams"
+    },
+    {
+     "title": "Texans score late to beat Eagles in sloppy Christmas Eve game",
+     "source": "ABC13 Houston",
+     "url": "https://abc13.com/post/texans-score-late-beat-eagles-sloppy-christmas-eve-game/20194628/"
+    },
+    {
+     "title": "There is only one playoff path left for the Green Bay Packers",
+     "source": "Acme Packing Company",
+     "url": "https://www.acmepackingcompany.com/green-bay-packers-nfl-playoffs/91539/there-is-only-one-playoff-path-left-for-the-green-bay-packers"
+    },
+    {
+     "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
+     "source": "FOX Sports",
+     "url": "https://www.foxsports.com/articles/nfl/packers-lb-zaire-franklin-says-his-family-was-threatened-after-play-with-bears-rb-kyle-monangai"
+    }
+   ],
+   "film": false
   }
- ],
- "asof": "Monday, Dec 28, 2026, 5:10 PM",
- "teamsFrom": 16
+ ]
 }

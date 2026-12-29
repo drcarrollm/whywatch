@@ -2,7 +2,7 @@
  "week": "Week 16",
  "n": 16,
  "dates": "Dec 24 to Dec 28, 2026",
- "updated": "Monday, Dec 28, 2026, 5:10 PM",
+ "updated": "Tuesday, Dec 29, 2026, 5:10 PM",
  "byes": [],
  "status": "scored",
  "note": "Thursday on Christmas Eve, three games on Christmas Day, two on Saturday.",
@@ -157,7 +157,7 @@
    "conf": "NFC",
    "div": "NFC East",
    "w": 8,
-   "l": 5,
+   "l": 6,
    "t": 1
   },
   "WAS": {
@@ -201,7 +201,7 @@
    "short": "Lions",
    "conf": "NFC",
    "div": "NFC North",
-   "w": 11,
+   "w": 12,
    "l": 3,
    "t": 0
   },
@@ -6101,7 +6101,8 @@
      "url": "https://michiganchronicle.com/lions-look-to-keep-nfc-north-hopes-alive-against-giants-on-monday-night-football/"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Lions 17, Giants 10"
   }
  ]
 }

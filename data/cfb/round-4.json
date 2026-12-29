@@ -3,9 +3,9 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Sunday, Dec 20, 2026, 5:10 PM",
- "status": "projected",
- "asof": "Saturday, Dec 12, 2026",
+ "updated": "Tuesday, Dec 29, 2026, 5:10 PM",
+ "status": "scored",
+ "asof": "Tuesday, Dec 29, 2026, 5:10 PM",
  "byes": [],
  "games": [
   {
@@ -14,43 +14,211 @@
    "home": "AUBURN",
    "kickoff": "2026-12-30T11:30:00-05:00",
    "tv": "ESPN",
-   "site": "",
+   "site": "EverBank Stadium, Jacksonville, FL",
    "title": "Gator Bowl",
    "neutral": true,
-   "stakes": 22,
+   "stakes": 25,
    "draft": 0,
+   "stakesWhy": "A bowl game: No. 23 Auburn (8-4) vs. Louisville (8-4). Nothing playoff-related is on the line; Alex Golesh can finish his first Auburn season with nine wins.",
+   "headline": "Auburn, which won at Georgia and Alabama in November, against a Louisville team missing its 33-touchdown quarterback.",
+   "three": [
+    "Auburn went 4-0 in November under first-year coach Alex Golesh, with road wins over Georgia and Alabama.",
+    "Louisville quarterback Lincoln Kienholz is out injured, and the Cardinals are also missing their top running back, a top receiver and their 10-sack pass rusher.",
+    "Auburn is expected to win by about 7."
+   ],
    "stories": [
     {
-     "t": "No. 23 Auburn closes its season.",
+     "t": "Louisville quarterback Lincoln Kienholz (2,889 passing yards, 21 TD, 4 INT; 483 rushing yards, 12 rushing TD) will miss the game injured. Davin Wydner or Briggs Cherry starts; they've thrown for 66 yards combined this season.",
+     "pts": 8,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Lincoln Kienholz",
+      "Davin Wydner"
+     ]
+    },
+    {
+     "t": "Auburn finished 8-4 in Alex Golesh's first season, including a 4-0 November with road wins over No. 1 Georgia and No. 6 Alabama.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Louisville is also without running back Isaac Brown (hurt on the opening kickoff against Kentucky), receiver Tre Richardson, tight end Jaleel Skinner and defensive lineman Clev Lubin (10 sacks).",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "WR",
+      "DL"
+     ],
+     "players": []
+    },
+    {
+     "t": "Auburn quarterback Byrum Brown followed Golesh from USF and has 27 total touchdowns, including 771 rushing yards and 11 rushing scores.",
      "pts": 5,
      "tags": [
       "stars"
      ],
-     "pos": [],
-     "players": []
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Byrum Brown"
+     ]
     },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "t": "Auburn is back in the Gator Bowl for the first time since a 27-3 win over Texas in 1974, the final bowl for coaches Shug Jordan and Darrell Royal. Auburn won both previous meetings with Louisville, including Lamar Jackson's 2015 college debut.",
      "pts": 3,
      "tags": [
-      "drama"
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "No. 23 Auburn closes its season.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Louisville's backup quarterback against an Auburn defense that allows 239.6 passing yards a game.",
+    "Byrum Brown's running.",
+    "Whether Louisville can run without Isaac Brown; Keyjuan Brown has 719 yards."
    ],
    "qAdj": 0,
-   "line": 2.5,
+   "line": 7.5,
    "fav": "AUBURN",
-   "total": 50,
-   "lineEst": true
+   "total": 49.5,
+   "venue": {
+    "name": "EverBank Stadium",
+    "city": "Jacksonville, FL",
+    "roof": "open",
+    "lat": 30.3239,
+    "lon": -81.6373
+   },
+   "players": [
+    {
+     "name": "Byrum Brown",
+     "team": "AUBURN",
+     "pos": "QB",
+     "note": "2,169 pass yds, 16 TD, 9 INT; 771 rush yds, 11 TD."
+    },
+    {
+     "name": "Keshaun Singleton",
+     "team": "AUBURN",
+     "pos": "WR",
+     "note": "60 catches, 827 yds, 8 TD."
+    },
+    {
+     "name": "Chas Nimrod",
+     "team": "AUBURN",
+     "pos": "WR",
+     "note": "52 catches, 641 yds, 7 TD."
+    },
+    {
+     "name": "Lawayne McCoy",
+     "team": "LOUISVILLE",
+     "pos": "WR",
+     "note": "42 catches, 681 yds, 6 TD."
+    },
+    {
+     "name": "Keyjuan Brown",
+     "team": "LOUISVILLE",
+     "pos": "RB",
+     "note": "719 rush yds, 6 TD; lead back with Isaac Brown out."
+    },
+    {
+     "name": "Kaleb Beasley",
+     "team": "LOUISVILLE",
+     "pos": "DB",
+     "note": "5 INT, 8 passes defended, 70+ tackles."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Lincoln Kienholz",
+     "team": "LOUISVILLE",
+     "status": "Out",
+     "note": "QB, injury (leg, per The Game Haus)."
+    },
+    {
+     "name": "Isaac Brown",
+     "team": "LOUISVILLE",
+     "status": "Out",
+     "note": "RB, hurt on opening kickoff vs. Kentucky."
+    },
+    {
+     "name": "Tre Richardson",
+     "team": "LOUISVILLE",
+     "status": "Opt-out",
+     "note": "WR."
+    },
+    {
+     "name": "Clev Lubin",
+     "team": "LOUISVILLE",
+     "status": "Opt-out",
+     "note": "DL, 10 sacks."
+    },
+    {
+     "name": "Jaleel Skinner",
+     "team": "LOUISVILLE",
+     "status": "Out",
+     "note": "TE."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Alex Golesh",
+     "team": "AUBURN",
+     "note": "First season at Auburn after USF; a win would be his ninth."
+    },
+    {
+     "name": "Jeff Brohm",
+     "team": "LOUISVILLE",
+     "note": "8-4, 7-2 ACC; sixth straight bowl for Louisville."
+    },
+    {
+     "name": "DJ Durkin",
+     "team": "AUBURN",
+     "note": "Defensive coordinator."
+    }
+   ],
+   "matchups": [
+    "Louisville's run game (207.5 yards a game, 15th) against Auburn's run defense (144.7 allowed).",
+    "Auburn's pass defense (114th) against an inexperienced Louisville quarterback."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Lincoln Kienholz's status for Gator Bowl against Auburn revealed by CFB insider",
+     "source": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/lincoln-kienholzs-status-for-gator-bowl-against-auburn-revealed-by-cfb-insider/"
+    },
+    {
+     "title": "Auburn returns to Gator Bowl after 52 years to face Louisville",
+     "source": "ABC 33/40 (Birmingham)",
+     "url": "https://abc3340.com/sports/auburn-university/auburn-returns-to-gator-bowl-after-52-years-to-face-louisville"
+    },
+    {
+     "title": "Louisville Loses 33-TD Starting QB to Injury for Gator Bowl vs. Auburn",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/louisville-loses-33-td-starting-qb-for-auburn-game/"
+    },
+    {
+     "title": "Auburn coordinators meet media: say team is excited about competing in Gator Bowl",
+     "source": "ABC 33/40 (Birmingham)",
+     "url": "https://abc3340.com/sports/auburn-university/auburn-coordinators-meet-media-say-team-is-excited-about-competing-in-gator-bowl"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-musiccityb",
@@ -58,43 +226,240 @@
    "home": "KENTUCKY",
    "kickoff": "2026-12-30T15:00:00-05:00",
    "tv": "ESPN",
-   "site": "",
+   "site": "Nissan Stadium, Nashville, TN",
    "title": "Music City Bowl",
    "neutral": true,
-   "stakes": 22,
+   "stakes": 24,
    "draft": 0,
+   "stakesWhy": "A bowl game: No. 24 Kentucky (8-4) vs. Penn State (7-5). Nothing playoff-related is on the line; both first-year coaches want a winning finish.",
+   "headline": "Cats vs. Cats: Will Stein's Kentucky against Matt Campbell's short-handed Penn State in a 2019 Citrus Bowl rematch.",
+   "three": [
+    "Both teams have first-year coaches: Will Stein at Kentucky and Matt Campbell at Penn State.",
+    "Penn State is missing linebacker Tony Rojas, cornerback Audavion Collins and several other starters; quarterback Rocco Becht plays.",
+    "Kentucky is expected to win by about 3."
+   ],
    "stories": [
     {
-     "t": "No. 24 Kentucky closes its season.",
+     "t": "Penn State is short-handed: linebacker Tony Rojas (92 tackles, 6.5 sacks), tackle Anthony Donkoh and tight end Andrew Rappleyea declared for the draft, cornerback Audavion Collins opted out, center Brock Riker had surgery and guard Cooper Cousins is entering the portal.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "LB",
+      "OL",
+      "TE",
+      "CB"
+     ],
+     "players": [
+      "Tony Rojas"
+     ]
+    },
+    {
+     "t": "Rocco Becht, who followed Campbell from Iowa State, makes his 52nd career start (2,635 yards, 21 TD, 6 INT).",
      "pts": 5,
      "tags": [
       "stars"
      ],
-     "pos": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Rocco Becht"
+     ]
+    },
+    {
+     "t": "Kentucky started 7-1, lost three straight SEC games, then beat Louisville to finish 8-4 in Will Stein's first season. Stein said he expected full participation in the bowl.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
      "players": []
     },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Penn State's running backs are banged up: James Peoples likely won't play, Cam Wallace is questionable and Carson Hansen is back at practice. Top receiver Chase Sowell (799 yards) is a game-time decision.",
+     "pts": 4,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "RB",
+      "WR"
+     ],
+     "players": [
+      "Chase Sowell",
+      "Carson Hansen"
+     ]
+    },
+    {
+     "t": "A rematch of the 2019 Citrus Bowl, which Kentucky won 27-24; the all-time series is 3-3. Penn State moved up the bowl order after Ohio State declined a bid.",
+     "pts": 3,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "No. 24 Kentucky closes its season.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Penn State's pass defense (160.9 yards allowed a game, 3rd) against Kenny Minchey.",
+    "Who carries the ball for Penn State.",
+    "Kentucky tight end Willie Rodriguez (62 catches)."
    ],
    "qAdj": 0,
-   "line": 2.5,
+   "line": 3.5,
    "fav": "KENTUCKY",
-   "total": 50,
-   "lineEst": true
+   "total": 46.5,
+   "venue": {
+    "name": "Nissan Stadium",
+    "city": "Nashville, TN",
+    "roof": "open",
+    "lat": 36.1665,
+    "lon": -86.7713
+   },
+   "players": [
+    {
+     "name": "Rocco Becht",
+     "team": "PENNSTATE",
+     "pos": "QB",
+     "note": "2,635 pass yds, 21 TD, 6 INT; 52nd career start."
+    },
+    {
+     "name": "Kenny Minchey",
+     "team": "KENTUCKY",
+     "pos": "QB",
+     "note": "2,572 pass yds, 16 TD, 4 INT, 68%."
+    },
+    {
+     "name": "Willie Rodriguez",
+     "team": "KENTUCKY",
+     "pos": "TE",
+     "note": "62 catches, 599 yds, 4 TD."
+    },
+    {
+     "name": "Kenny Darby",
+     "team": "KENTUCKY",
+     "pos": "WR",
+     "note": "Freshman; 61 catches, 783 yds, 3 TD."
+    },
+    {
+     "name": "Chase Sowell",
+     "team": "PENNSTATE",
+     "pos": "WR",
+     "note": "48 catches, 799 yds, 6 TD; game-time decision (ankle)."
+    },
+    {
+     "name": "Jordan Castell",
+     "team": "KENTUCKY",
+     "pos": "DB",
+     "note": "4 INT, 5 passes defended."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Tony Rojas",
+     "team": "PENNSTATE",
+     "status": "Opt-out",
+     "note": "LB, declared for NFL Draft."
+    },
+    {
+     "name": "Audavion Collins",
+     "team": "PENNSTATE",
+     "status": "Opt-out",
+     "note": "CB."
+    },
+    {
+     "name": "Anthony Donkoh",
+     "team": "PENNSTATE",
+     "status": "Opt-out",
+     "note": "OT, declared for NFL Draft."
+    },
+    {
+     "name": "Andrew Rappleyea",
+     "team": "PENNSTATE",
+     "status": "Opt-out",
+     "note": "TE, declared for NFL Draft."
+    },
+    {
+     "name": "Brock Riker",
+     "team": "PENNSTATE",
+     "status": "Out",
+     "note": "C, surgery."
+    },
+    {
+     "name": "Cooper Cousins",
+     "team": "PENNSTATE",
+     "status": "Out",
+     "note": "G, entering transfer portal."
+    },
+    {
+     "name": "Koby Howard",
+     "team": "PENNSTATE",
+     "status": "Out",
+     "note": "WR, injury."
+    },
+    {
+     "name": "Chase Sowell",
+     "team": "PENNSTATE",
+     "status": "Questionable",
+     "note": "WR, ankle; game-time decision."
+    },
+    {
+     "name": "James Peoples",
+     "team": "PENNSTATE",
+     "status": "Doubtful",
+     "note": "RB, likely won't play."
+    },
+    {
+     "name": "CJ Baxter",
+     "team": "KENTUCKY",
+     "status": "Questionable",
+     "note": "RB, ankle (per The Game Haus, Dec. 17)."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Matt Campbell",
+     "team": "PENNSTATE",
+     "note": "First season at Penn State after Iowa State."
+    },
+    {
+     "name": "Will Stein",
+     "team": "KENTUCKY",
+     "note": "First season at Kentucky."
+    }
+   ],
+   "matchups": [
+    "Kentucky's offense (77th in scoring) against a Penn State defense allowing 19.9 points a game but missing Rojas and Collins.",
+    "Penn State's passing game against Kentucky's pass defense (96th)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Penn State Music City Bowl Roster Update: Opt Outs, Replacements and Changes",
+     "source": "Penn State On SI",
+     "url": "https://www.si.com/college/pennstate/football/penn-state-music-city-bowl-roster-update-opt-outs-replacements-and-changes"
+    },
+    {
+     "title": "Penn State to face Kentucky in Music City Bowl",
+     "source": "The Philadelphia Inquirer",
+     "url": "https://inquirer.com/college-sports/penn-state/music-city-bowl-game-kentucky-nashville-20261206.html"
+    },
+    {
+     "title": "Will Stein expects full participation for Kentucky's bowl game",
+     "source": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/will-stein-expects-full-participation-for-kentuckys-bowl-game/"
+    },
+    {
+     "title": "Penn State's Koby Howard Out for Music City Bowl",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/penn-states-koby-howard-out-for-music-city-bowl/"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-fiesta",
@@ -105,11 +470,18 @@
    "site": "State Farm Stadium, Glendale, Ariz.",
    "title": "CFP Quarterfinal: Fiesta Bowl",
    "neutral": true,
-   "stakes": 92,
+   "stakes": 95,
    "draft": 0,
+   "stakesWhy": "A playoff quarterfinal: win and you're in the semifinals against Iowa or Notre Dame. Utah (13-0) is the last unbeaten team; Miami (12-2) played in last season's national title game.",
+   "headline": "The Heisman runner-up against the No. 4 finisher: unbeaten Utah and Devon Dampier meet Darian Mensah and Miami, in the closest quarterfinal on paper.",
+   "three": [
+    "Unbeaten Utah (13-0) meets Miami (12-2), which survived Texas Tech in double overtime.",
+    "It's a quarterback duel: Heisman runner-up Devon Dampier against Darian Mensah, who finished fourth.",
+    "Miami is expected to win by about 1 or 2 in a high-scoring game."
+   ],
    "stories": [
     {
-     "t": "Utah is the last unbeaten team in the country, led by Devon Dampier, the Heisman runner-up.",
+     "t": "Two Heisman finalists at quarterback. Utah's Devon Dampier finished second: 3,329 passing yards, 33 TD passes, 767 rushing yards and 12 rushing TDs, and his 45 total touchdowns lead the country. Miami's Darian Mensah finished fourth: 4,330 yards, 38 TDs, only 4 interceptions and a 76.4% completion rate.",
      "pts": 14,
      "tags": [
       "stars"
@@ -118,28 +490,103 @@
       "QB"
      ],
      "players": [
+      "Devon Dampier",
+      "Darian Mensah"
+     ]
+    },
+    {
+     "t": "Utah is the last unbeaten team in the country under first-year head coach Morgan Scalley, the AP coach of the year. Scalley played in the Fiesta Bowl as a Utah senior and now returns as the head coach.",
+     "pts": 12,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Morgan Scalley"
+     ]
+    },
+    {
+     "t": "The bye curse: teams coming off a first-round bye are 1-7 in the 12-team playoff. Utah hasn't played since Dec. 4, when it rallied from two touchdowns down in the fourth quarter to beat Texas Tech 34-33 for the Big 12 title.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "race"
+     ],
+     "pos": [],
+     "players": [
       "Devon Dampier"
      ]
     },
     {
-     "t": "Miami (12-2) arrives after a 35-33 double-overtime win over Texas Tech, with Heisman finalist Darian Mensah, the nation's passing leader, at quarterback.",
-     "pts": 10,
+     "t": "Malachi Toney is back. Miami's star receiver (101 catches, 1,269 yards, 13 TDs, tied for seventh in the Heisman voting) was hurt in practice Nov. 4, then caught 16 passes for 154 yards in the ACC title game and 12 for 90 against Texas Tech.",
+     "pts": 9,
      "tags": [
-      "stars",
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Malachi Toney"
+     ]
+    },
+    {
+     "t": "Both pass defenses are vulnerable: Miami ranks 101st and Utah 107th in passing yards allowed. Utah has 16 interceptions, fifth in FBS, and Miami is second in the country against the run (80.3 yards a game).",
+     "pts": 8,
+     "tags": [
+      "points"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Utah receiver Braden Pegan set a Big 12 title-game record with 244 receiving yards and 2 TDs on 10 catches. He leads Utah with 1,096 yards and 13 TDs.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Braden Pegan"
+     ]
+    },
+    {
+     "t": "Miami's running backs are banged up: Mark Fletcher Jr. (16 TDs) left the Texas Tech game after the third quarter and Javian Mallory was carted off in overtime. Mario Cristobal says both will play: 'Yes, I do. 100%.'",
+     "pts": 6,
+     "tags": [
       "drama"
      ],
      "pos": [
-      "QB"
+      "RB"
      ],
      "players": [
-      "Darian Mensah"
+      "Mark Fletcher Jr.",
+      "Javian Mallory"
      ]
+    },
+    {
+     "t": "Miami has lived on the edge all year: it trailed Texas Tech 14-3 at halftime, needed overtime against Florida State and lost to Notre Dame and Wake Forest. It also reached No. 1 for a few weeks and won six games by four touchdowns or more.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
     }
    ],
-   "headline": "Unbeaten Utah and Devon Dampier against Miami and Darian Mensah: two Heisman finalists at quarterback.",
-   "stakesWhy": "Win and you're in the semifinals. Utah is 13-0.",
-   "watch": [],
+   "watch": [
+    "Dampier on the run against Miami's run defense, second in the country: does Miami spy him?",
+    "Mensah and Toney against a Utah defense that blitzes often and leaves its corners on islands.",
+    "Can Utah shake off almost four weeks without a game? Bye teams are 1-7 in the quarterfinals."
+   ],
    "qAdj": 0,
+   "line": 1.5,
+   "fav": "MIA",
+   "total": 60.5,
    "venue": {
     "name": "State Farm Stadium",
     "city": "Glendale, Ariz.",
@@ -147,14 +594,176 @@
     "lat": 33.5276,
     "lon": -112.2626
    },
-   "film": true,
+   "players": [
+    {
+     "name": "Devon Dampier",
+     "team": "UTAH",
+     "pos": "QB",
+     "note": "Heisman runner-up; 3,329 pass yds, 33 TD, 9 INT; 767 rush yds, 12 TD"
+    },
+    {
+     "name": "Darian Mensah",
+     "team": "MIA",
+     "pos": "QB",
+     "note": "Fourth in Heisman; 4,330 yds, 38 TD, 4 INT, 76.4%"
+    },
+    {
+     "name": "Malachi Toney",
+     "team": "MIA",
+     "pos": "WR",
+     "note": "101 catches, 1,269 yds, 13 TD; also a dangerous returner"
+    },
+    {
+     "name": "Braden Pegan",
+     "team": "UTAH",
+     "pos": "WR",
+     "note": "1,096 yds, 13 TD; 244 yds in the Big 12 title game"
+    },
+    {
+     "name": "Mark Fletcher Jr.",
+     "team": "MIA",
+     "pos": "RB",
+     "note": "744 yds, 16 TD; left the Texas Tech game early"
+    },
+    {
+     "name": "Wayshawn Parker",
+     "team": "UTAH",
+     "pos": "RB",
+     "note": "802 yds, 9 TD, 5.6 per carry; expected back to full health after a foot injury"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Mark Fletcher Jr.",
+     "team": "MIA",
+     "status": "Expected to play",
+     "note": "RB; left the Texas Tech game after the third quarter; Cristobal says he'll play"
+    },
+    {
+     "name": "Javian Mallory",
+     "team": "MIA",
+     "status": "Expected to play",
+     "note": "RB; carted off in overtime vs. Texas Tech; Cristobal called it 'bumps and bruises'"
+    },
+    {
+     "name": "OJ Frederique",
+     "team": "MIA",
+     "status": "Out",
+     "note": "CB; hurt on the second defensive play of the season, hasn't played since"
+    },
+    {
+     "name": "Wayshawn Parker",
+     "team": "UTAH",
+     "status": "Expected to play",
+     "note": "RB; expected to be fully healthy after a foot injury that began in November"
+    },
+    {
+     "name": "Jordan Campbell",
+     "team": "MIA",
+     "status": "Transfer portal",
+     "note": "Freshman LB entering the transfer portal"
+    },
+    {
+     "name": "Reece Parmenter",
+     "team": "UTAH",
+     "status": "Transfer portal",
+     "note": "Reserve OL; entering the portal"
+    },
+    {
+     "name": "Marcus Wimberly",
+     "team": "UTAH",
+     "status": "Transfer portal",
+     "note": "Reserve safety; entering the portal"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Mario Cristobal",
+     "team": "MIA",
+     "note": "Took Miami to last season's title game; says Dampier is 'a different-level player than anything we have seen.' DC Corey Hetherman has to contain him."
+    },
+    {
+     "name": "Morgan Scalley",
+     "team": "UTAH",
+     "note": "First season as head coach, AP coach of the year, 13-0; played in the Fiesta Bowl as a Utah senior. DC Colton Swan's defense blitzes often."
+    }
+   ],
+   "matchups": [
+    "Mensah (third nationally in QBR) vs. a Utah pass defense that ranks 107th but has 16 interceptions.",
+    "Utah's run game (200.8 yards a game, with Dampier and a healthy Parker) vs. Miami's run defense (80.3 allowed, second in FBS).",
+    "Miami's pass rush (2.71 sacks a game, five vs. Texas Tech) vs. Utah's line; Dampier was sacked seven times in the Big 12 title game.",
+    "Pegan vs. a Miami secondary that ranks 101st against the pass.",
+    "Toney vs. Utah's corners when Colton Swan sends extra rushers."
+   ],
+   "fantasy": [],
    "reading": [
+    {
+     "title": "Fiesta Bowl will likely come down to which team can slow the other team's stars",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/fiesta-bowl-will-likely-come-down-to-which-team-can-slow-the-other-teams-stars"
+    },
+    {
+     "title": "Here are the questions Utah must answer against Miami in the College Football Playoff",
+     "source": "The Salt Lake Tribune",
+     "url": "https://www.sltrib.com/sports/utah-utes/2026/12/22/how-utah-utes-match-up-against/"
+    },
+    {
+     "title": "'He's a different-level player than anything we have seen': What Miami coach Mario Cristobal said about Utah",
+     "source": "Deseret News",
+     "url": "https://deseret.com/sports/2026/12/22/what-miami-coach-mario-cristobal-said-about-utah-devon-dampier/"
+    },
+    {
+     "title": "Miami faced a slew of adversity on its way to CFP quarterfinals vs. Utah",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/miami-faced-a-slew-of-adversity-on-its-way-to-cfp-quarterfinals-vs-utah,752899"
+    },
+    {
+     "title": "No. 6 Miami (FL) and No. 2 Utah meet in the Fiesta Bowl",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/6-miami-fl-2-utah-meet-fiesta-bowl-139076271"
+    },
+    {
+     "title": "Utah, Miami carry competing 'U' traditions into Fiesta Bowl",
+     "source": "KUTV (AP)",
+     "url": "https://kutv.com/sports/utah-utes/utah-miami-carry-competing-u-traditions-into-fiesta-bowl"
+    },
+    {
+     "title": "Miami learns fate of RBs Mark Fletcher, Javian Mallory for Fiesta Bowl vs. Utah",
+     "source": "Newsweek",
+     "url": "https://newsweek.com/sports/ncaa/miami-learns-fate-of-rbs-mark-fletcher-javian-mallory-for-fiesta-bowl-vs-utah-12848943"
+    },
+    {
+     "title": "Utah looks to buck College Football Playoff bye-week trend against Miami in Fiesta Bowl",
+     "source": "FOX 13 Salt Lake City",
+     "url": "https://www.fox13now.com/sports/utah-utes/utah-looks-to-buck-college-football-playoff-bye-week-trend-against-miami-in-fiesta-bowl"
+    },
+    {
+     "title": "Defensive execution could decide Utah-Miami showdown in Fiesta Bowl",
+     "source": "KUTV (AP)",
+     "url": "https://kutv.com/sports/utah-utes/defensive-execution-could-decide-utah-miami-showdown-in-fiesta-bowl"
+    },
+    {
+     "title": "Morgan Scalley's Journey Comes Full-Circle With Utah in Fiesta Bowl",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/utah/football/morgan-scalleys-journey-comes-full-circle-with-utah-in-fiesta-bowl"
+    },
+    {
+     "title": "Utah Suffers 2 Transfer Portal Blows Just Before College Football Playoff Opener",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/utah-suffers-2-transfer-portal-blows-just-before-college-football-playoff-opener/"
+    },
+    {
+     "title": "Heisman Trophy 2026 voting results",
+     "source": "Bleacher Report",
+     "url": "https://bleacherreport.com/articles/25544491-heisman-trophy-2026-voting-results-stats-jeremiah-smith-devon-dampier-gio-lopez-top-10"
+    },
     {
      "title": "Miami outlasts Texas Tech in double overtime, advancing to face Utah in the Fiesta Bowl",
      "source": "The Salt Lake Tribune (AP)",
      "url": "https://www.sltrib.com/sports/2026/12/19/miami-outlasts-texas-tech-double/"
     }
-   ]
+   ],
+   "film": true
   },
   {
    "id": "c4-reliaquest",
@@ -162,14 +771,48 @@
    "home": "NEBRASKA",
    "kickoff": "2026-12-31T12:00:00-05:00",
    "tv": "ESPN",
-   "site": "",
+   "site": "Raymond James Stadium, Tampa, FL",
    "title": "ReliaQuest Bowl",
    "neutral": true,
-   "stakes": 22,
+   "stakes": 27,
    "draft": 0,
+   "stakesWhy": "A bowl game: No. 18 Florida (8-4) vs. Nebraska (7-5). Nothing playoff-related is on the line; Florida has won three straight.",
+   "headline": "Jon Sumrall's Florida, without its 1,000-yard back, against a Nebraska defense ranked 14th in scoring.",
+   "three": [
+    "Florida won its last three games in Jon Sumrall's first season; Nebraska beat Ohio State in November.",
+    "Florida running back Jadan Baugh (1,057 yards, 17 TD) won't play; Duke Clark starts.",
+    "Florida is expected to win by about 3."
+   ],
    "stories": [
     {
-     "t": "No. 19 Florida closes its season.",
+     "t": "Florida's Jadan Baugh (1,057 rushing yards, 17 TD) is not playing and is expected to enter the NFL Draft; Duke Clark starts at running back.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jadan Baugh",
+      "Duke Clark"
+     ]
+    },
+    {
+     "t": "Nebraska quarterback Anthony Colandrea (2,650 passing yards, 21 TD; 498 rushing yards) grew up about 26 miles from Raymond James Stadium and plans to return in 2027.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Anthony Colandrea"
+     ]
+    },
+    {
+     "t": "Nebraska's defense allows 17.3 points (14th) and 95.5 rushing yards (10th) a game; the Huskers beat No. 14 Ohio State in Lincoln in late November.",
      "pts": 5,
      "tags": [
       "stars"
@@ -178,27 +821,155 @@
      "players": []
     },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Nebraska receiver Jacory Barney Jr. (48 catches, 597 yards) plans to enter the transfer portal; whether he plays is unclear.",
+     "pts": 4,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Jacory Barney Jr."
+     ]
+    },
+    {
+     "t": "Florida edge Jayden Woods has 10 sacks; the Gators are top 20 nationally in sacks and tackles for loss.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "DL"
+     ],
+     "players": [
+      "Jayden Woods"
+     ]
+    },
+    {
+     "t": "Third bowl meeting between the programs and the first since 1995. Nebraska is in its third straight bowl.",
+     "pts": 3,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "No. 19 Florida closes its season.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Colandrea's scrambling against Florida's pass rush.",
+    "Florida's run game without Baugh.",
+    "Florida quarterback Aaron Philo (71.1% completions)."
    ],
    "qAdj": 0,
-   "line": 3.0,
+   "line": 3.5,
    "fav": "FLORIDA",
-   "total": 50,
-   "lineEst": true
+   "total": 46.5,
+   "venue": {
+    "name": "Raymond James Stadium",
+    "city": "Tampa, FL",
+    "roof": "open",
+    "lat": 27.9759,
+    "lon": -82.5033
+   },
+   "players": [
+    {
+     "name": "Anthony Colandrea",
+     "team": "NEBRASKA",
+     "pos": "QB",
+     "note": "2,650 pass yds, 21 TD, 8 INT; 498 rush yds, 6 TD."
+    },
+    {
+     "name": "Luke Lindenmeyer",
+     "team": "NEBRASKA",
+     "pos": "TE",
+     "note": "First-team All-Big Ten; school TE record 46 catches."
+    },
+    {
+     "name": "Jamal Rule",
+     "team": "NEBRASKA",
+     "pos": "RB",
+     "note": "Freshman; 811 rush yds, 6 TD."
+    },
+    {
+     "name": "Aaron Philo",
+     "team": "FLORIDA",
+     "pos": "QB",
+     "note": "1,854 pass yds, 9 TD, 5 INT, 71.1%; 320 rush yds."
+    },
+    {
+     "name": "Dallas Wilson",
+     "team": "FLORIDA",
+     "pos": "WR",
+     "note": "44 catches, 528 yds, 3 TD."
+    },
+    {
+     "name": "Jayden Woods",
+     "team": "FLORIDA",
+     "pos": "DL",
+     "note": "10 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Jadan Baugh",
+     "team": "FLORIDA",
+     "status": "Opt-out",
+     "note": "RB, expected to declare for NFL Draft."
+    },
+    {
+     "name": "Andrew Marshall",
+     "team": "NEBRASKA",
+     "status": "Out",
+     "note": "CB, season-ending injury in early November."
+    },
+    {
+     "name": "Jacory Barney Jr.",
+     "team": "NEBRASKA",
+     "status": "Questionable",
+     "note": "WR, entering transfer portal; bowl status unclear."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Jon Sumrall",
+     "team": "FLORIDA",
+     "note": "First season at Florida."
+    },
+    {
+     "name": "Matt Rhule",
+     "team": "NEBRASKA",
+     "note": "Third straight bowl; offensive coordinator Pryce Tracy in a consulting role."
+    }
+   ],
+   "matchups": [
+    "Florida's run game (167.6 yards a game) against Nebraska's No. 10 run defense.",
+    "Colandrea against a Florida pass defense allowing 222.2 yards a game."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Gators head coach Jon Sumrall weighs in on Jadan Baugh future",
+     "source": "Florida Gators On SI",
+     "url": "https://www.si.com/college/florida/football/gators-head-coach-jon-sumrall-weighs-in-on-jadan-baugh-future"
+    },
+    {
+     "title": "Huskers Set for ReliaQuest Bowl Against No. 18 Florida",
+     "source": "Huskers.com",
+     "url": "https://huskers.com/news/2026/12/21/huskers-set-for-reliaquest-bowl-against-no-18-florida"
+    },
+    {
+     "title": "Nebraska gets tough news about one of its top offensive playmakers",
+     "source": "Newsweek",
+     "url": "https://newsweek.com/sports/ncaa/nebraska-gets-tough-news-about-one-of-its-top-offensive-playmakers-12863777"
+    },
+    {
+     "title": "Nebraska football team arrives in Tampa ahead of ReliaQuest Bowl",
+     "source": "WOWT (Omaha)",
+     "url": "https://www.wowt.com/2026/12/27/nebraska-football-team-arrives-tampa-ahead-reliaquest-bowl/"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-sunbowl",
@@ -206,34 +977,208 @@
    "home": "UCLA",
    "kickoff": "2026-12-31T14:00:00-05:00",
    "tv": "CBS",
-   "site": "",
+   "site": "Sun Bowl Stadium, El Paso, TX",
    "title": "Sun Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 20,
    "draft": 0,
+   "stakesWhy": "A bowl game: No. 15 UCLA (10-3) vs. SMU (7-5). Nothing playoff-related is on the line; both teams lost their last three games.",
+   "headline": "UCLA, 10-0 before a three-game slide, against an SMU team that may be without quarterback Kevin Jennings.",
+   "three": [
+    "UCLA started 10-0 under first-year coach Bob Chesney, then lost three straight, including the Big Ten title game.",
+    "SMU quarterback Kevin Jennings (3,514 yards, 28 TD) is recovering from two ankle injuries and may not play.",
+    "UCLA is expected to win by about 4."
+   ],
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "SMU's Kevin Jennings (3,514 passing yards, 28 TD, 8 INT) hurt both ankles against Notre Dame. He's back at practice, but Rhett Lashlee says it will come down to what's best for him long-term.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Kevin Jennings"
+     ]
+    },
+    {
+     "t": "UCLA opened 10-0 and reached No. 4 in the CFP rankings, then lost to Michigan in triple overtime, to USC 45-10 and to Indiana in the Big Ten Championship.",
+     "pts": 6,
      "tags": [
       "drama"
      ],
      "pos": [],
      "players": []
+    },
+    {
+     "t": "Ty Dieffenbach took over when Nico Iamaleava tore his ACL against Oregon on Oct. 11; he has six interceptions and five lost fumbles in the last four games. Iamaleava says he'll return in 2027.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Ty Dieffenbach",
+      "Nico Iamaleava"
+     ]
+    },
+    {
+     "t": "SMU is losing players: tight end Theo Melin \u00d6hrstr\u00f6m is skipping the game, and running back Kendrick Raphael (954 yards, 10 TD) and center Joshua Bates have announced plans to transfer.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "TE",
+      "OL"
+     ],
+     "players": []
+    },
+    {
+     "t": "UCLA running back Wayne Knight (1,006 yards, 14 TD) was MVP of the Big Ten title game with 116 yards.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Wayne Knight"
+     ]
     }
    ],
-   "headline": "Sun Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Whether Jennings plays.",
+    "Dieffenbach's ball security.",
+    "UCLA's defense (18.1 points allowed) against SMU's passing game (303.7 yards a game)."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 4.5,
    "fav": "UCLA",
-   "total": 50,
-   "lineEst": true
+   "total": 48.5,
+   "venue": {
+    "name": "Sun Bowl Stadium",
+    "city": "El Paso, TX",
+    "roof": "open",
+    "lat": 31.7731,
+    "lon": -106.5083
+   },
+   "players": [
+    {
+     "name": "Kevin Jennings",
+     "team": "SMU",
+     "pos": "QB",
+     "note": "3,514 pass yds, 28 TD, 8 INT; questionable (ankles)."
+    },
+    {
+     "name": "Yamir Knight",
+     "team": "SMU",
+     "pos": "WR",
+     "note": "76 catches, 900 yds, 6 TD."
+    },
+    {
+     "name": "Wayne Knight",
+     "team": "UCLA",
+     "pos": "RB",
+     "note": "1,006 rush yds, 14 TD."
+    },
+    {
+     "name": "Ty Dieffenbach",
+     "team": "UCLA",
+     "pos": "QB",
+     "note": "1,771 pass yds, 10 TD, 8 INT."
+    },
+    {
+     "name": "Semaj Morgan",
+     "team": "UCLA",
+     "pos": "WR",
+     "note": "62 catches, 751 yds, 4 TD."
+    },
+    {
+     "name": "Scooter Jackson",
+     "team": "UCLA",
+     "pos": "DB",
+     "note": "5 INT, 10 passes defended."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Kevin Jennings",
+     "team": "SMU",
+     "status": "Questionable",
+     "note": "QB, both ankles."
+    },
+    {
+     "name": "Theo Melin \u00d6hrstr\u00f6m",
+     "team": "SMU",
+     "status": "Opt-out",
+     "note": "TE, Senior Bowl and NFL Draft."
+    },
+    {
+     "name": "Kendrick Raphael",
+     "team": "SMU",
+     "status": "Out",
+     "note": "RB, announced transfer plans."
+    },
+    {
+     "name": "Joshua Bates",
+     "team": "SMU",
+     "status": "Out",
+     "note": "C, announced transfer plans."
+    },
+    {
+     "name": "Nico Iamaleava",
+     "team": "UCLA",
+     "status": "Out",
+     "note": "QB, torn ACL Oct. 11; returning in 2027."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Bob Chesney",
+     "team": "UCLA",
+     "note": "First season; signed a six-year extension."
+    },
+    {
+     "name": "Rhett Lashlee",
+     "team": "SMU",
+     "note": "Fifth straight bowl for SMU."
+    }
+   ],
+   "matchups": [
+    "UCLA's run defense (107 yards allowed a game) against SMU without Raphael.",
+    "SMU's pass rush (Marques White, 8.5 sacks) against Dieffenbach."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "SMU Faces Sun Bowl Roster Shakeup With Kevin Jennings Uncertain",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain"
+    },
+    {
+     "title": "UCLA football to play in Sun Bowl after missing out on College Football Playoff",
+     "source": "Daily Bruin",
+     "url": "https://dailybruin.com/2026/12/06/ucla-football-to-play-in-sun-bowl-after-missing-out-on-college-football-playoff/"
+    },
+    {
+     "title": "QB Nico Iamaleava returning to UCLA for 2027 season",
+     "source": "ABC7 Los Angeles",
+     "url": "https://abc7.com/post/qb-nico-iamaleava-returning-ucla-2027-season/20190340/"
+    },
+    {
+     "title": "UCLA to Play in Old El Paso Sun Bowl: Quick Preview",
+     "source": "UCLA Bruins On SI",
+     "url": "https://www.si.com/college/ucla/bruins-play-el-paso-sun-bowl-quick-preview"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-lasvegasbo",
@@ -241,15 +1186,22 @@
    "home": "OLEMISS",
    "kickoff": "2026-12-31T15:45:00-05:00",
    "tv": "ESPN",
-   "site": "",
+   "site": "Allegiant Stadium, Las Vegas, NV",
    "title": "Las Vegas Bowl",
    "neutral": true,
-   "stakes": 40,
+   "stakes": 33,
    "draft": 0,
+   "stakesWhy": "A bowl game between two ranked teams: No. 12 USC (9-3), the first team left out of the playoff, and No. 21 Ole Miss (8-4). Nothing playoff-related is on the line.",
+   "headline": "USC, the first team left out of the playoff, against Ole Miss and Trinidad Chambliss in what could be a shootout.",
+   "three": [
+    "USC was the first team left out of the 12-team playoff after beating Ohio State and UCLA.",
+    "Las Vegas native Jayden Maiava faces Ole Miss's Trinidad Chambliss (34 total TDs) in a quarterback duel.",
+    "USC is expected to win by about 3."
+   ],
    "stories": [
     {
-     "t": "USC was the first team left out of the playoff.",
-     "pts": 10,
+     "t": "USC was the first team left out of the playoff despite beating then-No. 2 Ohio State 30-18 and then-No. 9 UCLA 45-10; Lincoln Riley says the Trojans will take the bowl seriously.",
+     "pts": 8,
      "tags": [
       "drama"
      ],
@@ -257,36 +1209,193 @@
      "players": []
     },
     {
-     "t": "Two ranked teams: No. 12 USC and No. 21 Ole Miss.",
-     "pts": 8,
+     "t": "Ole Miss quarterback Trinidad Chambliss, at Division II Ferris State two years ago, has 3,090 passing yards and 34 total touchdowns (second-most in a season in program history) and no interceptions in his last three games. This is his last game for Ole Miss.",
+     "pts": 7,
      "tags": [
       "stars"
      ],
-     "pos": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Trinidad Chambliss"
+     ]
+    },
+    {
+     "t": "USC's Jayden Maiava, a Las Vegas native and former UNLV starter, threw for 3,251 yards and 25 touchdowns; this is likely his last college game. Freshman Jonas Williams may get some snaps.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Jayden Maiava"
+     ]
+    },
+    {
+     "t": "USC will be without defensive tackle Jide Abasiri, cornerback Jontez Williams and tackle Elijah Paige (all preparing for the draft), plus receiver Zacharyus Williams (transfer portal), and will start backups at both cornerback spots.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "DL",
+      "CB",
+      "OL",
+      "WR"
+     ],
      "players": []
     },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Ole Miss coach Pete Golding is rebuilding his staff and replacing the general manager; starting running back Kewan Lacy is out for the season and the starting right tackle is headed to the portal.",
+     "pts": 4,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "Coach",
+      "RB"
+     ],
+     "players": []
+    },
+    {
+     "t": "First meeting between the programs. USC won this bowl two seasons ago, rallying from 17 down to beat Texas A&M 35-31.",
+     "pts": 3,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "USC, the first team left out of the playoff, against ranked Ole Miss.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Maiava and Chambliss trading big plays.",
+    "USC's backup cornerbacks against Deuce Alexander (854 yards).",
+    "How motivated USC is after missing the playoff."
    ],
    "qAdj": 0,
-   "line": 1.0,
+   "line": 2.5,
    "fav": "USC",
-   "total": 50,
-   "lineEst": true
+   "total": 57.5,
+   "venue": {
+    "name": "Allegiant Stadium",
+    "city": "Las Vegas, NV",
+    "roof": "dome",
+    "lat": 36.0909,
+    "lon": -115.1833
+   },
+   "players": [
+    {
+     "name": "Jayden Maiava",
+     "team": "USC",
+     "pos": "QB",
+     "note": "3,251 pass yds, 25 TD, 9 INT; Las Vegas native."
+    },
+    {
+     "name": "Trinidad Chambliss",
+     "team": "OLEMISS",
+     "pos": "QB",
+     "note": "3,090 pass yds, 26 TD, 9 INT; 8 rush TD."
+    },
+    {
+     "name": "Deuce Alexander",
+     "team": "OLEMISS",
+     "pos": "WR",
+     "note": "62 catches, 854 yds, 7 TD."
+    },
+    {
+     "name": "Trent Mosley",
+     "team": "USC",
+     "pos": "WR",
+     "note": "Freshman; 758 rec yds, 8 TD."
+    },
+    {
+     "name": "King Miller",
+     "team": "USC",
+     "pos": "RB",
+     "note": "846 rush yds, 6 TD."
+    },
+    {
+     "name": "Prophet Brown",
+     "team": "USC",
+     "pos": "DB",
+     "note": "4 INT."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Jide Abasiri",
+     "team": "USC",
+     "status": "Opt-out",
+     "note": "DT, NFL Draft."
+    },
+    {
+     "name": "Jontez Williams",
+     "team": "USC",
+     "status": "Opt-out",
+     "note": "CB, NFL Draft."
+    },
+    {
+     "name": "Elijah Paige",
+     "team": "USC",
+     "status": "Opt-out",
+     "note": "OT, NFL Draft."
+    },
+    {
+     "name": "Zacharyus Williams",
+     "team": "USC",
+     "status": "Out",
+     "note": "WR, transfer portal."
+    },
+    {
+     "name": "Kewan Lacy",
+     "team": "OLEMISS",
+     "status": "Out",
+     "note": "RB, season-ending injury."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lincoln Riley",
+     "team": "USC",
+     "note": "Says USC will take the bowl seriously after the playoff snub."
+    },
+    {
+     "name": "Pete Golding",
+     "team": "OLEMISS",
+     "note": "Finalizing his staff and coordinators for 2027."
+    }
+   ],
+   "matchups": [
+    "Ole Miss's passing game (14th) against USC's pass defense (99th) with backup cornerbacks.",
+    "USC's passing game (281.4 yards a game) against Ole Miss's defense (24.3 points allowed)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "What to Expect from USC Trojans and Ole Miss Rebels in Las Vegas Bowl",
+     "source": "USC Trojans On SI",
+     "url": "https://si.com/college/usc/football/usc-trojans-ole-miss-rebels-las-vegas-bowl-what-to-expect"
+    },
+    {
+     "title": "Ole Miss will close its 2026 season on New Year's Eve in Las Vegas",
+     "source": "WLOX",
+     "url": "https://www.wlox.com/2026/12/06/ole-miss-will-close-its-2026-season-new-years-eve-las-vegas/"
+    },
+    {
+     "title": "USC Will Have Opt-Outs in Las Vegas Bowl vs. Ole Miss",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/usc/football/usc-will-have-opt-outs-in-las-vegas-bowl-vs-ole-miss"
+    },
+    {
+     "title": "The Las Vegas Bowl Distractions",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/usc/football/the-las-vegas-bowl-distractions"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-texasbowl",
@@ -294,34 +1403,204 @@
    "home": "MISSOURI",
    "kickoff": "2026-12-31T19:30:00-05:00",
    "tv": "ESPN",
-   "site": "",
+   "site": "NRG Stadium, Houston, TX",
    "title": "Texas Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 14,
    "draft": 0,
+   "stakesWhy": "A bowl game: Missouri (7-5) vs. Baylor (6-6). Nothing playoff-related is on the line.",
+   "headline": "Backup quarterbacks and new play-callers on both sides: Missouri without Austin Simmons, Baylor without DJ Lagway.",
+   "three": [
+    "Missouri's Austin Simmons declared for the draft, so Matt Zollers starts.",
+    "Baylor's DJ Lagway is in the transfer portal; Nate Bennett likely starts under new coach Jeff Traylor.",
+    "Missouri is expected to win by about 3."
+   ],
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Missouri starter Austin Simmons (3,078 yards, 28 TD, 6 INT), a projected first-round pick, declared for the draft. Matt Zollers (96 yards this season) starts; he started the 2025 Gator Bowl.",
+     "pts": 5,
      "tags": [
       "drama"
      ],
-     "pos": [],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Matt Zollers"
+     ]
+    },
+    {
+     "t": "Baylor quarterback DJ Lagway is in the transfer portal; Nate Bennett (581 yards, 6 TD, 2 INT) likely starts.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Nate Bennett"
+     ]
+    },
+    {
+     "t": "Both staffs are in flux. Missouri OC Chip Lindsey left to coach Louisiana-Monroe, so Garrett Riley calls plays; DC Corey Batoon calls the defense before leaving for Stanford, with Mark Stoops taking over. Baylor fired Dave Aranda in October and hired Jeff Traylor; director of football strategy Chase Holbrook calls plays after OC Jake Spavital left for Arkansas.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
      "players": []
+    },
+    {
+     "t": "Missouri running back Jamal Roberts has 1,212 yards and 9 TD; receiver Cayden Lee has 1,070 yards.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB",
+      "WR"
+     ],
+     "players": [
+      "Jamal Roberts",
+      "Cayden Lee"
+     ]
+    },
+    {
+     "t": "Baylor's Gavin Freeman (90 catches, 991 yards) is nine yards from his first 1,000-yard season.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR"
+     ],
+     "players": [
+      "Gavin Freeman"
+     ]
     }
    ],
-   "headline": "Texas Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Zollers against Baylor's pass rush (44 sacks).",
+    "Gavin Freeman chasing 1,000 yards against Missouri's pass defense (120th).",
+    "Jamal Roberts carrying the Missouri offense."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 3.5,
    "fav": "MISSOURI",
-   "total": 50,
-   "lineEst": true
+   "total": 47.5,
+   "venue": {
+    "name": "NRG Stadium",
+    "city": "Houston, TX",
+    "roof": "retractable",
+    "lat": 29.6847,
+    "lon": -95.4107
+   },
+   "players": [
+    {
+     "name": "Jamal Roberts",
+     "team": "MISSOURI",
+     "pos": "RB",
+     "note": "1,212 rush yds, 9 TD."
+    },
+    {
+     "name": "Cayden Lee",
+     "team": "MISSOURI",
+     "pos": "WR",
+     "note": "80 catches, 1,070 yds, 5 TD."
+    },
+    {
+     "name": "Matt Zollers",
+     "team": "MISSOURI",
+     "pos": "QB",
+     "note": "Starter with Simmons gone; 9-of-18, 96 yds this season."
+    },
+    {
+     "name": "Gavin Freeman",
+     "team": "BAYLOR",
+     "pos": "WR",
+     "note": "90 catches, 991 yds, 3 TD."
+    },
+    {
+     "name": "Nate Bennett",
+     "team": "BAYLOR",
+     "pos": "QB",
+     "note": "581 pass yds, 6 TD, 2 INT, 75.8%."
+    },
+    {
+     "name": "Daeden Hopkins",
+     "team": "MISSOURI",
+     "pos": "DL",
+     "note": "9 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Austin Simmons",
+     "team": "MISSOURI",
+     "status": "Opt-out",
+     "note": "QB, declared for 2027 NFL Draft."
+    },
+    {
+     "name": "DJ Lagway",
+     "team": "BAYLOR",
+     "status": "Out",
+     "note": "QB, transfer portal."
+    },
+    {
+     "name": "Garrick Ponder",
+     "team": "BAYLOR",
+     "status": "Out",
+     "note": "Edge, leaving via transfer portal (per SI)."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Eli Drinkwitz",
+     "team": "MISSOURI",
+     "note": "QB coach Garrett Riley calls plays after OC Chip Lindsey left for Louisiana-Monroe."
+    },
+    {
+     "name": "Jeff Traylor",
+     "team": "BAYLOR",
+     "note": "Hired from UTSA after Dave Aranda was fired in October."
+    },
+    {
+     "name": "Corey Batoon",
+     "team": "MISSOURI",
+     "note": "DC, calls this game before leaving for Stanford; Mark Stoops replaces him."
+    }
+   ],
+   "matchups": [
+    "Baylor's passing game (263.4 yards a game) against Missouri's 120th-ranked pass defense.",
+    "Missouri's offensive line (10 sacks allowed) against Baylor's 44 sacks."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Missouri QB Zollers to start against Baylor in Texas Bowl",
+     "source": "Jefferson City News Tribune",
+     "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/"
+    },
+    {
+     "title": "Baylor Players Who Could Be Postseason Difference-Makers",
+     "source": "Baylor Bears On SI",
+     "url": "https://www.si.com/college/baylor/football/baylor-football-players-who-could-be-postseason-difference-makers-bowl-game"
+    },
+    {
+     "title": "Eli Drinkwitz names Texas Bowl play-caller after departure of Mizzou OC Chip Lindsey",
+     "source": "Saturday Down South",
+     "url": "https://www.saturdaydownsouth.com/news/college-football/eli-drinkwitz-names-texas-bowl-play-caller-after-departure-of-mizzou-oc-chip-lindsey/"
+    },
+    {
+     "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
+     "source": "ABC7 News (ESPN)",
+     "url": "https://abc7news.com/post/sources-mark-stoops-take-missouri-dc-batoon-leaves-stanford/20200162/"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-cotton",
@@ -334,32 +1613,120 @@
    "neutral": true,
    "stakes": 90,
    "draft": 0,
+   "stakesWhy": "A playoff quarterfinal: win and you're in the semifinals against Utah or Miami. Notre Dame (11-1) is the No. 3 seed; Iowa (11-2) is in its first quarterfinal.",
+   "headline": "The two stingiest defenses left: Notre Dame, rested for 34 days, against Iowa, fresh off a one-point stunner at Tennessee.",
+   "three": [
+    "Notre Dame (11-1) hasn't played since Nov. 28; Iowa (11-2) just won 25-24 at Tennessee.",
+    "Iowa allows the fewest points in the country, and Notre Dame allows the fewest yards. Expect a grind.",
+    "Notre Dame is expected to win by about 10 in a low-scoring game."
+   ],
    "stories": [
     {
-     "t": "Notre Dame enters as the No. 3 seed after a long layoff, which can cut both ways.",
-     "pts": 8,
+     "t": "Defense, defense, defense: Iowa allows 12.7 points a game (first in FBS) and Notre Dame 13.2 (third), and the Irish give up the fewest yards in the country (256.6 a game).",
+     "pts": 12,
      "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Defense"
+     ],
+     "players": [
+      "Cam Buffington"
+     ]
+    },
+    {
+     "t": "Kirk Ferentz, 71 and the winningest coach in Big Ten history, takes Iowa to its first Cotton Bowl and first playoff quarterfinal. Iowa has won six straight, including the 25-24 win at Tennessee, its biggest win since its 1960 national title according to SI.",
+     "pts": 10,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kirk Ferentz"
+     ]
+    },
+    {
+     "t": "The rust question: Notre Dame last played Nov. 28, 34 days before kickoff, and teams coming off a first-round bye are 1-7. CJ Carr says the rest helped, and the Irish get starters Drayk Bowen (LB) and DJ McKinney (CB) back.",
+     "pts": 9,
+     "tags": [
+      "drama",
       "race"
+     ],
+     "pos": [],
+     "players": [
+      "CJ Carr",
+      "Drayk Bowen",
+      "DJ McKinney"
+     ]
+    },
+    {
+     "t": "CJ Carr finished sixth in the Heisman voting: 2,966 yards, 27 TDs, 4 interceptions. Notre Dame scores 39.3 points a game and leads FBS in turnover margin (+18).",
+     "pts": 9,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "CJ Carr"
+     ]
+    },
+    {
+     "t": "Hank Brown waited his turn: an Auburn transfer and last year's backup, he won the job in Week 4 with a last-play TD pass to win at Michigan. During the six-game win streak he has thrown 6 TDs and run for 7.",
+     "pts": 7,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Hank Brown"
+     ]
+    },
+    {
+     "t": "A rematch 58 years in the making: Notre Dame leads the series 13-8-3, and the last meeting was a 51-28 Irish win in 1968. Notre Dame lost the 2024 title game to Ohio State and was left out of last year's playoff.",
+     "pts": 6,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     },
     {
-     "t": "Iowa (12-2) arrives after a 25-24 upset at Tennessee, won on Hank Brown's fumble recovery in the end zone.",
-     "pts": 8,
+     "t": "Iowa wins on special teams: at Tennessee it recovered a muffed punt, blocked a field goal and got a 5-yard fourth-down pooch punt from its quarterback. It averages 35.1 yards per kickoff return.",
+     "pts": 6,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Hank Brown"
+     ]
+    },
+    {
+     "t": "Notre Dame is without linebacker Madden Faraimo, tight end Ty Washington, two offensive linemen and safety Luke Talich. Iowa cornerback Deshaun Lee (3 interceptions) was helped off at Tennessee after an interception.",
+     "pts": 5,
      "tags": [
       "drama"
      ],
      "pos": [],
      "players": [
-      "Hank Brown"
+      "Madden Faraimo",
+      "Deshaun Lee"
      ]
     }
    ],
-   "headline": "Notre Dame opens its playoff run against Iowa, which just won a one-point thriller at Tennessee.",
-   "stakesWhy": "Win and you're in the semifinals.",
-   "watch": [],
+   "watch": [
+    "The first quarter: does a month off show up in Notre Dame's timing?",
+    "Iowa's run defense (third in FBS) against Notre Dame's ground game (5.2 yards a carry).",
+    "Field position and special teams: Iowa's best path to an upset."
+   ],
    "qAdj": 0,
+   "line": 10,
+   "fav": "ND",
+   "total": 43.5,
    "venue": {
     "name": "AT&T Stadium",
     "city": "Arlington, Texas",
@@ -367,6 +1734,199 @@
     "lat": 32.7473,
     "lon": -97.0945
    },
+   "players": [
+    {
+     "name": "CJ Carr",
+     "team": "ND",
+     "pos": "QB",
+     "note": "2,966 yds, 27 TD, 4 INT, 67.5%; sixth in Heisman"
+    },
+    {
+     "name": "Jordan Faison",
+     "team": "ND",
+     "pos": "WR",
+     "note": "62 catches, 836 yds, 8 TD"
+    },
+    {
+     "name": "Nolan James Jr.",
+     "team": "ND",
+     "pos": "RB",
+     "note": "787 rush yds, 12 TD"
+    },
+    {
+     "name": "Hank Brown",
+     "team": "IOWA",
+     "pos": "QB",
+     "note": "1,992 yds, 12 TD, 5 INT; 7 rush TDs in the win streak"
+    },
+    {
+     "name": "L.J. Phillips Jr.",
+     "team": "IOWA",
+     "pos": "RB",
+     "note": "705 rush yds; 109 yds at Tennessee"
+    },
+    {
+     "name": "Cam Buffington",
+     "team": "IOWA",
+     "pos": "LB",
+     "note": "109 tackles, 9.5 TFL"
+    },
+    {
+     "name": "Kade Pieper",
+     "team": "IOWA",
+     "pos": "OL",
+     "note": "Big Ten offensive lineman of the year"
+    },
+    {
+     "name": "Tony Diaz",
+     "team": "IOWA",
+     "pos": "WR",
+     "note": "50 catches, 696 yds, 4 TD"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Drayk Bowen",
+     "team": "ND",
+     "status": "Available",
+     "note": "LB; back after a right ankle injury Oct. 31"
+    },
+    {
+     "name": "DJ McKinney",
+     "team": "ND",
+     "status": "Available",
+     "note": "CB; back after missing the last five regular-season games (ankle)"
+    },
+    {
+     "name": "Jaden Greathouse",
+     "team": "ND",
+     "status": "Available",
+     "note": "WR; back atop the depth chart after missing the Syracuse game"
+    },
+    {
+     "name": "Madden Faraimo",
+     "team": "ND",
+     "status": "Out",
+     "note": "LB; left shoulder"
+    },
+    {
+     "name": "Ty Washington",
+     "team": "ND",
+     "status": "Out",
+     "note": "TE; left knee"
+    },
+    {
+     "name": "Cam Herron",
+     "team": "ND",
+     "status": "Out",
+     "note": "OL; right shoulder"
+    },
+    {
+     "name": "Owen Strebig",
+     "team": "ND",
+     "status": "Out",
+     "note": "OL; left knee"
+    },
+    {
+     "name": "Luke Talich",
+     "team": "ND",
+     "status": "Out",
+     "note": "S; torn Achilles Nov. 21"
+    },
+    {
+     "name": "Deshaun Lee",
+     "team": "IOWA",
+     "status": "Uncertain",
+     "note": "CB; helped off at Tennessee; no update found"
+    },
+    {
+     "name": "Kamari Moulton",
+     "team": "IOWA",
+     "status": "Out",
+     "note": "RB; had surgery"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kirk Ferentz",
+     "team": "IOWA",
+     "note": "71, Iowa's longest-tenured coach and the Big Ten's all-time wins leader; first time facing Freeman. OC Tim Lester."
+    },
+    {
+     "name": "Marcus Freeman",
+     "team": "ND",
+     "note": "Took Notre Dame to the 2024 title game; OC Mike Denbrock, DC Chris Ash, special teams coordinator Marty Biagi."
+    }
+   ],
+   "matchups": [
+    "Notre Dame's run game (186.3 yards a game) vs. Iowa's run defense (86.4 allowed, third in FBS).",
+    "Iowa's passing game (107th in FBS) vs. a Notre Dame pass defense that ranks fifth.",
+    "Carr and Faison vs. an Iowa secondary that may be without Deshaun Lee.",
+    "Iowa's return game (35.1 yards per kickoff return) vs. Marty Biagi's coverage units."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "No. 3 Notre Dame hoping to buck the first-round bye trend against No. 11 Iowa following long layoff",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/no-3-notre-dame-hoping-to-buck-the-firstround-bye-trend-against-no-11-iowa-following-long-layoff"
+    },
+    {
+     "title": "Hank Brown had to wait to start. Now Iowa is headed to the Cotton Bowl for a CFP showdown with Irish",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/hank-brown-wait-start-now-iowa-headed-cotton-139167265"
+    },
+    {
+     "title": "A 1968 rematch and Iowa's first Cotton Bowl: Notre Dame awaits in the CFP quarterfinal",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/a-1968-rematch-and-iowas-first-cotton-bowl-notre-dame-awaits-in-the-cfp-quarterfinal,751289"
+    },
+    {
+     "title": "Notre Dame gets defensive starters Bowen, McKinney back for CFP vs. Iowa",
+     "source": "ABC7 Chicago",
+     "url": "https://abc7chicago.com/post/notre-dame-gets-defensive-starters-bowen-mckinney-back-cfp-iowa/20185458/"
+    },
+    {
+     "title": "Notre Dame Gets Healthy, Unveils Updated Depth Chart for Iowa",
+     "source": "Notre Dame On SI",
+     "url": "https://www.si.com/college/notredame/football/notre-dame-healthy-updated-depth-chart-iowa"
+    },
+    {
+     "title": "Kirk Ferentz Makes Honest Admission About Notre Dame Ahead of CFP",
+     "source": "Notre Dame On SI",
+     "url": "https://www.si.com/college/notredame/football/kirk-ferentz-honest-admission-notre-dame-cfp"
+    },
+    {
+     "title": "Notre Dame's Coordinators And Team Leaders Are Gearing Up For Their Showdown In The Cotton Bowl",
+     "source": "Irish Breakdown (Roundtable)",
+     "url": "https://roundtable.io/sports/ncaa/notre-dame/football/notre-dames-coordinators-and-team-leaders-are-gearing-up-for-their-showdown-in-the-cotton-bowl"
+    },
+    {
+     "title": "Notre Dame's CJ Carr Addresses Cotton Bowl Concern",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/notre-dame-fighting-irish/notre-dames-cj-carr-addresses-cotton-bowl-concern/"
+    },
+    {
+     "title": "No. 3 Notre Dame and No. 11 Iowa match up in the Cotton Bowl",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/no-3-notre-dame-and-no-11-iowa-match-up-in-the-cotton-bowl,751295"
+    },
+    {
+     "title": "Notre Dame vs. Iowa Cotton Bowl preview: Breaking down the Hawkeyes' biggest strengths and weaknesses",
+     "source": "A to Z Sports",
+     "url": "https://atozsports.com/college-football/notre-dame-fighting-irish-news/notre-dame-football-vs-iowa-hawkeyes-cotton-bowl-preview-marcus-freeman-cj-carr/"
+    },
+    {
+     "title": "Notre Dame linebacker ruled out for Cotton Bowl",
+     "source": "EssentiallySports",
+     "url": "https://www.essentiallysports.com/ncaa-college-football-news-notre-dame-athlete-who-never-missed-a-game-for-marcus-freeman-ruled-out-for-cotton-bowl/"
+    },
+    {
+     "title": "Iowa edges Tennessee: Hawkeyes prevail in thriller to set up Cotton Bowl showdown with Notre Dame",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-live-updates-college-football-playoff-score-results-2026/live/"
+    }
+   ],
    "film": true
   },
   {
@@ -378,12 +1938,33 @@
    "site": "Mercedes-Benz Stadium, Atlanta",
    "title": "CFP Quarterfinal: Peach Bowl",
    "neutral": true,
-   "stakes": 93,
+   "stakes": 92,
    "draft": 0,
+   "stakesWhy": "A playoff quarterfinal: win and you're in the semifinals against Texas or Wake Forest. Georgia (12-1) is the No. 1 seed; BYU (11-2) is in its first playoff.",
+   "headline": "Top-seeded Georgia in its own backyard against BYU, fresh off knocking out the defending national champion.",
+   "three": [
+    "No. 1 Georgia (12-1), the SEC champion, plays BYU (11-2) in Atlanta, practically a home game.",
+    "BYU just beat defending champion Indiana; Kalani Sitake calls Georgia the toughest opponent in school history.",
+    "Georgia is expected to win by about 17."
+   ],
    "stories": [
     {
-     "t": "Top-seeded Georgia, the SEC champion, plays in Atlanta, practically a home game.",
-     "pts": 10,
+     "t": "BYU's first playoff run: the Cougars beat defending champion Indiana 31-21 for the school's first playoff win. Kalani Sitake called this the toughest matchup in BYU history.",
+     "pts": 12,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kalani Sitake",
+      "Bear Bachmeier"
+     ]
+    },
+    {
+     "t": "Georgia has outscored opponents by about 32 points a game. It is second in the country in scoring (42.2) and second in points allowed (13.1), and its only loss was 27-24 to Auburn in October. It beat Texas 34-17 for the SEC title.",
+     "pts": 12,
      "tags": [
       "stars"
      ],
@@ -394,21 +1975,89 @@
      ]
     },
     {
-     "t": "BYU (11-2) arrives after knocking out defending champion Indiana 31-21 for the first playoff win in school history.",
+     "t": "Similar quarterbacks: Georgia's Gunner Stockton, the SEC offensive player of the year and fifth in the Heisman voting, completes 73.5% with 27 TDs and 4 interceptions. BYU's Bear Bachmeier has 17 TD passes and 13 rushing TDs. They met as counselors at the Manning Passing Academy.",
      "pts": 10,
      "tags": [
-      "history"
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Gunner Stockton",
+      "Bear Bachmeier"
+     ]
+    },
+    {
+     "t": "Georgia has been off 27 days (BYU 14), and teams coming off a bye are 1-7 in the quarterfinals. Last season Georgia lost its quarterfinal to Ole Miss in the Sugar Bowl. Kirby Smart says he changed the prep but won't say how.",
+     "pts": 9,
+     "tags": [
+      "drama",
+      "race"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kirby Smart"
+     ]
+    },
+    {
+     "t": "Georgia questions: running back Nate Frazier is questionable with a high ankle sprain after missing three games, and starting safety Rasean Dinkins (60 tackles, third on the team) was arrested for speeding on Christmas and released on bond.",
+     "pts": 7,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB",
+      "S"
+     ],
+     "players": [
+      "Nate Frazier",
+      "Rasean Dinkins"
+     ]
+    },
+    {
+     "t": "BYU is banged up: right tackle Bott Mulitalo will likely miss the game, tight end Roger Saleapaga may too, and defensive tackle Bodie Schoonover is day-to-day. Top receiver Legend Glasker (902 yards) didn't finish the Indiana game.",
+     "pts": 7,
+     "tags": [
+      "drama"
      ],
      "pos": [],
      "players": [
-      "Bear Bachmeier"
+      "Legend Glasker",
+      "Bodie Schoonover"
+     ]
+    },
+    {
+     "t": "Both offenses keep drives alive: Georgia converts 53.1% of third downs and BYU 52.7%, both in the national top 10.",
+     "pts": 5,
+     "tags": [],
+     "pos": [],
+     "players": []
+    },
+    {
+     "t": "Coaching friends: Sitake calls Kirby Smart a good friend, and Smart says there isn't 'a better human being or professional in our business.'",
+     "pts": 4,
+     "tags": [],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Kirby Smart",
+      "Kalani Sitake"
      ]
     }
    ],
-   "headline": "The No. 1 seed in its own backyard against BYU, fresh off eliminating the defending national champion.",
-   "stakesWhy": "Win and you're in the semifinals.",
-   "watch": [],
+   "watch": [
+    "Bachmeier's running (569 yards, 13 TDs) against Georgia's run defense, seventh in FBS.",
+    "Is Nate Frazier back, and does Rasean Dinkins play?",
+    "Can BYU's patched-up right side of the line hold Georgia's front?"
+   ],
    "qAdj": 0,
+   "line": 17,
+   "fav": "UGA",
+   "total": 49.5,
    "venue": {
     "name": "Mercedes-Benz Stadium",
     "city": "Atlanta",
@@ -416,6 +2065,175 @@
     "lat": 33.7554,
     "lon": -84.4008
    },
+   "players": [
+    {
+     "name": "Gunner Stockton",
+     "team": "UGA",
+     "pos": "QB",
+     "note": "2,878 yds, 27 TD, 4 INT, 73.5%; 5 rush TD; SEC offensive player of the year"
+    },
+    {
+     "name": "Bear Bachmeier",
+     "team": "BYU",
+     "pos": "QB",
+     "note": "2,631 pass yds, 17 TD; 569 rush yds, 13 TD"
+    },
+    {
+     "name": "Talyn Taylor",
+     "team": "UGA",
+     "pos": "WR",
+     "note": "39 catches, 671 yds, 7 TD"
+    },
+    {
+     "name": "Dwight Phillips Jr.",
+     "team": "UGA",
+     "pos": "RB",
+     "note": "692 rush yds, 3 TD"
+    },
+    {
+     "name": "Nate Frazier",
+     "team": "UGA",
+     "pos": "RB",
+     "note": "Questionable; high ankle sprain"
+    },
+    {
+     "name": "Legend Glasker",
+     "team": "BYU",
+     "pos": "WR",
+     "note": "57 catches, 902 yds, 7 TD"
+    },
+    {
+     "name": "LJ Martin",
+     "team": "BYU",
+     "pos": "RB",
+     "note": "698 rush yds, 6 TD"
+    },
+    {
+     "name": "Rasean Dinkins",
+     "team": "UGA",
+     "pos": "S",
+     "note": "60 tackles, 2 sacks, 3 forced fumbles"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Nate Frazier",
+     "team": "UGA",
+     "status": "Questionable",
+     "note": "RB; high ankle sprain, missed three games; Smart says he's 'doing great'"
+    },
+    {
+     "name": "Rasean Dinkins",
+     "team": "UGA",
+     "status": "Uncertain",
+     "note": "Starting safety; arrested for speeding Dec. 25, released on bond; availability not announced"
+    },
+    {
+     "name": "Bott Mulitalo",
+     "team": "BYU",
+     "status": "Likely out",
+     "note": "Starting right tackle; hurt vs. Indiana"
+    },
+    {
+     "name": "Roger Saleapaga",
+     "team": "BYU",
+     "status": "Doubtful",
+     "note": "Co-starting tight end; didn't play vs. Indiana"
+    },
+    {
+     "name": "Bodie Schoonover",
+     "team": "BYU",
+     "status": "Day-to-day",
+     "note": "DT; leg injury in the regular-season finale, practicing lightly"
+    },
+    {
+     "name": "Legend Glasker",
+     "team": "BYU",
+     "status": "Expected to play",
+     "note": "WR; didn't finish the Indiana game, injury believed less serious"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Kirby Smart",
+     "team": "UGA",
+     "note": "Changed Georgia's bye-week prep after last year's quarterfinal loss but won't share details."
+    },
+    {
+     "name": "Kalani Sitake",
+     "team": "BYU",
+     "note": "Led BYU to its first playoff win; calls this the program's toughest matchup ever."
+    },
+    {
+     "name": "Kelly Poppinga",
+     "team": "BYU",
+     "note": "Defensive coordinator; says Stockton 'got hosed' by not being a Heisman finalist."
+    }
+   ],
+   "matchups": [
+    "Georgia's run game (202.5 yards a game) vs. BYU's front, possibly without DT Bodie Schoonover.",
+    "Bachmeier's legs vs. Georgia's defense (93.9 rushing yards allowed, seventh).",
+    "Georgia's pass rush vs. a BYU line likely missing right tackle Bott Mulitalo.",
+    "Stockton's efficiency (7.21 yards per play for the offense, third in FBS) vs. a BYU defense that leads the Big 12 in scoring defense."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Georgia's Stockton and BYU's Bachmeier bring similar rugged, cerebral games to the Peach Bowl",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/georgias-stockton-and-byus-bachmeier-bring-similar-rugged-cerebral-games-to-the-peach-bowl"
+    },
+    {
+     "title": "'No. 1 team for a reason': BYU turns attention to Georgia, the most formidable opponent Cougars have ever faced",
+     "source": "Deseret News",
+     "url": "https://deseret.com/sports/2026/12/21/byu-football-kalani-sitake-news-conference-presser-georgia-peach-bowl-cfp/"
+    },
+    {
+     "title": "Can BYU defense keep powerful Georgia offense and QB Gunner Stockton in check?",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/24/byu-football-cougars-bulldogs-gunner-stockton-kelly-poppinga-injuries/"
+    },
+    {
+     "title": "Bear Bachmeier is BYU's tough-as-nails quarterback. He's also a big milkshake guy.",
+     "source": "The Salt Lake Tribune",
+     "url": "https://www.sltrib.com/sports/byu-cougars/2026/12/26/who-is-byu-quarterback-bear/"
+    },
+    {
+     "title": "Inside The Numbers: What Georgia Football Needs to Know About BYU Cougars",
+     "source": "Georgia Bulldogs On SI",
+     "url": "https://si.com/college/georgia/football/inside-the-numbers-what-georgia-football-needs-to-know-about-byu-cougars-01maabynckex"
+    },
+    {
+     "title": "No. 1 Georgia and No. 10 BYU meet in the Peach Bowl",
+     "source": "ABC News (AP)",
+     "url": "https://abcnews.com/Sports/wireStory/1-georgia-10-byu-meet-peach-bowl-139061670"
+    },
+    {
+     "title": "Georgia safety Rasean Dinkins arrested on speeding charges ahead of Peach Bowl",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/georgia-safety-rasean-dinkins-arrested-on-speeding-charges-ahead-of-peach-bowl"
+    },
+    {
+     "title": "Kirby Smart has made changes to Georgia's Peach Bowl prep, but he's not sharing them",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/kirby-smart-has-made-changes-to-georgias-peach-bowl-prep-but-hes-not-sharing-them"
+    },
+    {
+     "title": "Georgia Facing Major Question Mark Ahead of CFP Game Against BYU",
+     "source": "Heavy",
+     "url": "https://heavy.com/sports/college-football/georgia-bulldogs/georgia-facing-major-question-mark-ahead-of-cfp-game-against-byu/"
+    },
+    {
+     "title": "BYU injury update: Bodie Schoonover's status revealed ahead of Peach Bowl showdown",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/byu/football/byu-injury-update-bodie-schoonover-s-status-revealed-ahead-of-peach-bowl-showdown"
+    },
+    {
+     "title": "BYU defeats Indiana 31-21 in College Football Playoff opener",
+     "source": "Deseret News",
+     "url": "https://www.deseret.com/sports/2026/12/18/byu-defeats-indiana-college-football-playoff-3-takeaways/"
+    }
+   ],
    "film": true
   },
   {
@@ -427,37 +2245,42 @@
    "site": "Rose Bowl, Pasadena, Calif.",
    "title": "CFP Quarterfinal: Rose Bowl",
    "neutral": true,
-   "stakes": 91,
+   "stakes": 93,
    "draft": 0,
+   "stakesWhy": "A playoff quarterfinal: win and you're in the semifinals (Orange Bowl) against Georgia or BYU. Wake Forest (12-1) is the No. 4 seed in its first playoff; Texas (11-3) is the No. 5 seed.",
+   "headline": "Cinderella Wake Forest plays its first Rose Bowl without the coach who built it, against Arch Manning and Texas.",
+   "three": [
+    "Wake Forest (12-1), the ACC champion and the nation's top scoring team, plays without coach Jake Dickert, who left for Michigan.",
+    "Heisman third-place finisher Gio Lopez faces Arch Manning and a Texas defense led by Nagurski winner Colin Simmons.",
+    "Texas is expected to win by about 3 or 4."
+   ],
    "stories": [
     {
-     "t": "Wake Forest, a 40-to-1 shot to even make the playoff before the season, is in its first CFP.",
-     "pts": 12,
+     "t": "Wake Forest's coach is gone: Jake Dickert took the Michigan job after the ACC title game, and athletic director John Currie decided he would not coach the playoff. Assistant head coach Justin Kramer is the interim coach, and Matt Entz (from Fresno State) is the new permanent coach. No players opted out to follow Dickert.",
+     "pts": 13,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": [
+      "Jake Dickert",
+      "Justin Kramer"
+     ]
+    },
+    {
+     "t": "Picked 13th in the ACC preseason, Wake Forest has won 10 straight (eight by 21 or more), beat Miami 34-31 for the ACC title, and is having the best season in school history. It's the Deacons' first playoff and first Rose Bowl.",
+     "pts": 11,
      "tags": [
       "history"
      ],
      "pos": [],
-     "players": [
-      "Gio Lopez",
-      "Jake Dickert"
-     ]
+     "players": []
     },
     {
-     "t": "Wake QB Gio Lopez finished third in the Heisman voting, the school's first finalist.",
-     "pts": 10,
-     "tags": [
-      "stars"
-     ],
-     "pos": [
-      "QB"
-     ],
-     "players": [
-      "Gio Lopez"
-     ]
-    },
-    {
-     "t": "Texas (11-3) arrives after a 44-18 rout of Boise State in which Arch Manning threw three touchdown passes to Ryan Wingo.",
-     "pts": 10,
+     "t": "Gio Lopez finished third in the Heisman voting after transferring from North Carolina: 3,123 yards, 25 TDs, only 2 interceptions. His top target, Carlos Hernandez, has 1,347 yards.",
+     "pts": 11,
      "tags": [
       "stars"
      ],
@@ -466,15 +2289,86 @@
       "WR"
      ],
      "players": [
+      "Gio Lopez",
+      "Carlos Hernandez"
+     ]
+    },
+    {
+     "t": "Ryan Wingo caught three TD passes from Arch Manning against Boise State, tying the CFP record. He wore a walking boot afterward, which Texas called a precaution, and is playing through wear and tear.",
+     "pts": 9,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "WR",
+      "QB"
+     ],
+     "players": [
+      "Ryan Wingo",
+      "Arch Manning"
+     ]
+    },
+    {
+     "t": "Strength vs. strength: Wake leads FBS at 42.6 points a game (47.6 since Oct. 1) and converts a national-best 60.2% of third downs since then. Texas allows 17.1 points and ranks 10th against the run; Colin Simmons won the Nagurski Trophy with 10.5 sacks.",
+     "pts": 9,
+     "tags": [
+      "points",
+      "stars"
+     ],
+     "pos": [
+      "EDGE"
+     ],
+     "players": [
+      "Colin Simmons"
+     ]
+    },
+    {
+     "t": "Texas returns to the scene of its last national title: the 41-38 win over USC in the 2006 Rose Bowl, when Steve Sarkisian was on USC's sideline. Manning is 21-6 the last two seasons and hasn't said whether he'll be back.",
+     "pts": 6,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
       "Arch Manning",
-      "Ryan Wingo"
+      "Steve Sarkisian"
+     ]
+    },
+    {
+     "t": "Wake Forest ranks 135th in FBS in penalty yards (76.3 a game). Manning has thrown 12 interceptions, and Wake is +8 in turnovers.",
+     "pts": 5,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Arch Manning"
+     ]
+    },
+    {
+     "t": "Wake lost leading rusher Ty Clark III for the season in November. Texas running back Hollywood Smothers (MCL) is back at practice but his workload is unclear, and defensive lineman Hero Kanu is wearing an arm brace.",
+     "pts": 5,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Hollywood Smothers"
      ]
     }
    ],
-   "headline": "Cinderella Wake Forest meets Arch Manning and Texas in the Rose Bowl.",
-   "stakesWhy": "Win and you're in the semifinals.",
-   "watch": [],
+   "watch": [
+    "How Wake Forest's offense looks with Dickert gone (OC Rob Ezell still calls the plays).",
+    "Lopez and Hernandez against a Texas pass rush led by Colin Simmons.",
+    "Penalties: Wake Forest ranks 135th in penalty yards."
+   ],
    "qAdj": 0,
+   "line": 3.5,
+   "fav": "TEX",
+   "total": 51.5,
    "venue": {
     "name": "Rose Bowl",
     "city": "Pasadena, Calif.",
@@ -482,14 +2376,164 @@
     "lat": 34.1613,
     "lon": -118.1676
    },
-   "film": true,
+   "players": [
+    {
+     "name": "Gio Lopez",
+     "team": "WAKE",
+     "pos": "QB",
+     "note": "Third in Heisman; 3,123 yds, 25 TD, 2 INT"
+    },
+    {
+     "name": "Carlos Hernandez",
+     "team": "WAKE",
+     "pos": "WR",
+     "note": "86 catches, 1,347 yds, 9 TD"
+    },
+    {
+     "name": "Arch Manning",
+     "team": "TEX",
+     "pos": "QB",
+     "note": "3,073 yds, 26 TD, 12 INT; 248 yds, 3 TD vs. Boise State"
+    },
+    {
+     "name": "Ryan Wingo",
+     "team": "TEX",
+     "pos": "WR",
+     "note": "74 catches, 894 yds, 8 TD; 3 TD vs. Boise State"
+    },
+    {
+     "name": "Colin Simmons",
+     "team": "TEX",
+     "pos": "EDGE",
+     "note": "Nagurski Trophy; 10.5 sacks, 16.5 TFL"
+    },
+    {
+     "name": "Deuce Lawrence",
+     "team": "WAKE",
+     "pos": "RB",
+     "note": "594 rush yds, 6 TD"
+    },
+    {
+     "name": "Derrek Cooper",
+     "team": "TEX",
+     "pos": "RB",
+     "note": "143 rush yds vs. Boise State"
+    },
+    {
+     "name": "Cam Coleman",
+     "team": "TEX",
+     "pos": "WR",
+     "note": "31 catches, 482 yds, 8 TD"
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Ryan Wingo",
+     "team": "TEX",
+     "status": "Expected to play",
+     "note": "WR; wore a walking boot after Boise State, called precautionary"
+    },
+    {
+     "name": "Hollywood Smothers",
+     "team": "TEX",
+     "status": "Questionable",
+     "note": "RB; MCL tear Oct. 31, back at practice, workload unclear"
+    },
+    {
+     "name": "Hero Kanu",
+     "team": "TEX",
+     "status": "Questionable",
+     "note": "DL; large brace on left arm"
+    },
+    {
+     "name": "Ty Clark III",
+     "team": "WAKE",
+     "status": "Out",
+     "note": "Leading rusher; season-ending injury in November"
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Justin Kramer",
+     "team": "WAKE",
+     "note": "Interim head coach after Jake Dickert left for Michigan; OC Rob Ezell and DC Scottie Hazelton stay for the playoff."
+    },
+    {
+     "name": "Steve Sarkisian",
+     "team": "TEX",
+     "note": "Texas has gone 21-6 the last two seasons; was on USC's staff for the 2006 Rose Bowl loss to Texas."
+    }
+   ],
+   "matchups": [
+    "Wake Forest's offense (first in scoring, 53.2% on third down) vs. a Texas defense allowing 17.1 points.",
+    "Lopez and Hernandez vs. Colin Simmons and the Texas pass rush.",
+    "Texas's run game (128 yards a game, 105th) vs. Wake's run defense (15th).",
+    "Manning's 12 interceptions vs. a Wake defense at +8 in turnover margin."
+   ],
+   "fantasy": [],
    "reading": [
+    {
+     "title": "No. 4 Wake Forest prepares for a pair of unexpected developments: the Rose Bowl and no Jake Dickert",
+     "source": "FOX Sports (AP)",
+     "url": "https://www.foxsports.com/articles/cfb/no-4-wake-forest-prepares-for-a-pair-of-unexpected-developments-the-rose-bowl-and-no-jake-dickert"
+    },
+    {
+     "title": "Wake Forest's offense has overwhelmed foes. Up next is a rugged Texas defense in a CFP quarterfinal",
+     "source": "WRAL (AP)",
+     "url": "https://www.wral.com/news/ap/7b84c-wake-forests-offense-has-overwhelmed-foes-up-next-is-a-rugged-texas-defense-in-a-cfp-quarterfinal/"
+    },
+    {
+     "title": "Texas' Ryan Wingo, Wake Forest's Carlos Hernandez headline Rose Bowl CFP quarterfinal",
+     "source": "WRAL (AP)",
+     "url": "https://www.wral.com/news/ap/cfa7b-texas-ryan-wingo-wake-forest-s-carlos-hernandez-headline-rose-bowl-cfp-quarterfinal/"
+    },
+    {
+     "title": "Wake Forest's Remarkable Season Has Another Date With History in the Rose Bowl",
+     "source": "Wake Forest On SI",
+     "url": "https://www.si.com/college/wake-forest/wake-forest-s-remarkable-season-has-another-date-with-history-in-the-rose-bowl-01mawr35ynbg"
+    },
+    {
+     "title": "Texas Longhorns injury notes, practice takeaways before Rose Bowl",
+     "source": "Texas Longhorns On SI",
+     "url": "https://www.si.com/college/texas/football/texas-longhorns-injury-notes-practice-takeaways-before-rose-bowl"
+    },
+    {
+     "title": "Wake Forest looks to Entz while interim coach prepares for Texas at Rose Bowl",
+     "source": "KMPH (AP)",
+     "url": "https://kmph.com/sports/content/wake-forest-looks-to-future-under-entz-while-interim-coach-prepares-for-cfp-tussle-with-texas"
+    },
+    {
+     "title": "Rose Bowl matchup with Wake Forest a return to site of historic win for the Texas Longhorns",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns,751288"
+    },
+    {
+     "title": "Inside the program: offensive changes, practice plans and injury updates",
+     "source": "On3 (Inside Texas)",
+     "url": "https://on3.com/teams/texas-longhorns/news/inside-the-program-offensive-changes-practice-plans-and-injury-updates/"
+    },
+    {
+     "title": "One Wake Forest Weakness May Be Texas Longhorns' Biggest Rose Bowl Advantage",
+     "source": "Texas Longhorns On SI",
+     "url": "https://www.si.com/college/texas/football/one-wake-forest-weakness-may-be-texas-longhorns-biggest-rose-bowl-advantage"
+    },
+    {
+     "title": "Gio Lopez is the unluckiest Heisman Trophy finalist ever",
+     "source": "FanSided",
+     "url": "https://fansided.com/college-football/gio-lopez-is-the-unluckiest-heisman-trophy-finalist-ever"
+    },
+    {
+     "title": "No. 5 Texas and No. 4 Wake Forest meet in the Rose Bowl",
+     "source": "AP (via YourValley)",
+     "url": "https://www.yourvalley.net/stories/no-5-texas-and-no-4-wake-forest-meet-in-the-rose-bowl,751297"
+    },
     {
      "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
      "source": "ABC News (AP)",
      "url": "https://abcnews.com/Sports/wireStory/manning-wingo-power-5-texas-12-boise-state-139067296"
     }
-   ]
+   ],
+   "film": true
   },
   {
    "id": "c4-citrusbowl",
@@ -497,15 +2541,22 @@
    "home": "WISCONSIN",
    "kickoff": "2027-01-02T12:00:00-05:00",
    "tv": "ABC",
-   "site": "",
+   "site": "Camping World Stadium, Orlando, FL",
    "title": "Citrus Bowl",
    "neutral": true,
-   "stakes": 40,
+   "stakes": 30,
    "draft": 0,
+   "stakesWhy": "A bowl game between two ranked teams: No. 14 Oklahoma (8-4) and No. 25 Wisconsin (8-4). Nothing playoff-related is on the line.",
+   "headline": "Two top-20 scoring defenses: Oklahoma, winners of four straight, against Wisconsin in its first bowl since 2023.",
+   "three": [
+    "Oklahoma won its last four games; Wisconsin is in its first bowl since 2023 after missing bowls in 2024 and 2025.",
+    "Wisconsin's defense is third nationally in total defense but loses edge rusher Sebastian Cheeks to an opt-out.",
+    "Oklahoma is expected to win by about 5."
+   ],
    "stories": [
     {
-     "t": "Two ranked teams: No. 14 Oklahoma and No. 25 Wisconsin.",
-     "pts": 8,
+     "t": "Wisconsin is back in a bowl after going 9-15 over 2024 and 2025. Its defense allows 15.5 points a game (7th) and is third nationally in total defense.",
+     "pts": 6,
      "tags": [
       "stars"
      ],
@@ -513,27 +2564,172 @@
      "players": []
     },
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Oklahoma won all four November games, including a 34-31 comeback over Missouri; it has played in a bowl or CFP game 28 straight years. Brent Venables called playing the bowl non-negotiable.",
+     "pts": 5,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Opt-outs on both defenses: Wisconsin edge Sebastian Cheeks (7 sacks), and Oklahoma safety Peyton Bowen and defensive tackle David Stone (5.5 sacks; status unconfirmed). Several Oklahoma backups are headed to the portal.",
+     "pts": 5,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "DL",
+      "DB"
+     ],
+     "players": []
+    },
+    {
+     "t": "Quarterbacks who run: Oklahoma's John Mateer (2,680 passing yards, 396 rushing) and Wisconsin's Colton Joseph, the Old Dominion transfer who leads the Badgers with 659 rushing yards.",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "John Mateer",
+      "Colton Joseph"
+     ]
+    },
+    {
+     "t": "First meeting since 1970.",
+     "pts": 2,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "Two ranked teams: No. 14 Oklahoma and No. 25 Wisconsin.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "A low-scoring game: both defenses are top 20 in points allowed.",
+    "Oklahoma tight end Rocky Beers (57 catches, 749 yards).",
+    "Wisconsin linebacker Cooper Catalano (110 tackles)."
    ],
    "qAdj": 0,
-   "line": 1.5,
+   "line": 5.5,
    "fav": "OKLAHOMA",
-   "total": 50,
-   "lineEst": true
+   "total": 37.5,
+   "venue": {
+    "name": "Camping World Stadium",
+    "city": "Orlando, FL",
+    "roof": "open",
+    "lat": 28.5392,
+    "lon": -81.4029
+   },
+   "players": [
+    {
+     "name": "John Mateer",
+     "team": "OKLAHOMA",
+     "pos": "QB",
+     "note": "2,680 pass yds, 19 TD, 10 INT; 396 rush yds, 4 TD."
+    },
+    {
+     "name": "Isaiah Sategna",
+     "team": "OKLAHOMA",
+     "pos": "WR",
+     "note": "770 rec yds, 5 TD."
+    },
+    {
+     "name": "Rocky Beers",
+     "team": "OKLAHOMA",
+     "pos": "TE",
+     "note": "57 catches, 749 yds, 5 TD."
+    },
+    {
+     "name": "Colton Joseph",
+     "team": "WISCONSIN",
+     "pos": "QB",
+     "note": "1,699 pass yds, 12 TD, 7 INT; team-high 659 rush yds, 8 TD."
+    },
+    {
+     "name": "Cooper Catalano",
+     "team": "WISCONSIN",
+     "pos": "LB",
+     "note": "110 tackles."
+    },
+    {
+     "name": "Courtland Guillory",
+     "team": "OKLAHOMA",
+     "pos": "DB",
+     "note": "3 INT, 7 passes defended."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Sebastian Cheeks",
+     "team": "WISCONSIN",
+     "status": "Opt-out",
+     "note": "OLB, 7 sacks; NFL Draft."
+    },
+    {
+     "name": "Peyton Bowen",
+     "team": "OKLAHOMA",
+     "status": "Opt-out",
+     "note": "DB, declared for NFL Draft."
+    },
+    {
+     "name": "David Stone",
+     "team": "OKLAHOMA",
+     "status": "Doubtful",
+     "note": "DT, declared for NFL Draft; bowl status unconfirmed."
+    },
+    {
+     "name": "Tory Blaylock",
+     "team": "OKLAHOMA",
+     "status": "Out",
+     "note": "RB, transfer portal."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Brent Venables",
+     "team": "OKLAHOMA",
+     "note": "Called playing the bowl a 'non-negotiable.'"
+    },
+    {
+     "name": "Luke Fickell",
+     "team": "WISCONSIN",
+     "note": "First bowl since 2023; expects his full quarterback room available."
+    }
+   ],
+   "matchups": [
+    "Oklahoma's run game (124.6 yards a game, 109th) against Wisconsin's No. 5 run defense.",
+    "Wisconsin's passing game (117th) against Oklahoma's pass defense (21st)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "How Oklahoma HC Brent Venables is Preparing for 'Hungry, Excited' Wisconsin Team",
+     "source": "Oklahoma Sooners On SI",
+     "url": "https://si.com/college/oklahoma/how-oklahoma-hc-brent-venables-is-preparing-for-hungry-excited-wisconsin-team-01ma4zdp2h1c"
+    },
+    {
+     "title": "Oklahoma Sooners Citrus Bowl Opt Outs: Who Is Playing Against Wisconsin?",
+     "source": "Roundtable",
+     "url": "https://roundtable.io/sports/ncaa/oklahoma/football/oklahoma-sooners-citrus-bowl-opt-outs-who-is-playing-against-wisconsin"
+    },
+    {
+     "title": "Wisconsin coach Luke Fickell praises Oklahoma's defense, Brent Venables ahead of Citrus Bowl",
+     "source": "News 9 (Oklahoma City)",
+     "url": "https://www.news9.com/sports/university-of-oklahoma/luke-fickell-wisconsin-oklahoma-football-brent-venables-citrus-bowl-preview"
+    },
+    {
+     "title": "Wisconsin Badgers to play in Citrus Bowl against Oklahoma Sooners",
+     "source": "TMJ4 (Milwaukee)",
+     "url": "https://www.tmj4.com/sports/wisconsin-badgers-to-play-in-citrus-bowl-against-oklahoma-sooners"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-firstrespo",
@@ -541,34 +2737,174 @@
    "home": "LOUISIANAT",
    "kickoff": "2027-01-02T15:30:00-05:00",
    "tv": "ABC",
-   "site": "",
+   "site": "Gerald J. Ford Stadium, Dallas, TX",
    "title": "First Responder Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 10,
    "draft": 0,
+   "stakesWhy": "A bowl game: Louisiana Tech (9-4) vs. Memphis (8-4). Nothing playoff-related is on the line.",
+   "headline": "Both starting quarterbacks are gone to the portal; Memphis's Jaylin Carter (1,370 yards) is the player to watch.",
+   "three": [
+    "Both teams lost their starting quarterbacks to the transfer portal.",
+    "Memphis running back Jaylin Carter has 1,370 yards and 17 touchdowns.",
+    "Memphis is expected to win by about 7."
+   ],
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Memphis starter Marcus Stokes is in the portal. Air Noland, the former Ohio State and South Carolina quarterback, is expected to start, and Charles Huff says the bowl will shape whether Memphis chases a portal quarterback.",
+     "pts": 4,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "QB",
+      "Coach"
+     ],
+     "players": [
+      "Air Noland"
+     ]
+    },
+    {
+     "t": "Louisiana Tech's Blake Baker and backup Trey Kukuk are in the portal; Jackson Bradley (3 passing yards this season) is expected to start. Top receiver Jalen Mickens (transfer) and Eli Finley (opt-out) are also out.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB",
+      "WR"
+     ],
+     "players": [
+      "Jackson Bradley"
+     ]
+    },
+    {
+     "t": "Memphis running back Jaylin Carter has 1,370 yards and 17 TD; Memphis runs for 229.6 yards a game (7th).",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Jaylin Carter"
+     ]
+    },
+    {
+     "t": "Memphis's run defense ranks 133rd (208.7 yards allowed a game).",
+     "pts": 2,
+     "tags": [
+      "stars"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "First Responder Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Jaylin Carter.",
+    "Two inexperienced quarterbacks.",
+    "Memphis's run defense, 133rd nationally."
    ],
    "qAdj": 0,
-   "line": 0.5,
-   "fav": "LOUISIANAT",
-   "total": 50,
-   "lineEst": true
+   "line": 6.5,
+   "fav": "MEMPHIS",
+   "total": 55.5,
+   "venue": {
+    "name": "Gerald J. Ford Stadium",
+    "city": "Dallas, TX",
+    "roof": "open",
+    "lat": 32.8378,
+    "lon": -96.7834
+   },
+   "players": [
+    {
+     "name": "Jaylin Carter",
+     "team": "MEMPHIS",
+     "pos": "RB",
+     "note": "1,370 rush yds, 17 TD."
+    },
+    {
+     "name": "Air Noland",
+     "team": "MEMPHIS",
+     "pos": "QB",
+     "note": "Expected starter; 83 pass yds this season."
+    },
+    {
+     "name": "Mike Montgomery",
+     "team": "MEMPHIS",
+     "pos": "LB",
+     "note": "109 tackles."
+    },
+    {
+     "name": "Marcus Calwise Jr.",
+     "team": "LOUISIANAT",
+     "pos": "WR",
+     "note": "38 catches, 573 yds, 4 TD."
+    },
+    {
+     "name": "Kolbe Fields",
+     "team": "LOUISIANAT",
+     "pos": "LB",
+     "note": "78 tackles."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Marcus Stokes",
+     "team": "MEMPHIS",
+     "status": "Out",
+     "note": "QB, transfer portal."
+    },
+    {
+     "name": "Blake Baker",
+     "team": "LOUISIANAT",
+     "status": "Out",
+     "note": "QB, transfer portal."
+    },
+    {
+     "name": "Jalen Mickens",
+     "team": "LOUISIANAT",
+     "status": "Out",
+     "note": "WR, transfer."
+    },
+    {
+     "name": "Eli Finley",
+     "team": "LOUISIANAT",
+     "status": "Opt-out",
+     "note": ""
+    },
+    {
+     "name": "Alonzo Jackson Jr.",
+     "team": "LOUISIANAT",
+     "status": "Out",
+     "note": "Leading tackler, transfer portal."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Charles Huff",
+     "team": "MEMPHIS",
+     "note": "Says bowl play will shape Memphis's quarterback plans."
+    }
+   ],
+   "matchups": [
+    "Memphis's run game (7th) against Louisiana Tech's run defense (132.3 allowed)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "2027 SERVPRO First Responder Bowl Preview",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2027-servpro-first-responder-bowl-preview/2026/12/18/"
+    },
+    {
+     "title": "Memphis Quarterback Air Noland Refutes Coach Charles Huff's Comments About Transfer Portal",
+     "source": "BroBible",
+     "url": "https://brobible.com/sports/article/memphis-quarterback-air-noland-refutes-coach-charles-huff-transfer-portal-comments/"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-arizonabow",
@@ -576,34 +2912,169 @@
    "home": "NORTHDAKOT",
    "kickoff": "2027-01-02T16:30:00-05:00",
    "tv": "The CW",
-   "site": "",
+   "site": "Casino Del Sol Stadium, Tucson, AZ",
    "title": "Arizona Bowl",
    "neutral": true,
    "stakes": 12,
    "draft": 0,
+   "stakesWhy": "A bowl game: North Dakota State (10-3) vs. Ohio (8-4). Nothing playoff-related is on the line; NDSU is finishing its first FBS season.",
+   "headline": "North Dakota State plays its first FBS bowl, against an Ohio team that may be on its backup quarterback.",
+   "three": [
+    "North Dakota State reached the Mountain West title game in its first FBS season.",
+    "Ohio starting quarterback Nick Poulos was hurt against Toledo; Levi Davis would start if he can't go.",
+    "North Dakota State is expected to win by about 10."
+   ],
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
+     "t": "North Dakota State, in its first FBS season under Tim Polasek, went 10-3 and lost the Mountain West title game to New Mexico. Bison fans sold out the school's ticket allotment.",
+     "pts": 5,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "Ohio quarterback Nick Poulos (1,366 passing yards, 400 rushing) was hurt against Toledo; Levi Davis (551 yards, 3 TD) would start.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Nick Poulos",
+      "Levi Davis"
+     ]
+    },
+    {
+     "t": "NDSU's defense allows 15.8 points a game (8th) and 165.9 passing yards (7th); Marion Moore has 5 interceptions.",
+     "pts": 3,
+     "tags": [
+      "stars"
+     ],
+     "pos": [],
+     "players": [
+      "Marion Moore"
+     ]
+    },
+    {
+     "t": "NDSU running back DJ Scott (571 yards, 8 TD) missed the conference title game and is doubtful.",
      "pts": 3,
      "tags": [
       "drama"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "DJ Scott"
+     ]
+    },
+    {
+     "t": "First meeting. Ohio won its only previous Arizona Bowl, 30-27 in overtime over Wyoming in 2022; NDSU is 3-0 all-time against the MAC.",
+     "pts": 2,
+     "tags": [
+      "history"
      ],
      "pos": [],
      "players": []
     }
    ],
-   "headline": "Arizona Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "NDSU's defense against Ohio's quarterback.",
+    "Ohio linebacker Michael Molnar (106 tackles, 7 sacks).",
+    "Nathan Hayes, NDSU's quarterback."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 10.5,
    "fav": "NORTHDAKOT",
-   "total": 50,
-   "lineEst": true
+   "total": 43.5,
+   "venue": {
+    "name": "Casino Del Sol Stadium",
+    "city": "Tucson, AZ",
+    "roof": "open",
+    "lat": 32.2288,
+    "lon": -110.9488
+   },
+   "players": [
+    {
+     "name": "Nathan Hayes",
+     "team": "NORTHDAKOT",
+     "pos": "QB",
+     "note": "2,268 pass yds, 19 TD, 10 INT; 7 rush TD."
+    },
+    {
+     "name": "Jackson Williams",
+     "team": "NORTHDAKOT",
+     "pos": "WR",
+     "note": "59 catches, 845 yds, 3 TD."
+    },
+    {
+     "name": "Marion Moore",
+     "team": "NORTHDAKOT",
+     "pos": "DB",
+     "note": "5 INT."
+    },
+    {
+     "name": "Riley Neer",
+     "team": "OHIO",
+     "pos": "WR",
+     "note": "54 catches, 745 yds, 7 TD."
+    },
+    {
+     "name": "Michael Molnar",
+     "team": "OHIO",
+     "pos": "LB",
+     "note": "106 tackles, 7 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Nick Poulos",
+     "team": "OHIO",
+     "status": "Questionable",
+     "note": "QB, injured vs. Toledo."
+    },
+    {
+     "name": "DJ Scott",
+     "team": "NORTHDAKOT",
+     "status": "Doubtful",
+     "note": "RB, injured; missed MWC title game."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Tim Polasek",
+     "team": "NORTHDAKOT",
+     "note": "Led NDSU to 10 wins in its first FBS season."
+    }
+   ],
+   "matchups": [
+    "Ohio's run game (180.2 yards a game) against NDSU's run defense (23rd)."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "NDSU to face Ohio in Snoop Dogg Arizona Bowl on Jan. 2",
+     "source": "Valley News Live (Fargo)",
+     "url": "https://www.valleynewslive.com/2026/12/06/ndsu-face-ohio-snoop-dogg-arizona-bowl-jan-2/"
+    },
+    {
+     "title": "Ohio to play North Dakota State in Snoop Dogg Arizona Bowl in Tucson",
+     "source": "Arizona Sports",
+     "url": "https://arizonasports.com/ncaa/ohio-to-play-north-dakota-state-in-snoop-dogg-arizona-bowl-in-tucson"
+    },
+    {
+     "title": "2027 Snoop Dogg Arizona Bowl Preview",
+     "source": "The Game Haus",
+     "url": "https://thegamehaus.com/college-football/2027-snoop-dogg-arizona-bowl-preview/2026/12/18/"
+    }
+   ],
+   "film": false
   },
   {
    "id": "c4-libertybow",
@@ -611,34 +3082,213 @@
    "home": "LSU",
    "kickoff": "2027-01-02T19:30:00-05:00",
    "tv": "ABC",
-   "site": "",
+   "site": "Simmons Bank Liberty Stadium, Memphis, TN",
    "title": "Liberty Bowl",
    "neutral": true,
-   "stakes": 12,
+   "stakes": 16,
    "draft": 0,
+   "stakesWhy": "A bowl game: LSU (7-5) vs. Iowa State (6-6). Nothing playoff-related is on the line.",
+   "headline": "Lane Kiffin's first LSU bowl, against Iowa State's Hornung Award winner Aiden Flora.",
+   "three": [
+    "Lane Kiffin finishes his first LSU season with a reshuffled staff; quarterback Sam Leavitt is expected to play.",
+    "Iowa State running back Aiden Flora has 1,714 rushing yards and 17 touchdowns.",
+    "LSU is expected to win by about 7."
+   ],
    "stories": [
     {
-     "t": "Bowl games often feature backups as players skip to prepare for the NFL draft or enter the transfer portal, so check who is actually playing.",
-     "pts": 3,
+     "t": "Iowa State's Aiden Flora won the Paul Hornung Award: 1,714 rushing yards, 17 TD, 2,095 all-purpose yards, and 11 rushing TDs in the last five games.",
+     "pts": 6,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "RB"
+     ],
+     "players": [
+      "Aiden Flora"
+     ]
+    },
+    {
+     "t": "Lane Kiffin's staff is changing: DC Blake Baker is expected to leave for Ohio State, Charlie Weis Jr. went to Alabama, and Joe Judge and Joe Cox will be co-offensive coordinators in 2027.",
+     "pts": 5,
      "tags": [
       "drama"
      ],
-     "pos": [],
+     "pos": [
+      "Coach"
+     ],
+     "players": []
+    },
+    {
+     "t": "LSU is missing tight end Trey'Dez Green and linebacker Whit Weeks (both draft-bound); safety Ty Benefield may sit, and running back Harlem Berry is headed to the portal.",
+     "pts": 4,
+     "tags": [
+      "drama"
+     ],
+     "pos": [
+      "TE",
+      "LB",
+      "DB"
+     ],
+     "players": []
+    },
+    {
+     "t": "Sam Leavitt, the Arizona State transfer, practiced all week and is expected to play (3,250 yards, 21 TD, 12 INT).",
+     "pts": 4,
+     "tags": [
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Sam Leavitt"
+     ]
+    },
+    {
+     "t": "Jimmy Rogers' first Iowa State team got bowl-eligible by beating Kansas State. The teams' only meeting was LSU's 33-15 win in the 1971 Sun Bowl; LSU is 0-2 in the Liberty Bowl.",
+     "pts": 3,
+     "tags": [
+      "history"
+     ],
+     "pos": [
+      "Coach"
+     ],
      "players": []
     }
    ],
-   "headline": "Liberty Bowl: a bowl game to have on in the background.",
-   "stakesWhy": "A bowl game. Nothing playoff-related is on the line; it's about finishing the season with a win.",
    "watch": [
-    "Who's actually playing. Opt-outs can change a bowl game completely.",
-    "Young players getting a head start on next season.",
-    "Coaches using the extra practices to try new things."
+    "Flora against LSU's No. 9 run defense.",
+    "LSU's passing game (303.2 yards a game) against Iowa State's defense (28.4 points allowed).",
+    "Who's coaching LSU's defense with Baker leaving."
    ],
    "qAdj": 0,
-   "line": 0.5,
+   "line": 6.5,
    "fav": "LSU",
-   "total": 50,
-   "lineEst": true
+   "total": 52.5,
+   "venue": {
+    "name": "Simmons Bank Liberty Stadium",
+    "city": "Memphis, TN",
+    "roof": "open",
+    "lat": 35.121,
+    "lon": -89.9774
+   },
+   "players": [
+    {
+     "name": "Aiden Flora",
+     "team": "IOWASTATE",
+     "pos": "RB",
+     "note": "1,714 rush yds, 17 TD; Paul Hornung Award."
+    },
+    {
+     "name": "Jaylen Raynor",
+     "team": "IOWASTATE",
+     "pos": "QB",
+     "note": "2,239 pass yds, 14 TD, 7 INT."
+    },
+    {
+     "name": "Sam Leavitt",
+     "team": "LSU",
+     "pos": "QB",
+     "note": "3,250 pass yds, 21 TD, 12 INT; 8 rush TD."
+    },
+    {
+     "name": "Jackson Harris",
+     "team": "LSU",
+     "pos": "WR",
+     "note": "925 rec yds, 9 TD."
+    },
+    {
+     "name": "Dilin Jones",
+     "team": "LSU",
+     "pos": "RB",
+     "note": "1,073 rush yds, 10 TD."
+    },
+    {
+     "name": "Princewill Umanmielen",
+     "team": "LSU",
+     "pos": "DL",
+     "note": "9.5 sacks."
+    }
+   ],
+   "injuries": [
+    {
+     "name": "Trey'Dez Green",
+     "team": "LSU",
+     "status": "Opt-out",
+     "note": "TE, NFL Draft."
+    },
+    {
+     "name": "Whit Weeks",
+     "team": "LSU",
+     "status": "Opt-out",
+     "note": "LB, NFL Draft."
+    },
+    {
+     "name": "Ty Benefield",
+     "team": "LSU",
+     "status": "Doubtful",
+     "note": "S, declared for NFL Draft; may sit."
+    },
+    {
+     "name": "Harlem Berry",
+     "team": "LSU",
+     "status": "Out",
+     "note": "RB, transfer portal."
+    },
+    {
+     "name": "Winston Watkins",
+     "team": "LSU",
+     "status": "Questionable",
+     "note": "Thumb (per The Game Haus, Dec. 18)."
+    },
+    {
+     "name": "Isaac Terrell",
+     "team": "IOWASTATE",
+     "status": "Out",
+     "note": "Transfer portal; 3.5 sacks."
+    }
+   ],
+   "coaches": [
+    {
+     "name": "Lane Kiffin",
+     "team": "LSU",
+     "note": "First LSU season; reshaping staff."
+    },
+    {
+     "name": "Jimmy Rogers",
+     "team": "IOWASTATE",
+     "note": "First season at Iowa State."
+    }
+   ],
+   "matchups": [
+    "Flora and Iowa State's run game (18th) against LSU's No. 9 run defense.",
+    "Leavitt against an Iowa State pass defense allowing 222.3 yards a game."
+   ],
+   "fantasy": [],
+   "reading": [
+    {
+     "title": "Lane Kiffin confirms LSU will have two offensive coordinators, addresses coaching departures",
+     "source": "WAFB (Baton Rouge)",
+     "url": "https://www.wafb.com/2026/12/17/lane-kiffin-speak-amid-coaching-departures-transfer-news-liberty-bowl-opt-outs/"
+    },
+    {
+     "title": "The Iowa State Running Back LSU Must Keep an Eye On",
+     "source": "LSU Tigers On SI",
+     "url": "https://www.si.com/college/lsu/football/the-iowa-state-running-back-lsu-must-keep-an-eye-on"
+    },
+    {
+     "title": "Iowa State heading to the Liberty Bowl",
+     "source": "WOWT",
+     "url": "https://www.wowt.com/2026/12/06/iowa-state-heading-liberty-bowl/"
+    },
+    {
+     "title": "Ranking LSU's thinnest position groups heading into the Liberty Bowl",
+     "source": "LSU Tigers On SI",
+     "url": "https://www.si.com/college/lsu/football/ranking-lsu-thinnest-position-groups-heading-into-the-liberty-bowl"
+    }
+   ],
+   "film": false
   }
  ]
 }
