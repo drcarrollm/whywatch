@@ -3,9 +3,9 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Tuesday, Dec 29, 2026, 5:10 PM",
+ "updated": "Wednesday, Dec 30, 2026, 5:10 PM",
  "status": "scored",
- "asof": "Tuesday, Dec 29, 2026, 5:10 PM",
+ "asof": "Wednesday, Dec 30, 2026, 5:10 PM",
  "byes": [],
  "games": [
   {
@@ -216,9 +216,20 @@
      "title": "Auburn coordinators meet media: say team is excited about competing in Gator Bowl",
      "source": "ABC 33/40 (Birmingham)",
      "url": "https://abc3340.com/sports/auburn-university/auburn-coordinators-meet-media-say-team-is-excited-about-competing-in-gator-bowl"
+    },
+    {
+     "title": "No. 23 Auburn blasts Louisville 61-17 in Gator Bowl, 5 TDs for Brown",
+     "source": "Auburn Athletics",
+     "url": "https://auburntigers.com/news/2026/12/30/no-23-auburn-blasts-louisville-61-17-in-gator-bowl-5-tds-for-brown"
+    },
+    {
+     "title": "Auburn 61-17 Louisville: Game Recap",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401874427"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Auburn 61, Louisville 17"
   },
   {
    "id": "c4-musiccityb",
@@ -648,8 +659,8 @@
     {
      "name": "OJ Frederique",
      "team": "MIA",
-     "status": "Out",
-     "note": "CB; hurt on the second defensive play of the season, hasn't played since"
+     "status": "Doubtful",
+     "note": "Doubtful on the Dec. 29 availability report"
     },
     {
      "name": "Wayshawn Parker",
@@ -674,6 +685,18 @@
      "team": "UTAH",
      "status": "Transfer portal",
      "note": "Reserve safety; entering the portal"
+    },
+    {
+     "name": "CharMar Brown",
+     "team": "MIA",
+     "status": "Out",
+     "note": "Running back"
+    },
+    {
+     "name": "Joshua Moore",
+     "team": "MIA",
+     "status": "Probable",
+     "note": "Receiver, back from an extended injury"
     }
    ],
    "coaches": [
@@ -761,6 +784,16 @@
      "title": "Miami outlasts Texas Tech in double overtime, advancing to face Utah in the Fiesta Bowl",
      "source": "The Salt Lake Tribune (AP)",
      "url": "https://www.sltrib.com/sports/2026/12/19/miami-outlasts-texas-tech-double/"
+    },
+    {
+     "title": "Miami Fiesta Bowl availability report: Moore probable, Frederique doubtful",
+     "source": "ACC Sports",
+     "url": "https://accsports.com/news/miami-fiesta-bowl-injury-update-oj-frederique-josh-moore/"
+    },
+    {
+     "title": "Canes poised to get one of two notable players back from extended injury against Utah",
+     "source": "State of the U",
+     "url": "https://www.stateoftheu.com/miami-hurricanes-football/91718/miami-hurricanes-injury-updates-fiesta-bowl-playoff-vs-utah-utes-javian-mallory-mark-fletcher-joshua-moore-oj-frederique"
     }
    ],
    "film": true
@@ -1027,7 +1060,7 @@
      ]
     },
     {
-     "t": "SMU is losing players: tight end Theo Melin \u00d6hrstr\u00f6m is skipping the game, and running back Kendrick Raphael (954 yards, 10 TD) and center Joshua Bates have announced plans to transfer.",
+     "t": "SMU is losing players: tight end Theo Melin Öhrström is skipping the game, and running back Kendrick Raphael (954 yards, 10 TD) and center Joshua Bates have announced plans to transfer.",
      "pts": 4,
      "tags": [
       "drama"
@@ -1112,10 +1145,10 @@
      "name": "Kevin Jennings",
      "team": "SMU",
      "status": "Questionable",
-     "note": "QB, both ankles."
+     "note": "Ankle; Ty Hawkins starts if he can't go"
     },
     {
-     "name": "Theo Melin \u00d6hrstr\u00f6m",
+     "name": "Theo Melin Öhrström",
      "team": "SMU",
      "status": "Opt-out",
      "note": "TE, Senior Bowl and NFL Draft."
@@ -1176,6 +1209,11 @@
      "title": "UCLA to Play in Old El Paso Sun Bowl: Quick Preview",
      "source": "UCLA Bruins On SI",
      "url": "https://www.si.com/college/ucla/bruins-play-el-paso-sun-bowl-quick-preview"
+    },
+    {
+     "title": "Old El Paso Sun Bowl opt-outs: Who's in, who's out for SMU vs. UCLA",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/old-el-paso-sun-bowl-173533501.html"
     }
    ],
    "film": false
@@ -1354,6 +1392,30 @@
      "team": "OLEMISS",
      "status": "Out",
      "note": "RB, season-ending injury."
+    },
+    {
+     "name": "Makhi Frazier",
+     "team": "OLEMISS",
+     "status": "Opt-out",
+     "note": "Running back"
+    },
+    {
+     "name": "Connor Howes",
+     "team": "OLEMISS",
+     "status": "Out",
+     "note": "Tackle; did not travel, entering the portal"
+    },
+    {
+     "name": "Traylon Ray",
+     "team": "OLEMISS",
+     "status": "Out",
+     "note": "Receiver; injured"
+    },
+    {
+     "name": "Keaton Thomas",
+     "team": "OLEMISS",
+     "status": "Game-time decision",
+     "note": "Linebacker"
     }
    ],
    "coaches": [
@@ -1393,6 +1455,16 @@
      "title": "The Las Vegas Bowl Distractions",
      "source": "Roundtable",
      "url": "https://roundtable.io/sports/ncaa/usc/football/the-las-vegas-bowl-distractions"
+    },
+    {
+     "title": "Las Vegas Bowl opt-outs: Who's in, who's out for Ole Miss vs. USC",
+     "source": "SuperTalk Mississippi",
+     "url": "https://www.supertalk.fm/las-vegas-bowl-opt-outs-whos-in-whos-out-for-ole-miss-vs-usc/"
+    },
+    {
+     "title": "USC and Ole Miss square off in a playoff-caliber clash in Las Vegas Bowl",
+     "source": "Las Vegas Sun",
+     "url": "https://lasvegassun.com/news/2026/dec/24/usc-and-ole-miss-square-off-in-a-playoff-caliber-c/"
     }
    ],
    "film": false
