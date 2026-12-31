@@ -3,9 +3,9 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Wednesday, Dec 30, 2026, 5:10 PM",
+ "updated": "Thursday, Dec 31, 2026, 5:10 PM",
  "status": "scored",
- "asof": "Wednesday, Dec 30, 2026, 5:10 PM",
+ "asof": "Thursday, Dec 31, 2026, 5:10 PM",
  "byes": [],
  "games": [
   {
@@ -468,9 +468,20 @@
      "title": "Penn State's Koby Howard Out for Music City Bowl",
      "source": "Heavy",
      "url": "https://heavy.com/sports/penn-states-koby-howard-out-for-music-city-bowl/"
+    },
+    {
+     "title": "Penn State Football Bests Kentucky 27-20 In Music City Bowl",
+     "source": "Onward State",
+     "url": "https://onwardstate.com/2026/12/30/penn-state-football-bests-kentucky-27-20-in-music-city-bowl/"
+    },
+    {
+     "title": "Kentucky Falls to Penn State in Liberty Mutual Music City Bowl",
+     "source": "UK Athletics",
+     "url": "https://ukathletics.com/news/2026/12/30/kentucky-falls-to-penn-state-in-liberty-mutual-music-city-bowl/"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Penn State 27, Kentucky 20"
   },
   {
    "id": "c4-fiesta",
@@ -794,9 +805,25 @@
      "title": "Canes poised to get one of two notable players back from extended injury against Utah",
      "source": "State of the U",
      "url": "https://www.stateoftheu.com/miami-hurricanes-football/91718/miami-hurricanes-injury-updates-fiesta-bowl-playoff-vs-utah-utes-javian-mallory-mark-fletcher-joshua-moore-oj-frederique"
+    },
+    {
+     "title": "Dampier's 3 second-half TDs lift Utah past Miami and into CFP semifinals",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals"
+    },
+    {
+     "title": "Utah rides Dampier's dominant 2nd half in Fiesta Bowl victory over Miami",
+     "source": "KUER (Salt Lake City)",
+     "url": "https://www.kuer.org/sports-recreation/2026-12-30/utah-college-football-playoff-quarterfinal-fiesta-bowl"
+    },
+    {
+     "title": "Connelly: Breaking down how every CFP quarterfinal was won",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Utah 35, Miami 18"
   },
   {
    "id": "c4-reliaquest",
@@ -1000,9 +1027,20 @@
      "title": "Nebraska football team arrives in Tampa ahead of ReliaQuest Bowl",
      "source": "WOWT (Omaha)",
      "url": "https://www.wowt.com/2026/12/27/nebraska-football-team-arrives-tampa-ahead-reliaquest-bowl/"
+    },
+    {
+     "title": "Nebraska Stuns No. 19 Florida with Late Touchdown to Win the ReliaQuest Bowl",
+     "source": "Sports Illustrated",
+     "url": "https://www.si.com/college/nebraska/football/nebraska-stuns-no-19-florida-with-late-touchdown-to-win-the-reliaquest-bowl-2026"
+    },
+    {
+     "title": "Gators fall to Nebraska in drama-filled ReliaQuest Bowl",
+     "source": "The Independent Florida Alligator",
+     "url": "https://www.alligator.org/article/2026/12/florida-nebraska-reliaquest-bowl"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Nebraska 22, Florida 18"
   },
   {
    "id": "c4-sunbowl",
@@ -1685,7 +1723,7 @@
    "neutral": true,
    "stakes": 90,
    "draft": 0,
-   "stakesWhy": "A playoff quarterfinal: win and you're in the semifinals against Utah or Miami. Notre Dame (11-1) is the No. 3 seed; Iowa (11-2) is in its first quarterfinal.",
+   "stakesWhy": "A playoff quarterfinal: the winner plays unbeaten Utah (14-0), which beat Miami 35-18 in the Fiesta Bowl, in the Sugar Bowl semifinal on Jan. 15. Notre Dame (11-1) is the No. 3 seed; Iowa (11-2) is in its first quarterfinal.",
    "headline": "The two stingiest defenses left: Notre Dame, rested for 34 days, against Iowa, fresh off a one-point stunner at Tennessee.",
    "three": [
     "Notre Dame (11-1) hasn't played since Nov. 28; Iowa (11-2) just won 25-24 at Tennessee.",
@@ -1788,6 +1826,15 @@
       "Madden Faraimo",
       "Deshaun Lee"
      ]
+    },
+    {
+     "t": "The winner's next opponent is set: Utah stayed unbeaten by pulling away from Miami 35-18 in the Fiesta Bowl, as Devon Dampier accounted for three second-half touchdowns and Wayshawn Parker ran 85 yards for a score.",
+     "pts": 6,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": []
     }
    ],
    "watch": [
@@ -1916,6 +1963,12 @@
      "team": "IOWA",
      "status": "Out",
      "note": "RB; had surgery"
+    },
+    {
+     "name": "Brayden Robinson",
+     "team": "ND",
+     "status": "Questionable",
+     "note": "Listed questionable on the Dec. 30 report"
     }
    ],
    "coaches": [
@@ -1997,6 +2050,11 @@
      "title": "Iowa edges Tennessee: Hawkeyes prevail in thriller to set up Cotton Bowl showdown with Notre Dame",
      "source": "CBS Sports",
      "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-live-updates-college-football-playoff-score-results-2026/live/"
+    },
+    {
+     "title": "Notre Dame, Iowa injury reports updated ahead of Cotton Bowl matchup",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/notre-dame-iowa-injury-reports-165835602.html"
     }
    ],
    "film": true
@@ -2123,7 +2181,7 @@
    ],
    "watch": [
     "Bachmeier's running (569 yards, 13 TDs) against Georgia's run defense, seventh in FBS.",
-    "Is Nate Frazier back, and does Rasean Dinkins play?",
+    "Nate Frazier is back for Georgia: how much does he carry the ball, and does Rasean Dinkins play?",
     "Can BYU's patched-up right side of the line hold Georgia's front?"
    ],
    "qAdj": 0,
@@ -2191,8 +2249,8 @@
     {
      "name": "Nate Frazier",
      "team": "UGA",
-     "status": "Questionable",
-     "note": "RB; high ankle sprain, missed three games; Smart says he's 'doing great'"
+     "status": "Available",
+     "note": "Running back; not on the injury report, so available after missing the Texas game"
     },
     {
      "name": "Rasean Dinkins",
@@ -2223,6 +2281,12 @@
      "team": "BYU",
      "status": "Expected to play",
      "note": "WR; didn't finish the Indiana game, injury believed less serious"
+    },
+    {
+     "name": "Amaris Williams",
+     "team": "UGA",
+     "status": "Questionable",
+     "note": "Outside linebacker; hasn't played this season after an April ACL tear"
     }
    ],
    "coaches": [
@@ -2304,6 +2368,11 @@
      "title": "BYU defeats Indiana 31-21 in College Football Playoff opener",
      "source": "Deseret News",
      "url": "https://www.deseret.com/sports/2026/12/18/byu-defeats-indiana-college-football-playoff-3-takeaways/"
+    },
+    {
+     "title": "Georgia football injury report: The latest on Nate Frazier, Amaris Williams entering BYU game",
+     "source": "DawgNation (Atlanta Journal-Constitution)",
+     "url": "https://www.dawgnation.com/football/georgia-football-injury-report-latest-nate-frazier-amaris-williams-entering-byu-game/Z7MSAAENFBDRJAF4P7ANWMEQZI/"
     }
    ],
    "film": true
@@ -2419,7 +2488,7 @@
      ]
     },
     {
-     "t": "Wake lost leading rusher Ty Clark III for the season in November. Texas running back Hollywood Smothers (MCL) is back at practice but his workload is unclear, and defensive lineman Hero Kanu is wearing an arm brace.",
+     "t": "Wake lost leading rusher Ty Clark III for the season in November. Texas will be without running back Hollywood Smothers (MCL) and defensive lineman Hero Kanu, both ruled out; Wake Forest also lost linebacker Isaac Nelson.",
      "pts": 5,
      "tags": [
       "drama"
@@ -2508,20 +2577,26 @@
     {
      "name": "Hollywood Smothers",
      "team": "TEX",
-     "status": "Questionable",
-     "note": "RB; MCL tear Oct. 31, back at practice, workload unclear"
+     "status": "Out",
+     "note": "Texas running back; ruled out on the Dec. 31 availability report"
     },
     {
      "name": "Hero Kanu",
      "team": "TEX",
-     "status": "Questionable",
-     "note": "DL; large brace on left arm"
+     "status": "Out",
+     "note": "Texas defensive lineman; ruled out on the Dec. 31 availability report"
     },
     {
      "name": "Ty Clark III",
      "team": "WAKE",
      "status": "Out",
      "note": "Leading rusher; season-ending injury in November"
+    },
+    {
+     "name": "Isaac Nelson",
+     "team": "WAKE",
+     "status": "Out",
+     "note": "Wake Forest linebacker; moved from doubtful to out"
     }
    ],
    "coaches": [
@@ -2603,6 +2678,11 @@
      "title": "Manning and Wingo power No. 5 Texas over No. 12 Boise State 44-18 in CFP first round",
      "source": "ABC News (AP)",
      "url": "https://abcnews.com/Sports/wireStory/manning-wingo-power-5-texas-12-boise-state-139067296"
+    },
+    {
+     "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
+     "source": "On3 (Inside Texas)",
+     "url": "https://www.on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/"
     }
    ],
    "film": true
