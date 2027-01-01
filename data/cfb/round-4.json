@@ -3,7 +3,7 @@
  "week": "Quarterfinals and New Year's",
  "n": 4,
  "dates": "Dec 30 to Jan 2",
- "updated": "Thursday, Dec 31, 2026, 5:10 PM",
+ "updated": "Friday, Jan 1, 2027, 5:10 PM",
  "status": "scored",
  "asof": "Thursday, Dec 31, 2026, 5:10 PM",
  "byes": [],
@@ -1062,6 +1062,15 @@
    ],
    "stories": [
     {
+     "t": "Final: UCLA shut out SMU 30-0. Third-string quarterback Madden Iamaleava went 14 of 19 for 177 yards and a TD after Ty Dieffenbach was hurt, and UCLA had seven sacks and held SMU to 139 yards.",
+     "pts": 6,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Ty Dieffenbach"
+     ]
+    },
+    {
      "t": "SMU's Kevin Jennings (3,514 passing yards, 28 TD, 8 INT) hurt both ankles against Notre Dame. He's back at practice, but Rhett Lashlee says it will come down to what's best for him long-term.",
      "pts": 7,
      "tags": [
@@ -1229,6 +1238,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "UCLA 30-0 SMU (Dec 31, 2026) Game Recap",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/recap/_/gameId/401874396"
+    },
+    {
      "title": "SMU Faces Sun Bowl Roster Shakeup With Kevin Jennings Uncertain",
      "source": "Roundtable",
      "url": "https://roundtable.io/sports/ncaa/smu/football/smu-faces-sun-bowl-roster-shakeup-with-kevin-jennings-uncertain"
@@ -1254,7 +1268,8 @@
      "url": "https://sports.yahoo.com/college-football/articles/old-el-paso-sun-bowl-173533501.html"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "UCLA 30, SMU 0"
   },
   {
    "id": "c4-lasvegasbo",
@@ -1275,6 +1290,16 @@
     "USC is expected to win by about 3."
    ],
    "stories": [
+    {
+     "t": "Final: Ole Miss beat No. 12 USC 35-24. Trinidad Chambliss and Jayden Maiava combined for 714 passing yards; Deuce Alexander had 164 receiving yards, including a 75-yard TD, and USC's Trent Mosley caught 12 passes for 146 yards.",
+     "pts": 6,
+     "tags": [],
+     "pos": [],
+     "players": [
+      "Trinidad Chambliss",
+      "Jayden Maiava"
+     ]
+    },
     {
      "t": "USC was the first team left out of the playoff despite beating then-No. 2 Ohio State 30-18 and then-No. 9 UCLA 45-10; Lincoln Riley says the Trojans will take the bowl seriously.",
      "pts": 8,
@@ -1475,6 +1500,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "2026 Bowl Games schedule, scores, live updates: Ole Miss outlasts USC, Nebraska stuns Florida",
+     "source": "CBS Sports",
+     "url": "https://www.cbssports.com/college-football/news/college-football-bowl-games-2026-scores-schedule-live-updates/live/"
+    },
+    {
      "title": "What to Expect from USC Trojans and Ole Miss Rebels in Las Vegas Bowl",
      "source": "USC Trojans On SI",
      "url": "https://si.com/college/usc/football/usc-trojans-ole-miss-rebels-las-vegas-bowl-what-to-expect"
@@ -1505,7 +1535,8 @@
      "url": "https://lasvegassun.com/news/2026/dec/24/usc-and-ole-miss-square-off-in-a-playoff-caliber-c/"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Ole Miss 35, USC 24"
   },
   {
    "id": "c4-texasbowl",
@@ -1526,6 +1557,15 @@
     "Missouri is expected to win by about 3."
    ],
    "stories": [
+    {
+     "t": "Final: Missouri led 21-0, then held on 31-28 after Baylor rallied. Matt Zollers threw for 286 yards and 3 TDs; Baylor's Nate Bennett went 28 of 34 in his first start since September. A late hit set off a brawl.",
+     "pts": 6,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
     {
      "t": "Missouri starter Austin Simmons (3,078 yards, 28 TD, 6 INT), a projected first-round pick, declared for the draft. Matt Zollers (96 yards this season) starts; he started the 2025 Gator Bowl.",
      "pts": 5,
@@ -1690,6 +1730,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Missouri beats Baylor 31-28 in Texas Bowl as late hit sparks a brawl",
+     "source": "Houston Chronicle",
+     "url": "https://www.houstonchronicle.com/sports/college/article/missouri-baylor-texas-bowl-score-22539846.php"
+    },
+    {
      "title": "Missouri QB Zollers to start against Baylor in Texas Bowl",
      "source": "Jefferson City News Tribune",
      "url": "https://www.newstribune.com/news/2026/dec/09/missouri-qb-zollers-to-start-against-baylor-in-texas-bowl/"
@@ -1708,9 +1753,15 @@
      "title": "Sources: Mark Stoops to take over as Missouri DC as Batoon leaves for Stanford",
      "source": "ABC7 News (ESPN)",
      "url": "https://abc7news.com/post/sources-mark-stoops-take-missouri-dc-batoon-leaves-stanford/20200162/"
+    },
+    {
+     "title": "Missouri Holds off Second-Half Rally to Claim Texas Bowl",
+     "source": "BaylorBears.com",
+     "url": "https://baylorbears.com/news/2026/12/31/football-recap-vs-missouri"
     }
    ],
-   "film": false
+   "film": false,
+   "final": "Missouri 31, Baylor 28"
   },
   {
    "id": "c4-cotton",
@@ -1731,6 +1782,18 @@
     "Notre Dame is expected to win by about 10 in a low-scoring game."
    ],
    "stories": [
+    {
+     "t": "Final: Notre Dame beat Iowa 34-21 and plays unbeaten Utah in the Sugar Bowl semifinal on Jan. 15. CJ Carr opened 10 for 10; Iowa tied it on Cam Buffington's pick-six, but Nolan James Jr. ran for 115 yards and Jason Onye's deflection set up the game-sealing interception.",
+     "pts": 10,
+     "tags": [
+      "race"
+     ],
+     "pos": [],
+     "players": [
+      "CJ Carr",
+      "Cam Buffington"
+     ]
+    },
     {
      "t": "Defense, defense, defense: Iowa allows 12.7 points a game (first in FBS) and Notre Dame 13.2 (third), and the Irish give up the fewest yards in the country (256.6 a game).",
      "pts": 12,
@@ -1992,6 +2055,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Notre Dame beats Iowa 34-21 in Cotton Bowl to move into College Football Playoff semifinals",
+     "source": "Yahoo Sports (AP)",
+     "url": "https://sports.yahoo.com/college-football/articles/notre-dame-beats-iowa-34-204229137.html"
+    },
+    {
      "title": "No. 3 Notre Dame hoping to buck the first-round bye trend against No. 11 Iowa following long layoff",
      "source": "FOX Sports (AP)",
      "url": "https://www.foxsports.com/articles/cfb/no-3-notre-dame-hoping-to-buck-the-firstround-bye-trend-against-no-11-iowa-following-long-layoff"
@@ -2055,9 +2123,15 @@
      "title": "Notre Dame, Iowa injury reports updated ahead of Cotton Bowl matchup",
      "source": "Yahoo Sports",
      "url": "https://sports.yahoo.com/college-football/articles/notre-dame-iowa-injury-reports-165835602.html"
+    },
+    {
+     "title": "Cotton Bowl 2027: Winners, Losers from Notre Dame's 34-21 Win Over Iowa",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/cotton-bowl-2027-winners-losers-204301021.html"
     }
    ],
-   "film": true
+   "film": true,
+   "final": "Notre Dame 34, Iowa 21"
   },
   {
    "id": "c4-peach",
@@ -2397,6 +2471,15 @@
    ],
    "stories": [
     {
+     "t": "A mud bowl is coming. Pasadena is forecast to get 5 to 10 inches of rain, with more falling into at least the first half, and the Rose Parade was postponed for the first time in its history. The game stays on as scheduled; forecasters compare it to the 1955 'Mud Bowl.'",
+     "pts": 9,
+     "tags": [
+      "drama"
+     ],
+     "pos": [],
+     "players": []
+    },
+    {
      "t": "Wake Forest's coach is gone: Jake Dickert took the Michigan job after the ACC title game, and athletic director John Currie decided he would not coach the playoff. Assistant head coach Justin Kramer is the interim coach, and Matt Entz (from Fresno State) is the new permanent coach. No players opted out to follow Dickert.",
      "pts": 13,
      "tags": [
@@ -2502,6 +2585,7 @@
     }
    ],
    "watch": [
+    "How the heavy rain affects Wake Forest's high-scoring passing game.",
     "How Wake Forest's offense looks with Dickert gone (OC Rob Ezell still calls the plays).",
     "Lopez and Hernandez against a Texas pass rush led by Colin Simmons.",
     "Penalties: Wake Forest ranks 135th in penalty yards."
@@ -2620,6 +2704,11 @@
    "fantasy": [],
    "reading": [
     {
+     "title": "Rose Bowl weather: Why heavy rain is expected for Texas-Wake Forest",
+     "source": "ESPN",
+     "url": "https://www.espn.com/college-football/story/_/id/50925872/rose-bowl-game-2026-meteorologist-breakdown"
+    },
+    {
      "title": "No. 4 Wake Forest prepares for a pair of unexpected developments: the Rose Bowl and no Jake Dickert",
      "source": "FOX Sports (AP)",
      "url": "https://www.foxsports.com/articles/cfb/no-4-wake-forest-prepares-for-a-pair-of-unexpected-developments-the-rose-bowl-and-no-jake-dickert"
@@ -2683,6 +2772,11 @@
      "title": "No changes for Texas' CFP Quarterfinal, but Wake Forest injury movement on Thursday's Availability Report",
      "source": "On3 (Inside Texas)",
      "url": "https://www.on3.com/teams/texas-longhorns/news/no-changes-for-texas-cfp-quarterfinal-but-wake-forest-injury-movement-on-thursdays-availability-report/"
+    },
+    {
+     "title": "Texas vs. Wake Forest: Rose Bowl weather update calls for heavy rain",
+     "source": "Yahoo Sports",
+     "url": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-182917077.html"
     }
    ],
    "film": true

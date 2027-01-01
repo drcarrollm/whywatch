@@ -3,7 +3,7 @@
  "week": "Semifinals",
  "n": 5,
  "dates": "Jan 14 to 15",
- "updated": "Saturday, Dec 12, 2026",
+ "updated": "Friday, Jan 1, 2027, 5:10 PM",
  "status": "projected",
  "asof": "Saturday, Dec 12, 2026",
  "byes": [],
@@ -43,8 +43,8 @@
   },
   {
    "id": "c5-sugar",
-   "away": "W-SF2",
-   "home": "W-SF2B",
+   "away": "ND",
+   "home": "UTAH",
    "kickoff": "2027-01-15T19:30:00-05:00",
    "tv": "ABC/ESPN",
    "site": "Caesars Superdome, New Orleans",
@@ -54,15 +54,23 @@
    "draft": 0,
    "stories": [
     {
-     "t": "Matchup: the Cotton Bowl winner against the Fiesta Bowl winner.",
-     "pts": 4,
-     "tags": [],
-     "pos": [],
-     "players": []
+     "t": "Matchup set: Utah, the last unbeaten team, beat Miami 35-18 in the Fiesta Bowl behind Heisman runner-up Devon Dampier. Notre Dame beat Iowa 34-21 in the Cotton Bowl, with CJ Carr opening 10 for 10.",
+     "pts": 10,
+     "tags": [
+      "race",
+      "stars"
+     ],
+     "pos": [
+      "QB"
+     ],
+     "players": [
+      "Devon Dampier",
+      "CJ Carr"
+     ]
     }
    ],
-   "headline": "A spot in the national championship game.",
-   "stakesWhy": "Win and play for the national title in Las Vegas.",
+   "headline": "Unbeaten Utah against Notre Dame for a spot in the national championship game.",
+   "stakesWhy": "A playoff semifinal: win and play for the national title in Las Vegas on Jan. 25. Utah (14-0) beat Miami 35-18 in the Fiesta Bowl; Notre Dame (12-1) beat Iowa 34-21 in the Cotton Bowl.",
    "watch": [],
    "qAdj": 0,
    "venue": {
@@ -72,7 +80,19 @@
     "lat": 29.9511,
     "lon": -90.0812
    },
-   "film": true
+   "film": true,
+   "three": [
+    "No. 2 seed Utah (14-0) is the last unbeaten team.",
+    "No. 3 seed Notre Dame (12-1) beat Iowa 34-21 to get here.",
+    "The winner plays for the national title."
+   ],
+   "reading": [
+    {
+     "title": "Notre Dame beats Iowa 34-21 in Cotton Bowl, advances to face Utah in CFP semifinals",
+     "source": "WNDU",
+     "url": "https://www.wndu.com/2027/01/01/live-updates-notre-dame-takes-iowa-cotton-bowl/"
+    }
+   ]
   }
  ]
 }
